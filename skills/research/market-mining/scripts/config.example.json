@@ -1,0 +1,33 @@
+{
+  "theme": "independent fitness coaches selling online programs",
+  "out_dir": "./corpus",
+  "after": "2025-12-01",
+  "user_agent": "market-mining-research/1.0",
+
+  "reddit": {
+    "full_subs": {"personaltraining": 100, "OnlineCoaching": 80},
+    "keyword_subs": ["Entrepreneur", "smallbusiness", "fitness"],
+    "keywords": ["online coaching", "coaching app", "client retention", "program builder"],
+    "brands": ["Trainerize", "TrueCoach", "Everfit", "Google Sheets"],
+    "keep_keyword_threads": 150,
+    "comments_per_thread": 40,
+    "brand_threads_with_comments": 25
+  },
+
+  "app_reviews": {
+    "country": "us",
+    "lang": "en",
+    "ios": {"example-app": 0},
+    "android": {"example-app": "com.example.app"}
+  },
+
+  "youtube": {
+    "fronts": {
+      "incumbent_reviews": {"lang": "en", "queries": ["trainerize review", "best coaching app"]},
+      "aspirational": {"lang": "en", "queries": ["how to start online fitness coaching"]}
+    },
+    "max_videos_per_query": 6,
+    "max_comment_pages": 4,
+    "keep_comments_per_video": 80
+  }
+}

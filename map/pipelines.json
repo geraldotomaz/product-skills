@@ -1,0 +1,194 @@
+{
+  "title": "Product Skills — Map",
+  "subtitle": "Claude Code skills and agents for AI-native product teams: discovery to growth",
+  "phases": [
+    "Discover",
+    "Decide",
+    "Design",
+    "Build",
+    "Ship",
+    "Launch",
+    "Grow"
+  ],
+  "category_phase": {
+    "product": "Decide",
+    "design": "Design",
+    "learning": "Design",
+    "engineering": "Build",
+    "review": "Ship",
+    "legal": "Ship",
+    "gtm": "Launch",
+    "growth": "Grow",
+    "research": "Discover",
+    "ai": "Build"
+  },
+  "phase_override": {
+    "ux-research": "Discover",
+    "plan-initiative": "Decide",
+    "feature-strategic-review": "Ship",
+    "e2e-runner": "Ship",
+    "strategic-storytelling": "Decide",
+    "saas-metrics-and-bizops": "Grow",
+    "market-mining": "Discover",
+    "backend-engineer": "Build",
+    "frontend-engineer": "Build",
+    "ai-code-review": "Ship",
+    "product-strategy": "Decide",
+    "product-leadership": "Decide",
+    "product-analytics": "Grow",
+    "conversion-optimization": "Grow",
+    "retention": "Grow",
+    "llm-evals": "Ship"
+  },
+  "category_colors": {
+    "research": "#ca8a04",
+    "product": "#3b82f6",
+    "design": "#0f766e",
+    "learning": "#7c3aed",
+    "engineering": "#b45309",
+    "review": "#b91c1c",
+    "legal": "#0e7490",
+    "gtm": "#db2777",
+    "growth": "#16a34a",
+    "ai": "#9333ea"
+  },
+  "pipelines": [
+    {
+      "name": "New AI feature, idea to merged PR",
+      "goal": "Take a problem through discovery, a go/no-go gate, design, build and multi-agent review.",
+      "steps": [
+        "market-mining",
+        "ux-research",
+        "ai-product-manager",
+        {
+          "gate": "GO / REWORK / KILL decision"
+        },
+        "plan-initiative",
+        "ux-designer",
+        "ui-designer",
+        "design-system",
+        "backend-engineer",
+        "frontend-engineer",
+        "e2e-runner",
+        "llm-evals",
+        "ai-code-review",
+        {
+          "gate": "Human approves posting review and merging"
+        },
+        "feature-strategic-review"
+      ]
+    },
+    {
+      "name": "Strategy to roadmap",
+      "goal": "Diagnose the position, choose where to play, set decision rights and outcome OKRs, and tell the story to execs and the board.",
+      "steps": [
+        "market-mining",
+        "product-strategy",
+        {
+          "gate": "Human approves strategy before it leaves the team"
+        },
+        "product-leadership",
+        "ai-product-manager",
+        "strategic-storytelling"
+      ]
+    },
+    {
+      "name": "Market discovery to positioning",
+      "goal": "Mine public conversations for pains and language, validate with interviews, then turn evidence into positioning and bets.",
+      "steps": [
+        "market-mining",
+        {
+          "gate": "Human approves sources and spot-checks quotes"
+        },
+        "ux-research",
+        "ai-product-manager",
+        "positioning-and-messaging",
+        "strategic-storytelling"
+      ]
+    },
+    {
+      "name": "Pricing and monetization change",
+      "goal": "Decide what to charge for, test it, and check consumer-law exposure before launch.",
+      "steps": [
+        "growth-model",
+        "monetization-strategy",
+        "pricing",
+        "saas-metrics-and-bizops",
+        {
+          "gate": "Human picks the price to test"
+        },
+        "legal-terms",
+        "strategic-storytelling"
+      ]
+    },
+    {
+      "name": "Launch and go-to-market",
+      "goal": "Positioning, messaging and channel plan for a release.",
+      "steps": [
+        "positioning-and-messaging",
+        "gtm-marketing-lead",
+        "seo-strategy-planner",
+        {
+          "gate": "Human approves anything published or spent"
+        },
+        "strategic-storytelling"
+      ]
+    },
+    {
+      "name": "AI learning experience",
+      "goal": "Design an AI tutor or community experience with behavior design and LLM-as-judge quality checks.",
+      "steps": [
+        "instructional-designer",
+        "behavioral-designer",
+        "community-designer",
+        "community-engagement",
+        "llm-evals",
+        {
+          "gate": "Human labels the golden set and calibrates the judge"
+        }
+      ]
+    },
+    {
+      "name": "Terms of service from code",
+      "goal": "Audit what the product actually does and draft terms and privacy text that match it.",
+      "steps": [
+        "legal-terms",
+        {
+          "gate": "Lawyer review before publishing"
+        }
+      ]
+    },
+    {
+      "name": "Growth diagnosis and conversion",
+      "goal": "Find the biggest leak in the funnel with trusted data, fix conversion, and test the change.",
+      "steps": [
+        "product-analytics",
+        "growth-model",
+        "retention",
+        "conversion-optimization",
+        {
+          "gate": "Human approves page changes, campaigns and test launch"
+        },
+        "product-analytics"
+      ]
+    },
+    {
+      "name": "AI code review before merge",
+      "goal": "Trace flows, ask risk questions about trust boundaries, model behavior and cost, back model changes with evals, and decide ship / flag / fix / block.",
+      "steps": [
+        "backend-engineer",
+        "frontend-engineer",
+        "llm-evals",
+        "e2e-runner",
+        "ai-code-review",
+        {
+          "gate": "Human approves posting the review and merging"
+        }
+      ]
+    }
+  ],
+  "category_labels": {
+    "gtm": "GTM",
+    "ai": "AI"
+  }
+}

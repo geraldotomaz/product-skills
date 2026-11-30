@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Product Skills — Map</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #020617; color: #f8fafc; font-family: "Inter", "Segoe UI", system-ui, sans-serif; min-height: 100vh; }
+  code, .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+  header { text-align: center; padding: 32px 20px 14px; position: sticky; top: 0; background: #020617; z-index: 10; border-bottom: 1px solid #1e293b; }
+  header h1 { font-size: 30px; font-weight: 800; letter-spacing: -0.5px; margin-bottom: 6px; }
+  header p { color: #94a3b8; font-size: 14px; }
+  .stats { display: flex; justify-content: center; gap: 32px; margin-top: 14px; }
+  .stat-value { font-size: 22px; font-weight: 700; color: #e2e8f0; text-align: center; font-variant-numeric: tabular-nums; }
+  .stat-label { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 1px; }
+  .toolbar { display: flex; justify-content: center; align-items: center; gap: 14px; margin-top: 16px; flex-wrap: wrap; }
+  .view-toggle { display: inline-flex; gap: 4px; background: #0f172a; border-radius: 10px; padding: 4px; }
+  .view-btn { padding: 8px 18px; border-radius: 8px; border: none; background: transparent; color: #64748b; font: 600 13px inherit; font-family: inherit; cursor: pointer; transition: all .2s; }
+  .view-btn.active { background: #1e293b; color: #f1f5f9; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+  .view-btn:hover:not(.active) { color: #94a3b8; }
+  .view-btn:focus-visible, .card:focus-visible, .chip:focus-visible { outline: 2px solid #3b82f6; outline-offset: 2px; }
+  #search { background: #0f172a; border: 1px solid #1e293b; color: #e2e8f0; border-radius: 8px; padding: 8px 12px; font: 13px inherit; font-family: inherit; width: 240px; }
+  #search::placeholder { color: #475569; }
+  .view { display: none; } .view.active { display: block; }
+  .instructions { text-align: center; color: #475569; font-size: 12px; margin-bottom: 22px; }
+
+  /* Tree */
+  .map-container { padding: 34px 28px 60px; display: flex; flex-direction: column; align-items: center; }
+  .root-node { background: #0f172a; border: 2px solid #3b82f6; border-radius: 12px; padding: 14px 40px; font-size: 18px; font-weight: 700; }
+  .connector-vertical { width: 2px; height: 30px; background: #334155; margin: 0 auto; }
+  .connector-horizontal { height: 2px; background: #334155; width: 100%; max-width: 1800px; }
+  .sections-grid { display: grid; grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr)); gap: 18px; width: 100%; max-width: 1800px; }
+  .section-connector { width: 2px; height: 18px; background: #334155; margin: 0 auto; }
+  .section-header { background: #1e293b; border-radius: 10px; padding: 11px 14px; text-align: center; font-weight: 600; font-size: 14px; border-top: 3px solid var(--c); }
+  .count { display: inline-block; background: #475569; color: #cbd5e1; font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 10px; margin-left: 8px; }
+  .section-body { padding-top: 8px; display: flex; flex-direction: column; gap: 4px; }
+  .card { background: #1e293b; border-radius: 6px; padding: 7px 10px; font-size: 12.5px; cursor: pointer; border: 1px solid transparent; border-left: 3px solid var(--c); transition: all .15s; text-align: left; color: inherit; font-family: inherit; }
+  .card:hover, .card.sel { background: #334155; border-color: #475569; }
+  .card .meta { color: #64748b; font-size: 10.5px; margin-top: 2px; }
+  .card.dim, .node.dim { opacity: .18; }
+  .badge { display: inline-block; font-size: 9px; font-weight: 700; padding: 2px 6px; border-radius: 4px; margin-left: 6px; vertical-align: middle; text-transform: uppercase; letter-spacing: .4px; }
+  .b-skill { background: #334155; color: #cbd5e1; }
+  .b-agent { background: #7c3aed; color: #fff; }
+  .b-command { background: #0891b2; color: #fff; }
+
+  /* Flow */
+  .flow-container { padding: 30px 24px 60px; }
+  .flow-wrap { position: relative; max-width: 1400px; margin: 0 auto; }
+  .flow-svg { position: absolute; inset: 0; width: 100%; pointer-events: none; z-index: 0; }
+  .flow-svg path { fill: none; transition: opacity .2s, stroke-width .2s; }
+  .flow-columns { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr 1.4fr; gap: 140px; }
+  .flow-col h3 { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: 1.2px; margin-bottom: 10px; text-align: center; }
+  .flow-col .stack { display: flex; flex-direction: column; justify-content: space-around; gap: 6px; height: 100%; }
+  .node { background: #1e293b; border-radius: 6px; padding: 7px 10px; font-size: 12.5px; border-left: 3px solid var(--c); cursor: pointer; transition: opacity .2s, background .2s; text-transform: none; }
+  
+  .node:hover, .node.pinned { background: #334155; }
+  .node small { color: #64748b; margin-left: 6px; }
+
+  /* Pipelines */
+  .pipes { max-width: 1300px; margin: 0 auto; padding: 30px 24px 60px; display: flex; flex-direction: column; gap: 18px; }
+  .pipe { background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 16px 18px; }
+  .pipe h3 { font-size: 15px; margin-bottom: 4px; }
+  .pipe p { color: #94a3b8; font-size: 13px; margin-bottom: 12px; }
+  .chain { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .chip { background: #1e293b; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; border: 1px solid #334155; border-left: 3px solid var(--c); cursor: pointer; color: inherit; font-family: inherit; }
+  .chip:hover { background: #334155; }
+  .chip.missing { border-style: dashed; color: #64748b; cursor: default; }
+  .chip.gate { background: #422006; border-color: #b45309; color: #fde68a; cursor: default; border-left-width: 1px; }
+  .arrow { color: #475569; font-size: 14px; }
+
+  /* Detail panel */
+  #detail { position: fixed; right: 18px; bottom: 18px; width: 380px; max-height: 70vh; overflow: auto; background: #0f172a; border: 1px solid #334155; border-radius: 12px; padding: 16px 18px; box-shadow: 0 12px 32px rgba(0,0,0,.5); z-index: 20; display: none; }
+  #detail.show { display: block; }
+  #detail h2 { font-size: 16px; margin-bottom: 4px; }
+  #detail .d-meta { color: #64748b; font-size: 11.5px; margin-bottom: 10px; }
+  #detail .d-desc { color: #cbd5e1; font-size: 13px; line-height: 1.5; margin-bottom: 12px; }
+  #detail h4 { font-size: 10.5px; color: #64748b; text-transform: uppercase; letter-spacing: 1px; margin: 10px 0 6px; }
+  #detail .links { display: flex; flex-wrap: wrap; gap: 4px; }
+  #detail .links .chip { padding: 3px 9px; font-size: 11.5px; }
+  #detail .close { position: absolute; top: 10px; right: 12px; background: none; border: none; color: #64748b; font-size: 18px; cursor: pointer; }
+  #detail code { background: #1e293b; padding: 2px 6px; border-radius: 4px; font-size: 11.5px; cursor: copy; }
+  .toast { position: fixed; bottom: 30px; left: 50%; transform: translateX(-50%) translateY(80px); background: #1e293b; color: #e2e8f0; padding: 9px 18px; border-radius: 8px; font-size: 13px; border: 1px solid #334155; opacity: 0; transition: all .3s; pointer-events: none; z-index: 30; }
+  .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .empty { text-align: center; color: #64748b; padding: 60px 20px; font-size: 14px; }
+  @media (max-width: 1100px) { .sections-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 900px) { .flow-columns { gap: 40px; } #detail { left: 12px; right: 12px; width: auto; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <p id="subtitle"></p>
+  <div class="stats" id="stats"></div>
+  <div class="toolbar">
+    <div class="view-toggle" role="tablist">
+      <button class="view-btn active" data-view="tree" role="tab">Tree</button>
+      <button class="view-btn" data-view="flow" role="tab">Flow</button>
+      <button class="view-btn" data-view="pipes" role="tab">Pipelines</button>
+    </div>
+    <input id="search" type="search" placeholder="Filter skills…" aria-label="Filter skills" />
+  </div>
+</header>
+
+<div id="view-tree" class="view active">
+  <div class="map-container">
+    <div class="instructions">Click a card for details and connections · Click a path to copy it</div>
+    <div class="root-node" id="root-node"></div>
+    <div class="connector-vertical"></div>
+    <div class="connector-horizontal"></div>
+    <div class="sections-grid" id="tree"></div>
+  </div>
+</div>
+
+<div id="view-flow" class="view">
+  <div class="flow-container">
+    <div class="instructions">Lifecycle phase → category → skill · Hover to highlight · Click to pin, click again to release</div>
+    <div class="flow-wrap" id="flow-wrap">
+      <svg class="flow-svg" id="flow-svg"></svg>
+      <div class="flow-columns" id="flow-columns"></div>
+    </div>
+  </div>
+</div>
+
+<div id="view-pipes" class="view">
+  <div class="pipes" id="pipes"></div>
+</div>
+
+<aside id="detail" aria-live="polite"></aside>
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const C = DATA.config;
+const items = DATA.items;
+const byId = Object.fromEntries(items.map(i => [i.id, i]));
+const catLabel = c => (C.category_labels || {})[c] || c.charAt(0).toUpperCase() + c.slice(1);
+const color = cat => (C.category_colors || {})[cat] || "#64748b";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+const backlinks = {};
+items.forEach(i => i.links.forEach(l => (backlinks[l] = backlinks[l] || []).push(i.id)));
+const categories = [...new Set(items.map(i => i.category))].sort((a, b) => {
+  const order = Object.keys(C.category_colors || {});
+  return (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99 || a.localeCompare(b);
+});
+
+document.getElementById("title").textContent = C.title;
+document.getElementById("subtitle").textContent = C.subtitle;
+document.getElementById("root-node").textContent = "product-skills";
+const counts = k => items.filter(i => i.kind === k).length;
+const pipeSteps = C.pipelines.reduce((n, p) => n + p.steps.filter(s => typeof s === "string").length, 0);
+document.getElementById("stats").innerHTML = [
+  [counts("skill"), "Skills"], [counts("agent"), "Agents"], [counts("command"), "Commands"],
+  [categories.length, "Categories"], [C.pipelines.length, "Pipelines"]
+].filter(([v]) => v).map(([v, l]) => `<div><div class="stat-value">${v}</div><div class="stat-label">${l}</div></div>`).join("");
+
+function toast(msg) {
+  const t = document.getElementById("toast");
+  t.innerHTML = msg; t.classList.add("show");
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("show"), 1800);
+}
+function copy(text) {
+  navigator.clipboard?.writeText(text).then(() => toast(`Copied <code>${esc(text)}</code>`), () => toast(esc(text)));
+}
+
+/* Detail */
+const detail = document.getElementById("detail");
+function chipFor(id) {
+  const it = byId[id];
+  return it ? `<button class="chip" data-open="${esc(id)}" style="--c:${color(it.category)}">${esc(id)}</button>`
+            : `<span class="chip missing">${esc(id)}</span>`;
+}
+function openDetail(id) {
+  const it = byId[id]; if (!it) return;
+  document.querySelectorAll(".card.sel").forEach(e => e.classList.remove("sel"));
+  document.querySelectorAll(`.card[data-id="${CSS.escape(id)}"]`).forEach(e => e.classList.add("sel"));
+  const inPipes = C.pipelines.filter(p => p.steps.includes(id)).map(p => p.name);
+  detail.innerHTML = `
+    <button class="close" aria-label="Close">×</button>
+    <h2>${esc(it.name)}<span class="badge b-${it.kind}">${it.kind}</span></h2>
+    <div class="d-meta">${esc(it.category)} · ${esc(it.phase)} · ${it.lines} lines${it.version ? " · v" + esc(it.version) : ""}</div>
+    <div class="d-desc">${esc(it.description) || "<em>No description</em>"}</div>
+    <code data-copy="${esc(it.path)}" title="Copy path">${esc(it.path)}</code>
+    ${it.references.length ? `<h4>References</h4><div class="links">${it.references.map(r => `<span class="chip missing">${esc(r)}</span>`).join("")}</div>` : ""}
+    ${it.links.length ? `<h4>Points to</h4><div class="links">${it.links.map(chipFor).join("")}</div>` : ""}
+    ${(backlinks[id] || []).length ? `<h4>Referenced by</h4><div class="links">${backlinks[id].map(chipFor).join("")}</div>` : ""}
+    ${inPipes.length ? `<h4>Pipelines</h4><div class="links">${inPipes.map(n => `<span class="chip missing">${esc(n)}</span>`).join("")}</div>` : ""}`;
+  detail.classList.add("show");
+}
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-open]"); if (o) { openDetail(o.dataset.open); return; }
+  const c = e.target.closest("[data-copy]"); if (c) { copy(c.dataset.copy); return; }
+  if (e.target.closest(".close")) detail.classList.remove("show");
+});
+document.addEventListener("keydown", e => { if (e.key === "Escape") detail.classList.remove("show"); });
+
+/* Tree */
+function buildTree() {
+  const el = document.getElementById("tree");
+  if (!items.length) { el.innerHTML = `<div class="empty">No skills yet. Add skills under <code>skills/&lt;category&gt;/&lt;name&gt;/SKILL.md</code> and run <code>python3 map/build_map.py</code>.</div>`; return; }
+  el.style.setProperty("--n", categories.length);
+  el.innerHTML = categories.map(cat => {
+    const list = items.filter(i => i.category === cat).sort((a, b) => a.name.localeCompare(b.name));
+    return `<div class="section" style="--c:${color(cat)}">
+      <div class="section-connector"></div>
+      <div class="section-header">${esc(catLabel(cat))}<span class="count">${list.length}</span></div>
+      <div class="section-body">${list.map(i => `
+        <button class="card" data-open="${esc(i.id)}" data-id="${esc(i.id)}" style="--c:${color(cat)}" title="${esc(i.description)}">
+          ${esc(i.name)}${i.kind !== "skill" ? `<span class="badge b-${i.kind}">${i.kind}</span>` : ""}
+          <div class="meta">${esc(i.phase)} · ${i.lines} lines${i.links.length ? ` · ${i.links.length} links` : ""}</div>
+        </button>`).join("")}</div></div>`;
+  }).join("");
+}
+
+/* Flow */
+let pinned = null;
+function buildFlow() {
+  const cols = document.getElementById("flow-columns");
+  const phases = C.phases.filter(p => items.some(i => i.phase === p));
+  const skills = [...items].sort((a, b) => C.phases.indexOf(a.phase) - C.phases.indexOf(b.phase) || categories.indexOf(a.category) - categories.indexOf(b.category) || a.name.localeCompare(b.name));
+  const cats = [...new Set(skills.map(s => s.category))];
+  cols.innerHTML = `
+    <div class="flow-col"><h3>Phase</h3><div class="stack">${phases.map(p => `<div class="node" data-k="p:${esc(p)}" style="--c:#94a3b8">${esc(p)}<small>${items.filter(i => i.phase === p).length}</small></div>`).join("")}</div></div>
+    <div class="flow-col"><h3>Category</h3><div class="stack">${cats.map(c => `<div class="node cat" data-k="c:${esc(c)}" style="--c:${color(c)}">${esc(catLabel(c))}<small>${items.filter(i => i.category === c).length}</small></div>`).join("")}</div></div>
+    <div class="flow-col"><h3>Skill / agent</h3><div class="stack">${skills.map(s => `<div class="node" data-k="s:${esc(s.id)}" data-open="${esc(s.id)}" style="--c:${color(s.category)}">${esc(s.name)}${s.kind !== "skill" ? `<span class="badge b-${s.kind}">${s.kind}</span>` : ""}</div>`).join("")}</div></div>`;
+  const links = [];
+  const pc = {};
+  items.forEach(i => { const k = i.phase + "|" + i.category; pc[k] = (pc[k] || 0) + 1; });
+  Object.entries(pc).forEach(([k, n]) => { const [p, c] = k.split("|"); links.push({ a: "p:" + p, b: "c:" + c, w: n, c: color(c), keys: items.filter(i => i.phase === p && i.category === c).map(i => "s:" + i.id).concat(["p:" + p, "c:" + c]) }); });
+  items.forEach(i => links.push({ a: "c:" + i.category, b: "s:" + i.id, w: 1, c: color(i.category), keys: ["s:" + i.id, "c:" + i.category, "p:" + i.phase] }));
+  drawFlow.links = links;
+  drawFlow();
+  cols.querySelectorAll(".node").forEach(n => {
+    n.addEventListener("mouseenter", () => !pinned && highlight(n.dataset.k));
+    n.addEventListener("mouseleave", () => !pinned && highlight(null));
+    n.addEventListener("click", () => { pinned = pinned === n.dataset.k ? null : n.dataset.k; cols.querySelectorAll(".node").forEach(x => x.classList.toggle("pinned", x.dataset.k === pinned)); highlight(pinned); });
+  });
+}
+function drawFlow() {
+  const wrap = document.getElementById("flow-wrap"), svg = document.getElementById("flow-svg");
+  const W = wrap.getBoundingClientRect();
+  svg.setAttribute("height", wrap.scrollHeight); svg.style.height = wrap.scrollHeight + "px";
+  const rect = k => { const el = wrap.querySelector(`.node[data-k="${CSS.escape(k)}"]`); if (!el) return null; const r = el.getBoundingClientRect(); return { x1: r.left - W.left, x2: r.right - W.left, y: r.top - W.top + r.height / 2 }; };
+  svg.innerHTML = (drawFlow.links || []).map((l, i) => {
+    const a = rect(l.a), b = rect(l.b); if (!a || !b) return "";
+    const mx = (a.x2 + b.x1) / 2;
+    return `<path data-i="${i}" d="M${a.x2},${a.y} C${mx},${a.y} ${mx},${b.y} ${b.x1},${b.y}" stroke="${l.c}" stroke-width="${Math.min(2 + l.w * 1.5, 14)}" opacity=".35"/>`;
+  }).join("");
+}
+function highlight(k) {
+  const links = drawFlow.links || [];
+  const on = new Set();
+  if (k) {
+    links.forEach(l => { if (l.keys.includes(k) || l.a === k || l.b === k) { on.add(l.a); on.add(l.b); if (k.startsWith("s:")) on.add(l.a); } });
+    if (k.startsWith("s:")) { const it = byId[k.slice(2)]; on.add("c:" + it.category); on.add("p:" + it.phase); }
+    if (k.startsWith("p:")) items.filter(i => "p:" + i.phase === k).forEach(i => { on.add("s:" + i.id); on.add("c:" + i.category); });
+    if (k.startsWith("c:")) items.filter(i => "c:" + i.category === k).forEach(i => { on.add("s:" + i.id); on.add("p:" + i.phase); });
+    on.add(k);
+  }
+  document.querySelectorAll("#flow-columns .node").forEach(n => n.classList.toggle("dim", !!k && !on.has(n.dataset.k)));
+  document.querySelectorAll("#flow-svg path").forEach(p => {
+    const l = links[+p.dataset.i];
+    const lit = !k || (on.has(l.a) && on.has(l.b));
+    p.style.opacity = lit ? (k ? .8 : .35) : .05;
+  });
+}
+window.addEventListener("resize", () => { if (document.getElementById("view-flow").classList.contains("active")) { drawFlow(); highlight(pinned); } });
+
+/* Pipelines */
+function buildPipes() {
+  document.getElementById("pipes").innerHTML = C.pipelines.map(p => `
+    <div class="pipe">
+      <h3>${esc(p.name)}</h3><p>${esc(p.goal)}</p>
+      <div class="chain">${p.steps.map((s, i) => (i ? `<span class="arrow">→</span>` : "") + (typeof s === "string" ? chipFor(s) : `<span class="chip gate">✋ ${esc(s.gate)}</span>`)).join("")}</div>
+    </div>`).join("") + `<div class="instructions">✋ = mandatory human approval · dashed = planned, not in the repo yet</div>`;
+}
+
+/* Views and search */
+document.querySelectorAll(".view-btn").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll(".view-btn").forEach(x => x.classList.toggle("active", x === b));
+  document.querySelectorAll(".view").forEach(v => v.classList.toggle("active", v.id === "view-" + b.dataset.view));
+  if (b.dataset.view === "flow") requestAnimationFrame(() => { drawFlow(); highlight(pinned); });
+}));
+document.getElementById("search").addEventListener("input", e => {
+  const q = e.target.value.trim().toLowerCase();
+  const match = i => !q || (i.name + " " + i.description + " " + i.category).toLowerCase().includes(q);
+  document.querySelectorAll(".card").forEach(c => c.classList.toggle("dim", !match(byId[c.dataset.id])));
+  document.querySelectorAll("#flow-columns .node[data-open]").forEach(n => n.classList.toggle("dim", !match(byId[n.dataset.open])));
+});
+
+buildTree(); buildFlow(); buildPipes();
+</script>
+</body>
+</html>
