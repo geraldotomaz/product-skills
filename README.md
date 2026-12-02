@@ -23,7 +23,7 @@ These are the working methods I use to discover, decide, design, build, ship and
 ## Install
 
 ```bash
-git clone https://github.com/<user>/product-skills.git
+git clone https://github.com/geraldotomaz/product-skills.git
 # all skills, for every project:
 cp -R product-skills/skills/*/* ~/.claude/skills/
 # or only some, for one project:
