@@ -67,7 +67,8 @@ Three mistakes:
    active days in 28 (less than weekly; weekly to about three times a week;
    more). For a daily product move the cuts up; for a monthly product use a
    longer window. Then validate the cuts as below and report the share and
-   count in each tier.
+   count in each tier, with users active in the window as the denominator;
+   report eligible users with zero active days as a separate line.
 
 Method: anchor **core** on the natural cadence; set hypotheses one step above
 (power) and below (casual); correlate each with long-term retention and move

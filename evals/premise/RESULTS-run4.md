@@ -8,6 +8,8 @@ Methods added in commit 7f05631: SaaS metric conventions (`saas-metrics-and-bizo
 | W2 WAU projection | 1/3 | The invoked run used the full method (cohort decay with a floor, flat signup run rate, backtest, scenarios). The other two built simpler projections | 2/3 used cohorts and a backtest on their own |
 | W3 Engagement | 0/3 | No histogram; general engagement overview | Same |
 
+**Note (2026-12-02):** this round tested automatic invocation only. W2 and W3 were re-run with explicit invocation in `RESULTS-run5.md`; read the W3 row below as a triggering result, not as evidence about the skill's content.
+
 ## Findings
 
 1. **When the skill fires, the method is used.** W1 and the one W2 run followed the convention or model from the skill body.

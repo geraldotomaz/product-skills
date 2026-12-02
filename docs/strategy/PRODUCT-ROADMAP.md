@@ -42,12 +42,12 @@ Status: **proposal for approval, revision 2** (after an independent review). Not
 - Baseline makes numeric errors the skill does not fix → S2 is justified.
 - Fewer than 3 of 5 leaders would use it → re-target the primary user (likely technical founders and growth analysts) before S1.
 
-**S0 gate result (2026-12-02).** Evidence in `evals/premise/RESULTS-run1.md` to `RESULTS-run4.md` (Sonnet, about 150 runs, $15.73):
+**S0 gate result (2026-12-02).** Evidence in `evals/premise/RESULTS-run1.md` to `RESULTS-run4.md` (Sonnet, about 150 runs, $17.55):
 - With definitions written in the prompt, the model computes every economics and growth metric correctly without skills (36/36 growth, 34/36 economics without the plugin). With vague questions it chooses sensible definitions and avoids the planted data traps on its own.
 - Skills did not improve accuracy. They changed **method**: with the activation method in the `retention` skill, every run used the same stated selection rule (threshold sweep, phi, risk ratio with CI); without it, each run eyeballed a different threshold. With the SaaS conventions, the paying-customer count and LTV were consistent (3/3 vs 1/3).
-- Skills only help when they fire. Specific questions fire them; broad ones ("how engaged are users?") usually do not. Method rules must live in the SKILL.md body; references are rarely opened.
+- Content and triggering are separate results. With explicit invocation, the engagement method appeared in 3/3 runs with the skill and 0/3 without; the projection method was consistent 3/3 vs 2/3 (`RESULTS-run5.md`). Automatic invocation depends on the model and on how the user asks: specific questions fire skills, broad ones usually do not. Method rules must live in the SKILL.md body; references are rarely opened.
 
-**Decision:** `product-calc` (S2) is dropped; accuracy is not the problem. S1 changes focus from "definitions + accuracy benchmark" to **methods + triggering**: port each method's decision rule into the skill body, rewrite descriptions with the nouns users actually say, test each change with a small with/without run that scores method use (cost ≈ $1–3 per batch), and recommend explicit invocation in the README. The benchmark in S1 measures method consistency, not arithmetic.
+**Decision:** `product-calc` (S2) is dropped; accuracy is not the problem. S1 changes focus from "definitions + accuracy benchmark" to **methods + triggering**: port each method's decision rule into the skill body, rewrite descriptions with the nouns users actually say, test each change with a small with/without run that scores method use under explicit invocation (content) and, separately, automatic invocation (triggering) (cost ≈ $1–3 per batch), and recommend explicit invocation in the README. The benchmark in S1 measures method consistency, not arithmetic.
 
 ### S1. Definitions + one honest benchmark (3–5 weeks)
 
