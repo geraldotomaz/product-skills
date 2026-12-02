@@ -1,0 +1,7 @@
+{
+  "name": "pipelines",
+  "version": "1.1.0",
+  "description": "Commands that run the curated skill pipelines end to end, with a stop for your decision at every gate. Needs the category plugins whose skills each pipeline uses.",
+  "author": {"name": "Geraldo Tomaz"},
+  "license": "MIT"
+}

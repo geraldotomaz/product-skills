@@ -21,5 +21,5 @@ jobs:
       - name: Generated files are up to date
         run: |
           python3 map/build_map.py
-          git diff --exit-code -- map/index.html README.md || {
+          git diff --exit-code -- map/index.html README.md pipelines/commands || {
             echo "::error::Run 'python3 map/build_map.py' and commit map/index.html and README.md"; exit 1; }

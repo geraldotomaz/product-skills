@@ -62,6 +62,8 @@
   .pipe { background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; padding: 16px 18px; }
   .pipe h3 { font-size: 15px; margin-bottom: 4px; }
   .pipe p { color: #94a3b8; font-size: 13px; margin-bottom: 12px; }
+  .pipe .cmd { color: #cbd5e1; font-size: 12px; margin: -6px 0 12px; }
+  .pipe .cmd code { background: #1e293b; border-radius: 4px; padding: 2px 6px; color: #e2e8f0; }
   .chain { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
   .chip { background: #1e293b; border-radius: 999px; padding: 6px 12px; font-size: 12.5px; border: 1px solid #334155; border-left: 3px solid var(--c); cursor: pointer; color: inherit; font-family: inherit; }
   .chip:hover { background: #334155; }
@@ -272,6 +274,7 @@ function buildPipes() {
   document.getElementById("pipes").innerHTML = C.pipelines.map(p => `
     <div class="pipe">
       <h3>${esc(p.name)}</h3><p>${esc(p.goal)}</p>
+      ${p.command ? `<p class="cmd">Run in Claude Code: <code>/pipelines:${esc(p.command)} &lt;your context&gt;</code></p>` : ""}
       <div class="chain">${p.steps.map((s, i) => (i ? `<span class="arrow">→</span>` : "") + (typeof s === "string" ? chipFor(s) : `<span class="chip gate">✋ ${esc(s.gate)}</span>`)).join("")}</div>
     </div>`).join("") + `<div class="instructions">✋ = mandatory human approval · dashed = planned, not in the repo yet</div>`;
 }

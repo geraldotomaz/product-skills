@@ -53,6 +53,7 @@
   "pipelines": [
     {
       "name": "New AI feature, idea to merged PR",
+      "command": "idea-to-pr",
       "goal": "Take a problem through discovery, a go/no-go gate, design, build and multi-agent review.",
       "steps": [
         "market-mining",
@@ -78,6 +79,7 @@
     },
     {
       "name": "Strategy to roadmap",
+      "command": "strategy-to-roadmap",
       "goal": "Diagnose the position, choose where to play, set decision rights and outcome OKRs, and tell the story to execs and the board.",
       "steps": [
         "market-mining",
@@ -92,6 +94,7 @@
     },
     {
       "name": "Market discovery to positioning",
+      "command": "discovery-to-positioning",
       "goal": "Mine public conversations for pains and language, validate with interviews, then turn evidence into positioning and bets.",
       "steps": [
         "market-mining",
@@ -106,6 +109,7 @@
     },
     {
       "name": "Pricing and monetization change",
+      "command": "pricing-change",
       "goal": "Decide what to charge for, test it, and check consumer-law exposure before launch.",
       "steps": [
         "growth-model",
@@ -121,6 +125,7 @@
     },
     {
       "name": "Launch and go-to-market",
+      "command": "launch-gtm",
       "goal": "Positioning, messaging and channel plan for a release.",
       "steps": [
         "positioning-and-messaging",
@@ -134,6 +139,7 @@
     },
     {
       "name": "Terms of service from code",
+      "command": "terms-from-code",
       "goal": "Audit what the product actually does and draft terms and privacy text that match it.",
       "steps": [
         "legal-terms",
@@ -144,6 +150,7 @@
     },
     {
       "name": "Growth diagnosis and conversion",
+      "command": "growth-diagnosis",
       "goal": "Find the biggest leak in the funnel with trusted data, fix conversion, and test the change.",
       "steps": [
         "product-analytics",
@@ -158,6 +165,7 @@
     },
     {
       "name": "AI code review before merge",
+      "command": "code-review",
       "goal": "Trace flows, ask risk questions about trust boundaries, model behavior and cost, back model changes with evals, and decide ship / flag / fix / block.",
       "steps": [
         "backend-engineer",

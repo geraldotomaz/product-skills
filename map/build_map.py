@@ -11,6 +11,7 @@ Reads:
   map/pipelines.json   (phases, colours, curated pipelines)
 """
 import json
+import sys
 import re
 from pathlib import Path
 
@@ -106,6 +107,9 @@ def main():
     for i in items:
         kinds[i["kind"]] = kinds.get(i["kind"], 0) + 1
     print(f"map/index.html: {len(items)} items {kinds}")
+    sys.path.insert(0, str(ROOT / "tools"))
+    import build_commands
+    build_commands.main()
 
 
 if __name__ == "__main__":

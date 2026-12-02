@@ -76,6 +76,14 @@ for path in skill_files():
 
 # pipelines
 pipes = json.loads((ROOT / "map" / "pipelines.json").read_text(encoding="utf-8"))
+cmds = [p.get("command") for p in pipes.get("pipelines", [])]
+for c in cmds:
+    if not c or not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", c):
+        err("map/pipelines.json", f"pipeline command '{c}' missing or not kebab-case")
+    elif not (ROOT / "pipelines" / "commands" / f"{c}.md").exists():
+        err("pipelines/commands", f"missing {c}.md; run python3 map/build_map.py")
+if len(set(cmds)) != len(cmds):
+    err("map/pipelines.json", "duplicate pipeline command names")
 for p in pipes.get("pipelines", []):
     for step in p.get("steps", []):
         if isinstance(step, str) and step not in names:

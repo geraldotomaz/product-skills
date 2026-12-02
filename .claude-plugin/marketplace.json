@@ -87,6 +87,11 @@
       "skills": [
         "./extras/engineering"
       ]
+    },
+    {
+      "name": "pipelines",
+      "source": "./pipelines",
+      "description": "Commands that run the curated skill pipelines end to end, stopping at every gate for your decision. Install the category plugins the pipeline uses too."
     }
   ]
 }
