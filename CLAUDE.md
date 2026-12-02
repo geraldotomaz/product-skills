@@ -15,11 +15,15 @@ skills/<category>/<skill>/scripts/     helpers (only where a skill needs them)
 map/build_map.py                       builds map/index.html and the README catalog
 map/template.html                      map UI (data injected at /*__DATA__*/null)
 map/pipelines.json                     phases, category colours, curated pipelines
+extras/<category>/<skill>/             stack-specific skills, not in the default install
+.claude-plugin/marketplace.json        one Claude Code plugin per category
+tools/validate.py                      checks skills, pipelines, marketplace, secrets
 ```
 
-Categories in use: `ai`, `design`, `engineering`, `growth`, `gtm`, `legal`,
-`product`, `research`, `review`. Adding a category means adding it to
-`category_phase` and the colour map in `map/pipelines.json`.
+Categories in use: `ai`, `design`, `growth`, `gtm`, `legal`, `product`,
+`research`, `review`, plus `engineering` under `extras/`. Adding a category
+means adding it to `category_phase` and the colour map in `map/pipelines.json`
+and a plugin entry in `.claude-plugin/marketplace.json`.
 
 ## Writing a skill
 
@@ -64,14 +68,17 @@ Categories in use: `ai`, `design`, `engineering`, `growth`, `gtm`, `legal`,
 
 ```bash
 python3 map/build_map.py
+python3 tools/validate.py
+claude plugin validate --strict .
 ```
 
 This regenerates `map/index.html` and the catalog table in `README.md`
 between `<!-- catalog:start -->` and `<!-- catalog:end -->`. Never edit that
-table by hand. Then check:
+table by hand. `tools/validate.py` (also run in CI) checks names, descriptions,
+length, links, pipeline references, marketplace coverage, secrets and emails.
+Then check by hand:
 
-- every skill name mentioned in `map/pipelines.json` exists;
-- no skill links to a skill that was removed (`grep -rn "<old-name>" skills map`);
+- no skill mentions a skill that was removed (`grep -rn "<old-name>" skills extras map`);
 - the map opens without console errors (serve `map/` with
   `python3 -m http.server` and open `index.html`).
 

@@ -5,6 +5,7 @@ Usage: python3 map/build_map.py   (no dependencies; standard library only)
 
 Reads:
   skills/<category>/<name>/SKILL.md
+  extras/<category>/<name>/SKILL.md   (optional, stack-specific; marked "extra")
   agents/*.md
   commands/*.md
   map/pipelines.json   (phases, colours, curated pipelines)
@@ -43,7 +44,7 @@ def parse_frontmatter(text):
 def collect():
     items = []
 
-    def add(path, kind, category):
+    def add(path, kind, category, extra=False):
         meta, body = parse_frontmatter(path.read_text(encoding="utf-8"))
         name = meta.get("name") or (path.parent.name if kind == "skill" else path.stem)
         refs = path.parent / "references" if kind == "skill" else None
@@ -57,11 +58,14 @@ def collect():
             "path": str(path.relative_to(ROOT)),
             "lines": body.count("\n") + 1,
             "references": sorted(p.name for p in refs.glob("*.md")) if refs and refs.is_dir() else [],
+            "extra": extra,
             "_body": body,
         })
 
     for p in sorted((ROOT / "skills").glob("*/*/SKILL.md")):
         add(p, "skill", p.parent.parent.name)
+    for p in sorted((ROOT / "extras").glob("*/*/SKILL.md")):
+        add(p, "skill", p.parent.parent.name, extra=True)
     for p in sorted((ROOT / "agents").glob("*.md")) if (ROOT / "agents").is_dir() else []:
         add(p, "agent", "review" if "review" in p.stem else "engineering")
     for p in sorted((ROOT / "commands").glob("*.md")) if (ROOT / "commands").is_dir() else []:
@@ -92,9 +96,10 @@ def main():
         start, end = "<!-- catalog:start -->", "<!-- catalog:end -->"
         if start in text and end in text:
             rows = ["| Category | Skill | What it does |", "|---|---|---|"]
-            for i in sorted(items, key=lambda x: (x["category"], x["name"])):
+            for i in sorted(items, key=lambda x: (x.get("extra", False), x["category"], x["name"])):
                 desc = re.split(r"(?<=\.)\s", i["description"], maxsplit=1)[0].replace("|", "\\|")
-                rows.append(f"| {i['category']} | [`{i['name']}`]({i['path']}) | {desc} |")
+                cat = i["category"] + (" (extra)" if i.get("extra") else "")
+                rows.append(f"| {cat} | [`{i['name']}`]({i['path']}) | {desc} |")
             text = text.split(start)[0] + start + "\n" + "\n".join(rows) + "\n" + end + text.split(end)[1]
             readme.write_text(text, encoding="utf-8")
     kinds = {}

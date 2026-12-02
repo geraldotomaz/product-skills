@@ -22,12 +22,31 @@ These are the working methods I use to discover, decide, design, build, ship and
 
 ## Install
 
+Start with one skill, see if it helps, then add more. Every skill works on its own.
+
+**Claude Code (plugin, auto-updates):**
+
+```text
+/plugin marketplace add geraldotomaz/product-skills
+/plugin install growth@product-skills
+```
+
+Plugins by category: `ai`, `design`, `growth`, `gtm`, `legal`, `product`, `research`, `review`. `engineering-extras` holds stack-specific skills (Python/FastAPI, Next.js, Playwright); install it only if that is your stack.
+
+**Claude Code, Codex, Cursor and other agents ([`skills` CLI](https://github.com/vercel-labs/skills)):**
+
+```bash
+# one skill
+npx skills add geraldotomaz/product-skills --skill pricing
+# a few, for Codex
+npx skills add geraldotomaz/product-skills --skill pricing --skill retention -a codex
+```
+
+**claude.ai and Claude Desktop:** zip one skill folder and upload it in Claude's settings, under Skills.
+
 ```bash
 git clone https://github.com/geraldotomaz/product-skills.git
-# all skills, for every project:
-cp -R product-skills/skills/*/* ~/.claude/skills/
-# or only some, for one project:
-cp -R product-skills/skills/growth/pricing your-project/.claude/skills/
+cd product-skills/skills/growth && zip -r pricing.zip pricing
 ```
 
 Claude Code picks a skill up when your request matches its description. For example:
@@ -45,9 +64,6 @@ Claude Code picks a skill up when your request matches its description. For exam
 | design | [`ui-designer`](skills/design/ui-designer/SKILL.md) | Visual interface design and review — hierarchy, type scale, spacing system, color and contrast in light and dark themes, layout and responsive grids, component states, motion that respects reduced-motion, data display, and a final polish checklist. |
 | design | [`ux-designer`](skills/design/ux-designer/SKILL.md) | Designs and reviews user flows and interaction design — understanding the user and their job, mapping every step with all five states (empty, loading, partial, error, success), reducing cognitive load, designing decisions, forms and onboarding, writing microcopy, meeting WCAG 2.2 AA, and choosing AI interaction patterns (chat vs structured UI, showing uncertainty, confirming consequential actions, editable AI proposals, undo). |
 | design | [`ux-research`](skills/design/ux-research/SKILL.md) | Plans, runs and synthesizes primary user research, working backwards from the product decision it must inform. |
-| engineering | [`backend-engineer`](skills/engineering/backend-engineer/SKILL.md) | Implements and reviews backend features in a Python service stack (FastAPI, SQLAlchemy 2, Alembic, Celery/Redis, LLM calls through a provider wrapper) with production-grade guardrails — reuse-first search, strict typing, query budgets, safe migrations, background-job wiring checklists and tests that separate deterministic code from LLM behavior. |
-| engineering | [`e2e-runner`](skills/engineering/e2e-runner/SKILL.md) | Writes, runs and maintains Playwright browser tests across three layers — UI integration with mocked APIs (PR-blocking), visual screenshot capture (informational) and real-stack E2E (critical journeys only) — routing each new scenario to the cheapest layer, enforcing i18n-tolerant selectors and auto-waiting, triaging flaky tests, and testing streamed AI chat and Generative UI components. |
-| engineering | [`frontend-engineer`](skills/engineering/frontend-engineer/SKILL.md) | Builds and reviews web frontend features in Next.js (App Router), React and strict TypeScript with Tailwind — reuse-first components, every screen in all five states, data fetching through hooks, i18n, accessibility, and tests that actually cover component wiring. |
 | growth | [`conversion-optimization`](skills/growth/conversion-optimization/SKILL.md) | Audits and improves conversion on landing pages, pricing pages, signup flows, checkout and other forms. |
 | growth | [`growth-model`](skills/growth/growth-model/SKILL.md) | Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. |
 | growth | [`monetization-strategy`](skills/growth/monetization-strategy/SKILL.md) | Designs and analyzes how a product captures value. |
@@ -67,6 +83,9 @@ Claude Code picks a skill up when your request matches its description. For exam
 | product | [`product-strategy`](skills/product/product-strategy/SKILL.md) | Builds and pressure-tests a product strategy end to end. |
 | research | [`market-mining`](skills/research/market-mining/SKILL.md) | End-to-end secondary market research at scale — mine Reddit (via the Arctic Shift archive), YouTube comments and app-store reviews to map an ICP's pains, jobs-to-be-done, competitors and exact language, then synthesize into source reports, a comparative synthesis and an atomic-research insight base with confidence levels. |
 | review | [`ai-code-review`](skills/review/ai-code-review/SKILL.md) | Reviews a pull request, branch or local diff as a merge gate for products that ship LLM features and AI-written code. |
+| engineering (extra) | [`backend-engineer`](extras/engineering/backend-engineer/SKILL.md) | Implements and reviews backend features in a Python service stack (FastAPI, SQLAlchemy 2, Alembic, Celery/Redis, LLM calls through a provider wrapper) with production-grade guardrails — reuse-first search, strict typing, query budgets, safe migrations, background-job wiring checklists and tests that separate deterministic code from LLM behavior. |
+| engineering (extra) | [`e2e-runner`](extras/engineering/e2e-runner/SKILL.md) | Writes, runs and maintains Playwright browser tests across three layers — UI integration with mocked APIs (PR-blocking), visual screenshot capture (informational) and real-stack E2E (critical journeys only) — routing each new scenario to the cheapest layer, enforcing i18n-tolerant selectors and auto-waiting, triaging flaky tests, and testing streamed AI chat and Generative UI components. |
+| engineering (extra) | [`frontend-engineer`](extras/engineering/frontend-engineer/SKILL.md) | Builds and reviews web frontend features in Next.js (App Router), React and strict TypeScript with Tailwind — reuse-first components, every screen in all five states, data fetching through hooks, i18n, accessibility, and tests that actually cover component wiring. |
 <!-- catalog:end -->
 
 ## Pipelines
@@ -93,7 +112,12 @@ python3 map/build_map.py
 skills/<category>/<skill>/SKILL.md   the skill (≤ ~300 lines)
 skills/<category>/<skill>/references/ detail loaded only when needed
 skills/<category>/<skill>/scripts/    helpers (market-mining only)
+extras/engineering/                   stack-specific skills, not installed by default
+.claude-plugin/marketplace.json       one Claude Code plugin per category
 map/                                  interactive map + generator
+tools/validate.py                     checks skills, pipelines and the marketplace (runs in CI)
+docs/                                 strategy, architecture and evaluation plan
+evals/                                evaluation tasks
 ```
 
 Contributing with Claude Code? Read [CLAUDE.md](CLAUDE.md) first: it holds the format and content rules every skill follows.

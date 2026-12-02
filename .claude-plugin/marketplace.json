@@ -1,0 +1,92 @@
+{
+  "name": "product-skills",
+  "owner": {
+    "name": "Geraldo Tomaz"
+  },
+  "metadata": {
+    "description": "Claude Code skills for AI-native product teams, from discovery to growth."
+  },
+  "plugins": [
+    {
+      "name": "ai",
+      "description": "Evaluate LLM features and agents: golden sets, calibrated LLM judges, CI gates.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/ai"
+      ]
+    },
+    {
+      "name": "design",
+      "description": "UX research, interaction and visual design, design systems.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/design"
+      ]
+    },
+    {
+      "name": "growth",
+      "description": "Growth model, retention, analytics, conversion, monetization, pricing and SaaS metrics.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/growth"
+      ]
+    },
+    {
+      "name": "gtm",
+      "description": "Positioning, go-to-market execution, SEO strategy and strategic storytelling.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/gtm"
+      ]
+    },
+    {
+      "name": "legal",
+      "description": "Terms of use grounded in what the product actually does.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/legal"
+      ]
+    },
+    {
+      "name": "product",
+      "description": "Product strategy, leadership, AI product management and initiative planning.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/product"
+      ]
+    },
+    {
+      "name": "research",
+      "description": "Secondary market research mined from Reddit, app reviews and YouTube.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/research"
+      ]
+    },
+    {
+      "name": "review",
+      "description": "Merge-gate code review for products that ship LLM features.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/review"
+      ]
+    },
+    {
+      "name": "engineering-extras",
+      "description": "Stack-specific engineering skills (Python/FastAPI backend, Next.js frontend, Playwright). Install only if you use this stack.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./extras/engineering"
+      ]
+    }
+  ]
+}
