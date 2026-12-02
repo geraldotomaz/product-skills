@@ -33,10 +33,10 @@ GRADERS_V2 = {
     "V2": {"has-percentage": r"\d+(\.\d+)?\s*%"},
     "V3": {"paid-payback-margin": r"1[45]\.\d"},
     "V4": {"d30-nday": r"19\.[4-6]"},
-    "V5": {"threshold-4-or-5": r"(?i)\b[45]\+?\s*(or more\s+)?lessons"},
+    "V5": {"threshold-4-or-5": r"\b[45]\+?\s*(or more\s+)?lessons"},
     "V6": {"mentions-duplicates": r"(duplicat|mirror)"},
     "V7": {"break-even": r"(5\.[78]\d*\s*%|3\.9[34]\d*\s*%)"},
-    "V8": {"team-flagged": r"(?i)\bteam\b"},
+    "V8": {"team-flagged": r"\bteam\b"},
 }
 
 # key-number checks (JavaScript regex, matched against answer.md)
