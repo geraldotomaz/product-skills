@@ -54,6 +54,8 @@ Claude Code picks a skill up when your request matches its description. For exam
 - "review this PR before merge" uses `ai-code-review`;
 - "is our Copilot getting better?" uses `llm-evals`.
 
+Broad questions ("how engaged are our users?") often get answered without any skill. For analysis work where you want the skill's method and conventions applied every time, name the skill: "use the retention skill to …", or `/growth:retention …` in Claude Code. Our tests found that a skill changes the method the agent uses, not the accuracy of its arithmetic, and only when it is invoked (see `evals/premise/`).
+
 ## Skills
 
 <!-- catalog:start -->

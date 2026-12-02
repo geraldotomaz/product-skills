@@ -2,9 +2,13 @@
 
 Quantitative methods that are standard in growth and monetization practice but missing or only named (without formula and decision rule) in the current skills. Backlog for stage S1, to be written in our own words with fictional examples. Order within each skill = expected value to users.
 
+**Lesson from the method tests (2026-12-02, `evals/premise/RESULTS-run3.md`, `RESULTS-run4.md`):** a method changes agent behavior only when its decision rule is in the SKILL.md body and the skill fires. Put the rule and default convention in the body; keep formulas and examples in `references/`.
+
+Also done 2026-12-02: SaaS metric conventions (paying now, margin LTV, payback, NRR/GRR) in `saas-metrics-and-bizops`; cohort layer-cake model in `growth-model`; natural-frequency histogram in `retention` (engagement).
+
 | Skill | Add | Status today |
 |---|---|---|
-| `retention` (`references/activation.md`) | Threshold sweep with risk ratio / odds ratio and 95% CI; "Venn" overlap score; cohort-level activation regression (R²); age eligibility rule | Habit matrix, PPV and NPV present |
+| `retention` (`references/activation.md`) | Threshold sweep with risk ratio / odds ratio and 95% CI; "Venn" overlap score; cohort-level activation regression (R²); age eligibility rule | **Done 2026-12-02** (threshold sweep, RR/OR with CI, phi rule, eligibility, candidate unit); Venn score and regression still open |
 | `retention` (`activation.md`) | Define moments backwards (habit → aha → setup), each with a plain-language statement and an "X in Y" metric; aha with a quality filter; prune rules (low correlation, small samples); activation survival by segment with step-drop reading rules | Partial |
 | `retention` (`resurrection`) | Voluntary vs involuntary dormancy; churn = dormant beyond N periods; resurrection probability by time dormant; recovering never-activated users as a separate flow | Partial |
 | `retention` (`churn-diagnosis.md`, `engagement.md`) | Five cohort views (absolute, %, relative change, vs average) and heatmap patterns; engagement LTV per cohort; natural-frequency histogram procedure | Partial |

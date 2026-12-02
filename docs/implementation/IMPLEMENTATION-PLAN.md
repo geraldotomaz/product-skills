@@ -7,14 +7,14 @@ Revision 2. Covers stage S0 in detail; later stages are planned only after the S
 | # | Task | Files | Done when | Owner action |
 |---|---|---|---|---|
 | 1 | Provenance decision for 3 DuoAI-adapted skills | `skills/engineering/*`, `CREDITS.md`, README, `docs/architecture/SECURITY.md` | **Done 2026-12-01:** permission granted by DuoAI's CEO; noted in `CREDITS.md` | — |
-| 2 | Move engineering skills to `extras/` | `extras/engineering/*`, `map/build_map.py` (include extras with a flag), README | Default install and plugin list contain product skills only; map still shows extras | — |
-| 3 | Install docs for every surface | README | Tested by hand: Claude Code (`/plugin`), `npx skills add` (Codex, Cursor), claude.ai/Desktop zip upload | — |
-| 4 | Marketplace file | `.claude-plugin/marketplace.json` | `claude plugin validate --strict` passes; one category installs locally | — |
-| 5 | Validator | `tools/validate.py` (~100 lines), called by `build_map.py` | Fails on broken pipeline reference, >1,024-char description, missing "Use when", name/folder mismatch | — |
-| 6 | CI | `.github/workflows/validate.yml` (actions pinned by SHA) | Runs validator and checks generated files are committed | **Approve push** |
-| 7 | Premise test | `evals/premise/` tasks, subscriptions CSV + events CSV fixtures, hand-worked answers (spreadsheet), run notes | 12 tasks (6 economics, 6 growth) × 2 arms × 3 trials read and scored by hand; verdict per area | **Approve spend after estimate** |
+| 2 | Move engineering skills to `extras/` | `extras/engineering/*`, `map/build_map.py` (include extras with a flag), README | **Done**. Default install and plugin list contain product skills only; map still shows extras | — |
+| 3 | Install docs for every surface | README | **Done** (marketplace install tested in an isolated config). Tested by hand: Claude Code (`/plugin`), `npx skills add` (Codex, Cursor), claude.ai/Desktop zip upload | — |
+| 4 | Marketplace file | `.claude-plugin/marketplace.json` | **Done**. `claude plugin validate --strict` passes; one category installs locally | — |
+| 5 | Validator | `tools/validate.py` (~100 lines), called by `build_map.py` | **Done** (`tools/validate.py`). Fails on broken pipeline reference, >1,024-char description, missing "Use when", name/folder mismatch | — |
+| 6 | CI | `.github/workflows/validate.yml` (actions pinned by SHA) | **Done locally; push pending owner approval**. Runs validator and checks generated files are committed | **Approve push** |
+| 7 | Premise test | `evals/premise/` tasks, subscriptions CSV + events CSV fixtures, hand-worked answers (spreadsheet), run notes | **Done 2026-12-02:** three rounds plus one method batch, $15.73 total; see `evals/premise/RESULTS-run*.md`. 12 tasks (6 economics, 6 growth) × 2 arms × 3 trials read and scored by hand; verdict per area | **Approve spend after estimate** |
 | 8 | Leader conversations | private notes (not in repo) | 5 conversations logged | **Owner runs them** |
-| 9 | Fix docs to match | README tagline, `CLAUDE.md` | Consistent with vision and new layout | — |
+| 9 | Fix docs to match | README tagline, `CLAUDE.md` | **Done**. Consistent with vision and new layout | — |
 
 ## Not in S0 (deferred)
 
