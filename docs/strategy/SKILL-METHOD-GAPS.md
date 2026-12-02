@@ -1,0 +1,23 @@
+# Method gaps in the public skills
+
+Quantitative methods that are standard in growth and monetization practice but missing or only named (without formula and decision rule) in the current skills. Backlog for stage S1, to be written in our own words with fictional examples. Order within each skill = expected value to users.
+
+| Skill | Add | Status today |
+|---|---|---|
+| `retention` (`references/activation.md`) | Threshold sweep with risk ratio / odds ratio and 95% CI; "Venn" overlap score; cohort-level activation regression (R²); age eligibility rule | Habit matrix, PPV and NPV present |
+| `retention` (`activation.md`) | Define moments backwards (habit → aha → setup), each with a plain-language statement and an "X in Y" metric; aha with a quality filter; prune rules (low correlation, small samples); activation survival by segment with step-drop reading rules | Partial |
+| `retention` (`resurrection`) | Voluntary vs involuntary dormancy; churn = dormant beyond N periods; resurrection probability by time dormant; recovering never-activated users as a separate flow | Partial |
+| `retention` (`churn-diagnosis.md`, `engagement.md`) | Five cohort views (absolute, %, relative change, vs average) and heatmap patterns; engagement LTV per cohort; natural-frequency histogram procedure | Partial |
+| `growth-model` (`references/quantitative-model.md`, new) | Weekly bottom-up model: loops fed by last period's actives and content stock, retention by cohort age, key-action maturation by cohort age, engagement-state mix; decay of the starting base; scenario and sensitivity | Absent |
+| `growth-model` (`references/acquisition-loops.md`) | Growth multiplier 1/(1−V) and horizon-adjusted version; viral k = i × c read by cohort; ROAS by cohort; word-of-mouth coefficient with regression check; layer-cake projection model | Loops described qualitatively |
+| `growth-model` | One ICE convention (state it) | Uses product; other common use is the mean |
+| `conversion-optimization` | Bayesian Beta-Binomial read (P(beats control), uplift interval, expected-loss stopping rule); A/B/n sample multiplier and Bonferroni; triggered analysis; per-field form friction metrics; weighted scorecard | Frequentist basics only |
+| `monetization-strategy` (`references/pricing-research.md`) | Van Westendorp intersections; conjoint sample size, fit and marginal willingness to pay; paywall exposure rate; free-vs-paid value diagnosis rules | Partial |
+| `pricing` (`references/pricing-math.md`) | Time-to-convert distribution with Kaplan–Meier for discount triggers | Absent |
+| `product-analytics` | NPS; Kaplan–Meier time-to-event; trial conversion traced by first paid charge; flow vs stock for plan mix; entitlement MRR vs collected cash; bounded estimates when only a proxy exists | Partial |
+| `saas-metrics-and-bizops` | "Paying now" = last paid charge within cycle + grace; calibrate a loop model against actuals before projecting; state the payback and LTV convention used | Formulas present, conventions implicit |
+| `product-strategy` | Product-market-fit survey threshold with segment recompute; monetization ladder (order-of-magnitude ARPPU steps) as a strategy dimension | Absent |
+| `product-leadership` | Decision budget (impact × reversibility), decision circles, decision journal with process-vs-luck review (also the seed of the product ledger `decision` record) | Partial |
+| `saas-metrics-and-bizops` | Driver trees (revenue, new, active users) and shortlisting KPIs by correlation with the outcome | Absent |
+
+All additions go into `references/` to keep each `SKILL.md` short, since evidence suggests long skills can hurt agent performance. Each addition is also a candidate definition for `DEFINITIONS.md` and, if `product-calc` is built, a tested function.
