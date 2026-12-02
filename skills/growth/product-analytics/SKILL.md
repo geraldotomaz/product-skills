@@ -1,6 +1,6 @@
 ---
 name: product-analytics
-description: Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar). Covers metric trees and north-star metrics, precise metric definitions (numerator, denominator, window, filters), event taxonomy and tracking plans, data-quality checks before a number is trusted, segmentation and cohort analysis, step-by-step diagnosis of a metric change, common measurement traps, query hygiene, and a decision memo with a stated confidence level. Use when someone asks "why did this metric drop/spike", before writing the first query of any analysis, when defining or auditing a KPI or north-star metric, when writing or reviewing a tracking plan or event names, when building a BI card or dashboard, or before a number leaves the team in a report, deck or memo.
+description: Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar). Covers metric trees and north-star metrics, precise metric definitions (numerator, denominator, window, filters), event taxonomy and tracking plans, data-quality checks before a number is trusted, segmentation and cohort analysis, step-by-step diagnosis of a metric change, common measurement traps, query hygiene, and a decision memo with a stated confidence level. Use when someone asks "why did this metric drop/spike", whether an A/B test result means we should ship, before writing the first query of any analysis, when defining or auditing a KPI or north-star metric, when writing or reviewing a tracking plan or event names, when building a BI card or dashboard, or before a number leaves the team in a report, deck or memo.
 version: 1.0.0
 license: MIT
 ---
@@ -178,6 +178,14 @@ change is explained:
 7. **Confirm with a second cut** that would look different if you were wrong.
 
 Read `references/segmentation-and-cohorts.md` for the full diagnosis worksheet.
+
+### Reading an experiment result
+
+Check sample ratio mismatch first (chi-square, observed vs planned split; p <
+0.01 = not readable: report the mismatch and likely causes, not a lift). Then
+the lift with a 95% interval and monthly impact; optionally P(beats control)
+and expected loss (Beta-Binomial); Bonferroni for 3+ arms; guardrails and
+novelty. Formulas: `references/experiment-readout.md`.
 
 ## Step 6: Challenge the finding
 

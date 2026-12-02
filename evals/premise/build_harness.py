@@ -15,8 +15,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-ROUND = 4 if "--round4" in sys.argv else 3 if "--round3" in sys.argv else 2 if "--round2" in sys.argv else 1
-OUT = HERE / "harness" / {1: "growth", 2: "growth-v2", 3: "growth-v3", 4: "growth-v4"}[ROUND]
+ROUND = 5 if "--round5" in sys.argv else 4 if "--round4" in sys.argv else 3 if "--round3" in sys.argv else 2 if "--round2" in sys.argv else 1
+OUT = HERE / "harness" / {1: "growth", 2: "growth-v2", 3: "growth-v3", 4: "growth-v4", 5: "growth-v5"}[ROUND]
 
 PREAMBLE = ("The folder `data/` contains an export from Acme Learning, a fictional subscription company. "
             "`data/README.md` describes the files. Answer the question below. Show the final numbers clearly "
@@ -45,6 +45,10 @@ GRADERS_V3 = {
     "W3": {"power-share": r"20\.6", "core-share": r"48\.0"},
 }
 
+_SRM = {"srm-flagged": r"(sample ratio|SRM)"}
+_WB = {"holdout": r"(holdout|hold-out|control group)"}
+GRADERS_V5 = {"Y1": _SRM, "Z1": _SRM, "Y2": _WB, "Z2": _WB}
+
 # key-number checks (JavaScript regex, matched against answer.md)
 GRADERS = {
     "E1": {"ending-mrr": r"63[,.]?87[23]", "churned-mrr": r"2[,.]?03[23]", "reactivation": r"\b166\b"},
@@ -63,7 +67,7 @@ GRADERS = {
 
 
 def prompts():
-    text = (HERE / {1: "prompts.md", 2: "prompts-v2.md", 3: "prompts-v3.md", 4: "prompts-v4.md"}[ROUND]).read_text(encoding="utf-8")
+    text = (HERE / {1: "prompts.md", 2: "prompts-v2.md", 3: "prompts-v3.md", 4: "prompts-v4.md", 5: "prompts-v5.md"}[ROUND]).read_text(encoding="utf-8")
     out = {}
     for m in re.finditer(r"^## (\w\d) — [^\n]*\n(.*?)(?=^## |\Z)", text, re.S | re.M):
         out[m.group(1)] = m.group(2).strip()
@@ -81,7 +85,7 @@ def main():
     gen = (HERE / "generate.py").read_text(encoding="utf-8")
     readme = (HERE / "data" / "README.md").read_text(encoding="utf-8")
     assert "PYGEN" not in gen and "READMEEOF" not in readme
-    graders = {1: GRADERS, 2: GRADERS_V2, 3: GRADERS_V3, 4: {"X2": GRADERS_V3["W2"], "X3": GRADERS_V3["W3"]}}[ROUND]
+    graders = {1: GRADERS, 2: GRADERS_V2, 3: GRADERS_V3, 4: {"X2": GRADERS_V3["W2"], "X3": GRADERS_V3["W3"]}, 5: GRADERS_V5}[ROUND]
     preamble = PREAMBLE if ROUND == 1 else PREAMBLE_V2
     for case_id, body in prompts().items():
         d = OUT / "evals" / case_id.lower()

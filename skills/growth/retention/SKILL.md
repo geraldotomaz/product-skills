@@ -184,9 +184,9 @@ Read `references/churn-diagnosis.md`.
 
 1. **Gate.** If the curve decays toward zero, a win-back campaign is expensive
    theater; there is no habit to restore. Fix activation first.
-2. **Size honestly.** Start from all inactive users, remove never-activated,
-   remove long-churned, multiply by realistic response, then by the share that
-   re-establishes the habit. The pool is usually a fraction of the first slide.
+2. **Size honestly.** Measure return probability by time dormant (from data;
+   it sets where "churned" starts). Then: inactive users − never-activated −
+   dormant past that point, × response, × share that re-forms the habit.
 3. **Match the offer to the reason they left:** something new that fixes the
    gap, a new use case, an incentive that rewards repeated use (not one
    return), or a natural high-intent moment.

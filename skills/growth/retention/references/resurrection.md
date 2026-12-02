@@ -22,6 +22,25 @@ wrong lever gets chosen.
 
 ## 2. Size the pool honestly
 
+### 2.1 Return probability by time dormant (measure it first)
+
+1. **Dormant** = no core action for D periods in a row, with D from the
+   natural cadence (for a weekly product, 2–3 weeks without activity).
+2. For every user who ever became dormant, record how long they stayed
+   dormant and whether they came back (censored if the data ends first).
+3. For each dormancy length d: P(return | dormant for d) = users who returned
+   after being dormant at least d ÷ users who were ever dormant at least d
+   and could be observed afterwards. Equivalently 1 − (still dormant ÷ ever
+   dormant at d).
+4. Plot it. Where it falls near zero (for example under 2–3% per period), call
+   those users **churned** and drop them from win-back pools; that cut-off is
+   data, not taste.
+5. Split never-activated users out: they never had a habit to restore and
+   need re-onboarding, not a win-back message. Where billing data exists, also
+   split voluntary from involuntary (failed payment) dormancy.
+
+### 2.2 Shrink the pool
+
 Shrink the number step by step and show every step:
 
 1. all inactive users
