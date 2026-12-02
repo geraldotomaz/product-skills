@@ -4,7 +4,7 @@ Quantitative methods that are standard in growth and monetization practice but m
 
 **Lesson from the method tests (2026-12-02, `evals/premise/RESULTS-run3.md`, `RESULTS-run4.md`):** a method changes agent behavior only when its decision rule is in the SKILL.md body and the skill fires. Put the rule and default convention in the body; keep formulas and examples in `references/`.
 
-Also done 2026-12-02: SaaS metric conventions (paying now, margin LTV, payback, NRR/GRR) in `saas-metrics-and-bizops`; cohort layer-cake model in `growth-model`; natural-frequency histogram in `retention` (engagement).
+Also done 2026-12-02: SaaS metric conventions (paying now, margin LTV, payback, NRR/GRR) in `saas-metrics-and-bizops`; cohort layer-cake model in `growth-model`; natural-frequency histogram in `retention` (engagement). Batch 2: experiment readout (SRM, intervals, Bayesian read, Bonferroni) in `product-analytics`; return probability by time dormant in `retention` (resurrection). Results: `evals/premise/RESULTS-run5.md`, `RESULTS-run6.md`.
 
 | Skill | Add | Status today |
 |---|---|---|
