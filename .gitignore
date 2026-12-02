@@ -5,3 +5,7 @@ __pycache__/
 .env
 .env.*
 .review/
+evals/premise/data/*.csv
+evals/premise/answers/
+evals/**/results/
+evals/premise/harness/
