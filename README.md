@@ -4,7 +4,7 @@
 
 These are the working methods I use to discover, decide, design, build, ship and grow AI products, packaged as [Claude Code skills](https://docs.claude.com/en/docs/claude-code/skills) so an agent can apply them with the same rigor every time. Most of them started as internal agents at DuoAI, an AI-native learning startup I co-founded. They were rewritten here to be generic, with fictional examples (a made-up "Acme Learning") and no company data.
 
-**Explore the interactive map:** open [`map/index.html`](map/index.html) locally, or the GitHub Pages version once it is enabled. It has three views:
+**[→ Explore the interactive map](https://geraldotomaz.github.io/product-skills/map/)** (or open [`map/index.html`](map/index.html) locally). It has three views:
 - **Tree:** skills by category.
 - **Flow:** lifecycle phase → category → skill.
 - **Pipelines:** skills chained into workflows, with every human-approval gate marked ✋.
