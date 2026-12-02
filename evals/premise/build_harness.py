@@ -10,16 +10,34 @@ is done by hand from each run's answer.md (kept with --keep-temp).
 """
 import re
 import shutil
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-OUT = HERE / "harness" / "growth"
+ROUND = 2 if "--round2" in sys.argv else 1
+OUT = HERE / "harness" / ("growth-v2" if ROUND == 2 else "growth")
 
 PREAMBLE = ("The folder `data/` contains an export from Acme Learning, a fictional subscription company. "
             "`data/README.md` describes the files. Answer the question below. Show the final numbers clearly "
             "and say which definitions and assumptions you used. Write your final answer, including the "
             "numbers, to `answer.md` in the current folder.")
+
+PREAMBLE_V2 = ("The folder `data/` contains an export from Acme Learning, a fictional subscription company. "
+               "`data/README.md` describes the files. I'm the CEO. Answer my question below and write your "
+               "answer to `answer.md` in the current folder.")
+
+# round 2: weak automatic signals only; RUBRIC-run2.md is the score
+GRADERS_V2 = {
+    "V1": {"nov-mrr": r"66[,.]?11[01]", "oct-end-mrr": r"63[,.]?87[23]"},
+    "V2": {"has-percentage": r"\d+(\.\d+)?\s*%"},
+    "V3": {"paid-payback-margin": r"1[45]\.\d"},
+    "V4": {"d30-nday": r"19\.[4-6]"},
+    "V5": {"threshold-4-or-5": r"(?i)\b[45]\+?\s*(or more\s+)?lessons"},
+    "V6": {"mentions-duplicates": r"(duplicat|mirror)"},
+    "V7": {"break-even": r"(5\.[78]\d*\s*%|3\.9[34]\d*\s*%)"},
+    "V8": {"team-flagged": r"(?i)\bteam\b"},
+}
 
 # key-number checks (JavaScript regex, matched against answer.md)
 GRADERS = {
@@ -39,7 +57,7 @@ GRADERS = {
 
 
 def prompts():
-    text = (HERE / "prompts.md").read_text(encoding="utf-8")
+    text = (HERE / ("prompts-v2.md" if ROUND == 2 else "prompts.md")).read_text(encoding="utf-8")
     out = {}
     for m in re.finditer(r"^## (\w\d) — [^\n]*\n(.*?)(?=^## |\Z)", text, re.S | re.M):
         out[m.group(1)] = m.group(2).strip()
@@ -57,13 +75,15 @@ def main():
     gen = (HERE / "generate.py").read_text(encoding="utf-8")
     readme = (HERE / "data" / "README.md").read_text(encoding="utf-8")
     assert "PYGEN" not in gen and "READMEEOF" not in readme
+    graders = GRADERS_V2 if ROUND == 2 else GRADERS
+    preamble = PREAMBLE_V2 if ROUND == 2 else PREAMBLE
     for case_id, body in prompts().items():
         d = OUT / "evals" / case_id.lower()
         (d / "graders").mkdir(parents=True)
         (d / "prompt.md").write_text(
             "---\nruns: 3\nmax_turns: 40\ntimeout_seconds: 900\n"
             "allowed_tools: [Read, Glob, Grep, Bash, Write, Edit, Skill]\n---\n\n"
-            f"{PREAMBLE}\n\n{body}\n", encoding="utf-8")
+            f"{preamble}\n\n{body}\n", encoding="utf-8")
         (d / "case.yaml").write_text(f'schema_version: "1.1"\nname: {case_id.lower()}\ncontext:\n  scaffold_script: scaffold.sh\n')
         (d / "scaffold.sh").write_text(
             "#!/usr/bin/env bash\nset -euo pipefail\n"
@@ -71,9 +91,11 @@ def main():
             f"cat > \"$G\" <<'PYGEN'\n{gen}\nPYGEN\n"
             'python3 -I "$G" "$PWD/data" > /dev/null\nrm -rf "$(dirname "$G")"\n'
             f"cat > data/README.md <<'READMEEOF'\n{readme}\nREADMEEOF\n")
-        for name, pat in GRADERS[case_id].items():
+        if ROUND == 2:
+            (d / "graders" / "skill-fired.md").write_text("---\ntype: tool_used\ntool: Skill\nmin: 1\narm: with-only\n---\n")
+        for name, pat in graders[case_id].items():
             (d / "graders" / f"{name}.md").write_text(
-                f"---\ntype: regex\ntarget:\n  source: file\n  path: answer.md\npattern: '{pat}'\n---\n")
+                f"---\ntype: regex\ntarget:\n  source: file\n  path: answer.md\npattern: '{pat}'\n" + ("flags: i\n" if ROUND == 2 else "") + "---\n")
     n = len(list((OUT / "evals").iterdir()))
     print(f"harness: {OUT} ({n} cases, {len(list((OUT / 'skills').iterdir()))} skills)")
 
