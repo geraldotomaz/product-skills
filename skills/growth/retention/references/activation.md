@@ -47,7 +47,19 @@ cohorts have reached it.
 | Weekly | Active around month 3 |
 | Monthly | Active around months 6-9 |
 
-Only include users who signed up long enough ago to reach that point.
+Only include users who signed up long enough ago to reach that point, and
+long enough ago that the whole success window is observed (if the data ends
+mid-day, the last complete day is the day before). Users who cannot be
+observed yet are excluded, not counted as lost.
+
+Before counting anything, check for duplicate events (a second tracker,
+a replayed import, the same event id twice). Duplicates inflate exactly the
+counts the thresholds are built on.
+
+State the day convention: "day N" is either the calendar day N days after the
+signup date (signup date = day 0) or the N-th 24-hour window after the signup
+time. Either works; pick one, write it down, and use it for both the threshold
+window and the success window.
 
 ### 2.2 Build the table
 
@@ -70,16 +82,38 @@ long negotiation into a short request.
 
 ### 2.3 Score each candidate
 
-| Measure | Question it answers | Want |
-|---|---|---|
-| **Correlation** with `retained` | Does the threshold move with retention? | Clearly positive; treat < 0.3 as not predictive |
-| **Sample size** | How many users meet it? | Large enough to act on |
-| **Positive predictive value** | Of those who met it, how many retained? | High |
-| **Negative predictive value** | Of those who missed it, how many did not retain? | High |
+For each candidate build the 2×2 table and compute the scores below.
 
-Both predictive values matter. High positive value alone can simply mean most
-people retain anyway; a tiny window often has great positive value and poor
-negative value because many who missed it retained regardless.
+|  | Retained | Not retained |
+|---|---|---|
+| **Met threshold** | a | b |
+| **Missed threshold** | c | d |
+
+| Measure | Formula | Question it answers |
+|---|---|---|
+| **Reach** | a + b, and c + d | Is each group big enough to act on? |
+| **Positive predictive value (PPV)** | a / (a + b) | Of those who met it, how many retained? |
+| **Negative predictive value (NPV)** | d / (c + d) | Of those who missed it, how many did not retain? |
+| **Risk ratio (RR)** | [a / (a + b)] / [c / (c + d)] | How many times more likely to retain if met |
+| **Odds ratio (OR)** | (a · d) / (b · c) | Same direction, on the odds scale |
+| **Phi (correlation)** | (a·d − b·c) / √[(a+b)(c+d)(a+c)(b+d)] | How well the threshold separates retained from not retained |
+
+95% confidence intervals, on the log scale:
+- RR: exp[ln(RR) ± 1.96 · √(1/a − 1/(a+b) + 1/c − 1/(c+d))]
+- OR: exp[ln(OR) ± 1.96 · √(1/a + 1/b + 1/c + 1/d)]
+
+An interval that includes 1 means the threshold does not separate the groups.
+A huge OR with a wide interval usually means one cell is tiny; read it next to
+reach.
+
+**Default selection rule** (state it in the answer, and deviate only with a
+reason): among candidates where both groups have at least 30 users, pick the
+highest phi. Treat phi below 0.3 as not predictive. If two candidates are
+within about 0.01 phi, prefer the one with more reach or the simpler sentence.
+
+Both predictive values matter. High PPV alone can simply mean most people
+retain anyway; a tiny window often has great PPV and poor NPV because many who
+missed it retained regardless.
 
 A quick visual alternative: draw the overlap between "met the threshold" and
 "retained". You want a big overlap, little of the threshold outside retained,
@@ -87,7 +121,7 @@ and a threshold circle that is not tiny.
 
 ### 2.4 Decide
 
-1. Drop candidates below the correlation floor or with unusable samples.
+1. Drop candidates below the phi floor (0.3) or with a group under 30 users.
 2. Look for the **inflection**: the count where correlation jumps. Beyond it,
    gains are small and the sample shrinks.
 3. **Simplify and name.** Between near-equal options pick the one the team can

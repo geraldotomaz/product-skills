@@ -1,6 +1,6 @@
 ---
 name: retention
-description: Diagnoses and improves what happens after acquisition - activation (setup, first value, habit, and validating an activation metric), engagement (frequency, depth and breadth, engagement loops, feature adoption, and a new/current/at-risk/dormant/resurrected user state model), churn diagnosis (cohort curves, flattening vs decaying, segmented curves, leading indicators, voluntary vs involuntary churn including failed payments and dunning, exit surveys) and resurrection (why people come back, triggers, offers, and separating natural from induced return). Includes the measurement traps that make retention numbers lie. Use when retention or churn is worse than expected, when defining or validating an activation metric, when redesigning onboarding or the first session, when deciding which feature to promote to whom, when planning dunning or a cancellation flow, when proposing a win-back campaign, or before publishing any retention or churn number.
+description: Diagnoses and improves what happens after signup - activation (choosing and validating an activation metric with a threshold sweep: PPV, NPV, risk ratio, odds ratio, phi), engagement (frequency, depth, tiers, feature adoption, user states), churn (cohort curves, Day N retention, voluntary vs involuntary churn, dunning, exit surveys) and resurrection (win-back versus natural return). Includes the measurement traps that make retention numbers lie. Use when someone asks what the activation metric should be, how good retention is, for a Day 1, Day 7 or Day 30 or cohort retention number, why churn is high, when redesigning onboarding or the first session, when deciding which feature to promote, when planning dunning, a cancellation flow or a win-back campaign, or before publishing any retention or churn number.
 version: 1.0.0
 license: MIT
 ---
@@ -109,9 +109,11 @@ and improving it shifts the whole curve up for every future cohort.
    `growth-model`; this skill validates the metric and builds the path to it.
 2. **Validate the activation metric.** Build one row per user with a
    long-term retained flag and several candidate thresholds ("did the core
-   action on at least N distinct days in the first D days"). Compare candidates
-   on correlation, sample size, and both predictive values; look for the
-   inflection; then simplify and name it. First value is validated against the
+   action on at least N distinct days in the first D days"). Exclude users
+   who cannot be observed through the success window and remove duplicate
+   events first. Score each candidate on reach, PPV, NPV, risk ratio and odds
+   ratio with 95% intervals, and phi; by default pick the highest phi where
+   both groups have at least 30 users; then simplify and name it. First value is validated against the
    habit metric, setup against first value.
 3. **Treat correlation as a hypothesis.** Run an experiment that pushes more
    people to the threshold and check whether that cohort retains better.
@@ -214,6 +216,10 @@ generic list (denominators, censoring, proxies) is in `product-analytics`.
   wiggles.
 - **Right censoring.** Young cohorts have not had time to reach later periods;
   exclude them from those cells rather than counting them as lost.
+- **Day N has two meanings.** N-day retention (active on day N) and unbounded
+  retention (active on day N or any later day) differ by a factor of three or
+  more. Name the one you report, and say whether day N is a calendar day or
+  a 24-hour window.
 - **Incomplete coverage.** If a product area logs only events and not database
   rows, a query on rows makes active users look dormant. List every product
   area and where it records activity before measuring frequency.
