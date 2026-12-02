@@ -73,8 +73,12 @@ candidate threshold, each 1/0:
 
 (fictional rows)
 
-Explore a range of counts and at least two windows. Count distinct active days
-or weeks rather than raw events, so one long session does not look like a habit.
+Fix the candidate unit and windows before sweeping, and state them: by default
+candidates are "core action on at least N **distinct days** within the first D
+days", with D chosen from the natural cadence (7 for a daily product, 14 for a
+weekly one) and N from 1 upward. Raw event counts ("5 lessons") are a
+comparison, not the default, because one long session should not look like a
+habit. Explore a second window only after the first sweep.
 
 When asking a data team for this, bring the business question, the exact table
 shape, the period, and what the result will decide. A precise shape turns a

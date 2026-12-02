@@ -1,6 +1,6 @@
 ---
 name: growth-model
-description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, natural, prompted and ambient habit loops, acquisition loops (viral, content, paid, sales), product–channel and price–channel alignment, and ICE-scored growth experiments. Use when defining a retention metric or north-star metric, diagnosing weak retention or engagement, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
+description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, habit loops, acquisition loops (viral, content, paid, sales), a cohort layer-cake model that projects active users, product–channel and price–channel alignment, and ICE-scored growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, when defining a retention metric or north-star metric, diagnosing weak retention or engagement, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
 version: 1.0.0
 license: MIT
 ---
@@ -72,6 +72,15 @@ Apply three principles. The details are in `references/acquisition-loops.md`.
 There are four loop types: **viral, content, paid, sales**. Analyze each one by cycle time, conversion at each step, compounding rate, saturation risk and channel dependency.
 
 **Two-sided marketplaces:** focus on supply first when the supply side brings its own demand (for example, creators bring their audiences). Then CAC applies only to the supply side, so you can afford a higher CAC per supplier. Evaluate every initiative by asking: "Does this bring more suppliers, or help existing suppliers bring more demand?"
+
+## Step 4b: Quantitative model
+
+When the question is "how many active users will we have", "what happens if
+retention improves", or a target depends on growth, build the cohort
+layer-cake model in `references/quantitative-model.md`: new activated users
+per period, each cohort decaying on a retention curve by age, loops fed by the
+previous period's actives, the starting base decaying on its own curve (never
+re-added each period), calibrated against recent actuals before projecting.
 
 ## Step 5: Growth experiments
 

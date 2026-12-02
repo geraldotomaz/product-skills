@@ -52,6 +52,23 @@ Three mistakes:
    retention, it is the wrong boundary.
 3. **Assuming three tiers.** There may be two or five.
 
+### 3.1 The natural-frequency histogram (do this first)
+
+1. Pick a window of **28 complete days** ending on the last complete day of
+   data (if the export stops mid-day, that day is excluded).
+2. Include users who signed up before the window started (so everyone could
+   be active on all 28 days) and who were active at least once in the window.
+3. For each user count **distinct active days** on the core action in the
+   window (de-duplicate events first; count days, not events).
+4. Plot the histogram of 1–28 active days with counts, and read its shape:
+   one hump near the natural cadence, a long low tail, or two humps (two use
+   cases or two user types).
+5. Starting cuts for a weekly product: **casual 1–3, core 4–11, power 12+**
+   active days in 28 (less than weekly; weekly to about three times a week;
+   more). For a daily product move the cuts up; for a monthly product use a
+   longer window. Then validate the cuts as below and report the share and
+   count in each tier.
+
 Method: anchor **core** on the natural cadence; set hypotheses one step above
 (power) and below (casual); correlate each with long-term retention and move
 the lines to where the data bends. Report how many users are in each tier and

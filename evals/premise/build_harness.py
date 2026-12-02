@@ -15,8 +15,8 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
-ROUND = 2 if "--round2" in sys.argv else 1
-OUT = HERE / "harness" / ("growth-v2" if ROUND == 2 else "growth")
+ROUND = 3 if "--round3" in sys.argv else 2 if "--round2" in sys.argv else 1
+OUT = HERE / "harness" / {1: "growth", 2: "growth-v2", 3: "growth-v3"}[ROUND]
 
 PREAMBLE = ("The folder `data/` contains an export from Acme Learning, a fictional subscription company. "
             "`data/README.md` describes the files. Answer the question below. Show the final numbers clearly "
@@ -39,6 +39,12 @@ GRADERS_V2 = {
     "V8": {"team-flagged": r"\bteam\b"},
 }
 
+GRADERS_V3 = {
+    "W1": {"paying-292": r"\b292\b"},
+    "W2": {"has-table": r"\|"},
+    "W3": {"power-share": r"20\.6", "core-share": r"48\.0"},
+}
+
 # key-number checks (JavaScript regex, matched against answer.md)
 GRADERS = {
     "E1": {"ending-mrr": r"63[,.]?87[23]", "churned-mrr": r"2[,.]?03[23]", "reactivation": r"\b166\b"},
@@ -57,7 +63,7 @@ GRADERS = {
 
 
 def prompts():
-    text = (HERE / ("prompts-v2.md" if ROUND == 2 else "prompts.md")).read_text(encoding="utf-8")
+    text = (HERE / {1: "prompts.md", 2: "prompts-v2.md", 3: "prompts-v3.md"}[ROUND]).read_text(encoding="utf-8")
     out = {}
     for m in re.finditer(r"^## (\w\d) — [^\n]*\n(.*?)(?=^## |\Z)", text, re.S | re.M):
         out[m.group(1)] = m.group(2).strip()
@@ -75,8 +81,8 @@ def main():
     gen = (HERE / "generate.py").read_text(encoding="utf-8")
     readme = (HERE / "data" / "README.md").read_text(encoding="utf-8")
     assert "PYGEN" not in gen and "READMEEOF" not in readme
-    graders = GRADERS_V2 if ROUND == 2 else GRADERS
-    preamble = PREAMBLE_V2 if ROUND == 2 else PREAMBLE
+    graders = {1: GRADERS, 2: GRADERS_V2, 3: GRADERS_V3}[ROUND]
+    preamble = PREAMBLE if ROUND == 1 else PREAMBLE_V2
     for case_id, body in prompts().items():
         d = OUT / "evals" / case_id.lower()
         (d / "graders").mkdir(parents=True)
@@ -91,11 +97,11 @@ def main():
             f"cat > \"$G\" <<'PYGEN'\n{gen}\nPYGEN\n"
             'python3 -I "$G" "$PWD/data" > /dev/null\nrm -rf "$(dirname "$G")"\n'
             f"cat > data/README.md <<'READMEEOF'\n{readme}\nREADMEEOF\n")
-        if ROUND == 2:
+        if ROUND >= 2:
             (d / "graders" / "skill-fired.md").write_text("---\ntype: tool_used\ntool: Skill\nmin: 1\narm: with-only\n---\n")
         for name, pat in graders[case_id].items():
             (d / "graders" / f"{name}.md").write_text(
-                f"---\ntype: regex\ntarget:\n  source: file\n  path: answer.md\npattern: '{pat}'\n" + ("flags: i\n" if ROUND == 2 else "") + "---\n")
+                f"---\ntype: regex\ntarget:\n  source: file\n  path: answer.md\npattern: '{pat}'\n" + ("flags: i\n" if ROUND >= 2 else "") + "---\n")
     n = len(list((OUT / "evals").iterdir()))
     print(f"harness: {OUT} ({n} cases, {len(list((OUT / 'skills').iterdir()))} skills)")
 

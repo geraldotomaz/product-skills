@@ -1,6 +1,6 @@
 ---
 name: retention
-description: Diagnoses and improves what happens after signup - activation (choosing and validating an activation metric with a threshold sweep: PPV, NPV, risk ratio, odds ratio, phi), engagement (frequency, depth, tiers, feature adoption, user states), churn (cohort curves, Day N retention, voluntary vs involuntary churn, dunning, exit surveys) and resurrection (win-back versus natural return). Includes the measurement traps that make retention numbers lie. Use when someone asks what the activation metric should be, how good retention is, for a Day 1, Day 7 or Day 30 or cohort retention number, why churn is high, when redesigning onboarding or the first session, when deciding which feature to promote, when planning dunning, a cancellation flow or a win-back campaign, or before publishing any retention or churn number.
+description: Diagnoses and improves what happens after signup - activation (choosing and validating an activation metric with a threshold sweep: PPV, NPV, risk ratio, odds ratio, phi), engagement (frequency, depth, tiers, feature adoption, user states), churn (cohort curves, Day N retention, voluntary vs involuntary churn, dunning, exit surveys) and resurrection (win-back versus natural return). Includes the measurement traps that make retention numbers lie. Use when someone asks what the activation metric should be, how good retention is, for a Day 1, Day 7 or Day 30 or cohort retention number, why churn is high, when redesigning onboarding or the first session, when asked how engaged users are, when deciding which feature to promote, when planning dunning, a cancellation flow or a win-back campaign, or before publishing any retention or churn number.
 version: 1.0.0
 license: MIT
 ---
@@ -141,7 +141,9 @@ customers paying the same price can be worth very different things.
 2. **Measure on three levels:** total engagement, engagement per active user
    (plotted next to the active base, so breadth and depth are seen apart), and
    engagement tiers.
-3. **Define tiers from the natural cadence, not from today's distribution,**
+3. **Start from the natural-frequency histogram** (distinct active days in the
+   last 28 complete days, eligible users only), then **define tiers from the
+   natural cadence, not from today's distribution,**
    then validate each boundary against long-term retention. There may be two
    tiers or five; draw lines where the data bends.
 4. **Promote features by retention lift, not by adoption.** A popular feature

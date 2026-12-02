@@ -1,6 +1,6 @@
 ---
 name: saas-metrics-and-bizops
-description: Business operations and finance analyst for SaaS and marketplace products. Builds growth accounting (inflows and outflows between states), PLG funnel reports, cohort and dimensional analyses, unit economics (LTV, CAC, LTV:CAC, payback), investor metrics (ARR vs bookings, billings and revenue, NDR/GDR, Rule of 40, SaaS Magic Number, RPO, bottom-up TAM) and annual plans that turn a revenue target into signup targets. Use when preparing a metrics review or investor update, explaining why a user or revenue count changed, building a cohort chart, sizing a market, checking whether to spend more on sales and marketing, or planning a self-serve-to-sales motion.
+description: Business operations and finance analyst for SaaS and marketplace products. Builds MRR bridges, growth accounting (inflows and outflows between states), PLG funnel reports, cohort and dimensional analyses, unit economics (paying customers, LTV, CAC, LTV:CAC, payback), investor metrics (ARR vs bookings, billings and revenue, NRR/GRR, Rule of 40, SaaS Magic Number, RPO, bottom-up TAM) and annual plans that turn a revenue target into signup targets, with explicit conventions for each metric. Use when someone asks for MRR, NRR, churn, how many paying customers there are, what a customer is worth, whether acquisition pays back, when preparing a metrics review or investor update, explaining why a user or revenue count changed, building a cohort chart, sizing a market, or planning a self-serve-to-sales motion.
 version: 1.0.0
 license: MIT
 ---
@@ -55,12 +55,17 @@ For two-sided products, also test whether demand-side engagement predicts supply
 Funnel: **signup → activation → paid → expansion → retention**. Define each stage with an observable event and a target, and assign an owner team per stage. The full table is in `references/plg-and-sales.md`.
 
 ```
-LTV        = ARPU × average lifetime (months)   [move to per-segment LTV later]
-CAC        = sales and marketing spend / new customers
+LTV        = ARPA × gross margin % / monthly churn rate   (margin LTV, the default; per plan or segment)
+CAC        = acquisition spend / new customers             (channel or blended: say which spend lines)
 LTV:CAC    → aim for > 3:1. Below 1:1 loses money; above 5:1 probably means you are under-investing
-Payback    = CAC / monthly gross margin per customer
-             (aim for under 12 months, ideally under 6; plain ARPU overstates speed)
+Payback    = CAC / (ARPA × gross margin %)
+             (aim for under 12 months, ideally under 6; plain ARPA overstates speed)
 ```
+
+Before computing any of these, read `references/conventions.md`: MRR
+normalization, who counts as paying (successful, non-refunded charge within the
+billing cycle plus grace), churn, LTV and payback variants, NRR/GRR cohorts.
+End every metric answer with a one-line statement of the conventions used.
 
 Be careful: more top-of-funnel volume from lower-quality traffic can *lower* activation and conversion. Always check the net effect across stages.
 
