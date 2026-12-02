@@ -96,6 +96,8 @@ skills/<category>/<skill>/scripts/    helpers (market-mining only)
 map/                                  interactive map + generator
 ```
 
+Contributing with Claude Code? Read [CLAUDE.md](CLAUDE.md) first: it holds the format and content rules every skill follows.
+
 ## Credits
 
 See [CREDITS.md](CREDITS.md). A few skills were adapted from agents I built together with the DuoAI engineering team.
