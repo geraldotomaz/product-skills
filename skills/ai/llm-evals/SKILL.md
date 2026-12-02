@@ -136,8 +136,9 @@ template, calibration math and bias checks.
   re-running the system. Never overwrite the original run.
 
 For generation features where the judge grades against the same criteria the
-generator was given (lesson or prompt generation), see the LLM-as-judge section
-of the `instructional-designer` skill.
+generator was given (lesson or prompt generation), write the judge rubric
+separately from the generator prompt and calibrate it on human-labelled outputs;
+otherwise the judge only confirms the instructions the generator already followed.
 
 ## 5. Run
 

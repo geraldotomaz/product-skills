@@ -56,7 +56,7 @@ Principles:
 4. **Allow skipping** every optional step; remember where the user stopped.
 5. **Empty states are onboarding.** Every first-run empty state teaches the next action.
 6. **Checklists** work for products with several setup steps (creators setting up a course): 3–5 items, the first one already done, each item a real action.
-7. Hand behavioral nudges (reminders, streaks, commitment devices) to `behavioral-designer`.
+7. Treat behavioral nudges (reminders, streaks, commitment devices) as a separate design: never punish absence, and let people turn them off.
 
 ## Microcopy
 

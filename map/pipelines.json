@@ -13,7 +13,6 @@
   "category_phase": {
     "product": "Decide",
     "design": "Design",
-    "learning": "Design",
     "engineering": "Build",
     "review": "Ship",
     "legal": "Ship",
@@ -44,7 +43,6 @@
     "research": "#ca8a04",
     "product": "#3b82f6",
     "design": "#0f766e",
-    "learning": "#7c3aed",
     "engineering": "#b45309",
     "review": "#b91c1c",
     "legal": "#0e7490",
@@ -132,20 +130,6 @@
           "gate": "Human approves anything published or spent"
         },
         "strategic-storytelling"
-      ]
-    },
-    {
-      "name": "AI learning experience",
-      "goal": "Design an AI tutor or community experience with behavior design and LLM-as-judge quality checks.",
-      "steps": [
-        "instructional-designer",
-        "behavioral-designer",
-        "community-designer",
-        "community-engagement",
-        "llm-evals",
-        {
-          "gate": "Human labels the golden set and calibrates the judge"
-        }
       ]
     },
     {

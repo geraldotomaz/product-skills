@@ -59,10 +59,6 @@ Claude Code picks a skill up when your request matches its description. For exam
 | gtm | [`positioning-and-messaging`](skills/gtm/positioning-and-messaging/SKILL.md) | Product marketing strategy. |
 | gtm | [`seo-strategy-planner`](skills/gtm/seo-strategy-planner/SKILL.md) | Plans SEO as a business investment. |
 | gtm | [`strategic-storytelling`](skills/gtm/strategic-storytelling/SKILL.md) | Builds persuasive narratives for internal and external audiences. |
-| learning | [`behavioral-designer`](skills/learning/behavioral-designer/SKILL.md) | Designs and reviews habit and progress mechanics for learning products (challenges, streaks, progress displays, badges, completion moments, reminder emails and banners) using Fogg's B=MAP, Self-Determination Theory as an ethical floor, Goal Gradient, Zeigarnik, Peak-End and tightly limited loss aversion, with a hard 'never punish absence' doctrine. |
-| learning | [`community-designer`](skills/learning/community-designer/SKILL.md) | Designs and audits the structure of an expert-led learning community (which rooms or channels exist, what each is for, one ritual per room, roles, member-directory tags and matching pairs) using McMillan & Chavis sense of community as the rubric, Wenger's communities of practice, lifecycle-stage sizing and a lurker-safe 90-9-1 lens, always in the expert's own vocabulary. |
-| learning | [`community-engagement`](skills/learning/community-engagement/SKILL.md) | Keeps an expert-led learning community alive: writes weekly engagement agendas, discussion prompts, ritual scripts, celebrations and recaps in the expert's voice; diagnoses silent rooms before prescribing; and designs ethical reactivation, using Fogg's B=MAP, Self-Determination Theory, a 90-9-1 segment plan, cooperation motivators and a 'would the member endorse this?' test. |
-| learning | [`instructional-designer`](skills/learning/instructional-designer/SKILL.md) | Designs and QA-reviews AI-generated learning paths that turn an expert's existing content (video transcripts, course outlines, persona prompts) into short, interactive lessons in the expert's own voice, applying adult-learning science invisibly (andragogy, Gagne's 9 events within a step, Kolb's spiral between steps, anti-dropout rules, stimulus diversity). |
 | legal | [`legal-terms`](skills/legal/legal-terms/SKILL.md) | Audits, updates or drafts from scratch a product's Terms of Use (and flags what the Privacy Policy must match), grounded in evidence from the codebase about what the product actually does today and in current regulation (LGPD, Marco Civil, CDC, ECA Digital, GDPR, EU AI Act). |
 | product | [`ai-product-manager`](skills/product/ai-product-manager/SKILL.md) | Acts as a senior product manager for AI-native products. |
 | product | [`feature-strategic-review`](skills/product/feature-strategic-review/SKILL.md) | Runs a strategic review of an existing feature in several phases. |
@@ -82,7 +78,6 @@ Pipelines are defined in [`map/pipelines.json`](map/pipelines.json):
 - pricing change;
 - launch and GTM;
 - growth diagnosis and conversion;
-- AI learning experience;
 - AI code review before merge;
 - terms of service from code.
 
