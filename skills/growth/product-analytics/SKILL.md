@@ -205,8 +205,7 @@ Before anything leaves the team, answer:
    longest. Ask someone, or a separate reviewer agent, to try to break it by
    re-running the queries.
 
-Read `references/measurement-traps.md` for the catalogue of traps and how to
-catch each one.
+Catalogue of traps and how to catch each: `references/measurement-traps.md`.
 
 ## Step 7: Decide, write and close the loop
 

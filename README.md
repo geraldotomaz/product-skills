@@ -26,12 +26,28 @@ Start with one skill, see if it helps, then add more. Every skill works on its o
 
 **Claude Code (plugin, auto-updates):**
 
+One plugin per category. Pick the ones you need (Claude Code 2.1.275 or later):
+
+```text
+/plugin install ai --marketplace geraldotomaz/product-skills
+/plugin install design --marketplace geraldotomaz/product-skills
+/plugin install growth --marketplace geraldotomaz/product-skills
+/plugin install gtm --marketplace geraldotomaz/product-skills
+/plugin install legal --marketplace geraldotomaz/product-skills
+/plugin install product --marketplace geraldotomaz/product-skills
+/plugin install research --marketplace geraldotomaz/product-skills
+/plugin install review --marketplace geraldotomaz/product-skills
+/plugin install engineering-extras --marketplace geraldotomaz/product-skills
+```
+
+`engineering-extras` holds stack-specific skills (Python/FastAPI, Next.js, Playwright); install it only if that is your stack.
+
+On older versions, add the marketplace first, then install by name:
+
 ```text
 /plugin marketplace add geraldotomaz/product-skills
 /plugin install growth@product-skills
 ```
-
-Plugins by category: `ai`, `design`, `growth`, `gtm`, `legal`, `product`, `research`, `review`. `engineering-extras` holds stack-specific skills (Python/FastAPI, Next.js, Playwright); install it only if that is your stack.
 
 **Claude Code, Codex, Cursor and other agents ([`skills` CLI](https://github.com/vercel-labs/skills)):**
 
@@ -61,7 +77,7 @@ Broad questions ("how engaged are our users?") often get answered without any sk
 <!-- catalog:start -->
 | Category | Skill | What it does |
 |---|---|---|
-| ai | [`llm-evals`](skills/ai/llm-evals/SKILL.md) | Designs, runs and gates evaluations for LLM features and agents: decides what belongs in unit tests versus evals, builds golden sets of multi-turn scenarios in YAML (personas, edge cases, adversarial turns, tool-call expectations), writes rubrics and LLM-as-judge prompts and calibrates them against human labels, runs repeated trials with cost, latency and trace capture, compares runs against committed baselines with noise-aware thresholds, red-teams for prompt injection and data exfiltration, wires CI gates and production tracing, and writes an eval report ending in a ship / iterate / block decision. |
+| ai | [`llm-evals`](skills/ai/llm-evals/SKILL.md) | Designs, runs and gates evaluations for LLM features and agents: decides what belongs in unit tests versus evals, builds golden sets of multi-turn scenarios in YAML (personas, edge cases, adversarial turns, tool-call expectations), writes rubrics and LLM-as-judge prompts and calibrates them against human labels, runs repeated trials, compares runs against committed baselines with noise-aware thresholds, red-teams for prompt injection and data exfiltration, wires CI gates and production tracing, and writes an eval report ending in a ship / iterate / block decision. |
 | design | [`design-system`](skills/design/design-system/SKILL.md) | Builds, documents, governs and enforces a product design system — design tokens in three tiers (primitive, semantic, component), light/dark and brand theming, component API design, accessibility built into components, documentation, contribution and governance, semantic versioning and deprecation, plus a gate mode that reviews a UI change against the system and separates hard violations (block) from soft ones (warn). |
 | design | [`ui-designer`](skills/design/ui-designer/SKILL.md) | Visual interface design and review — hierarchy, type scale, spacing system, color and contrast in light and dark themes, layout and responsive grids, component states, motion that respects reduced-motion, data display, and a final polish checklist. |
 | design | [`ux-designer`](skills/design/ux-designer/SKILL.md) | Designs and reviews user flows and interaction design — understanding the user and their job, mapping every step with all five states (empty, loading, partial, error, success), reducing cognitive load, designing decisions, forms and onboarding, writing microcopy, meeting WCAG 2.2 AA, and choosing AI interaction patterns (chat vs structured UI, showing uncertainty, confirming consequential actions, editable AI proposals, undo). |

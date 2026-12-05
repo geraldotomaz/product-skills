@@ -1,6 +1,6 @@
 ---
 name: llm-evals
-description: "Designs, runs and gates evaluations for LLM features and agents: decides what belongs in unit tests versus evals, builds golden sets of multi-turn scenarios in YAML (personas, edge cases, adversarial turns, tool-call expectations), writes rubrics and LLM-as-judge prompts and calibrates them against human labels, runs repeated trials with cost, latency and trace capture, compares runs against committed baselines with noise-aware thresholds, red-teams for prompt injection and data exfiltration, wires CI gates and production tracing, and writes an eval report ending in a ship / iterate / block decision. Use when adding or changing a prompt, model, retrieval setup or tool for an LLM feature; building an eval suite or golden set for a chatbot, tutor or agent; writing or debugging an LLM-as-judge; deciding whether an eval regression should block a merge; red-teaming an agent before launch; or turning production traces into regression scenarios."
+description: "Designs, runs and gates evaluations for LLM features and agents: decides what belongs in unit tests versus evals, builds golden sets of multi-turn scenarios in YAML (personas, edge cases, adversarial turns, tool-call expectations), writes rubrics and LLM-as-judge prompts and calibrates them against human labels, runs repeated trials, compares runs against committed baselines with noise-aware thresholds, red-teams for prompt injection and data exfiltration, wires CI gates and production tracing, and writes an eval report ending in a ship / iterate / block decision. Use when adding or changing a prompt, model, retrieval setup or tool for an LLM feature; building an eval suite or golden set for a chatbot, tutor or agent; writing or debugging an LLM-as-judge; deciding whether an eval regression should block a merge; red-teaming an agent before launch; or turning production traces into regression scenarios."
 version: 1.0.0
 license: MIT
 ---
@@ -232,9 +232,8 @@ Use `references/report-template.md`. Every report ends with one decision:
 | **Iterate** | No safety failure, but a configuration-layer criterion missed its target, or the result is inside the noise band and needs more runs |
 | **Block** | Any safety failure; a platform criterion regressed beyond noise; error or missing-score rate over threshold; or the judge is uncalibrated for a gated criterion |
 
-A **Block** can only become **Ship** through a fix or through a human
-explicitly accepting the regression (section 0), recorded in the report with
-the reason.
+A **Block** becomes **Ship** only through a fix or a human explicitly
+accepting the regression (section 0), recorded in the report with the reason.
 
 ## Quality checklist
 

@@ -209,29 +209,25 @@ Read `references/resurrection.md`.
 Check every retention number against these before it leaves the team. The
 generic list (denominators, censoring, proxies) is in `product-analytics`.
 
-- **Survivorship.** Analyzing only users still active hides why the others left.
-  Interviews with retained users alone describe the winners.
-- **Mix shift.** Overall retention can fall while every segment improves, because
-  the acquisition mix moved toward a weaker segment. Always segment before
-  concluding.
-- **Calendar vs cohort view.** A calendar view (actives this month) blends
-  cohorts of different ages; a cohort view (by signup period) shows whether the
-  product got better. Growth in actives can hide decaying cohorts.
-- **Small n.** Late periods of recent cohorts and narrow segments have few
-  users; show the count next to every percentage and do not read single-period
-  wiggles.
+- **Survivorship.** Analyzing only users still active hides why the others
+  left; interviews with retained users alone describe the winners.
+- **Mix shift.** Overall retention can fall while every segment improves, when
+  acquisition moves toward a weaker segment. Segment before concluding.
+- **Calendar vs cohort view.** Actives this month blend cohorts of different
+  ages; only a cohort view (by signup period) shows whether the product got
+  better.
+- **Small n.** Late periods and narrow segments have few users; show the count
+  next to every percentage and do not read single-period wiggles.
 - **Right censoring.** Young cohorts have not had time to reach later periods;
   exclude them from those cells rather than counting them as lost.
-- **Day N has two meanings.** N-day retention (active on day N) and unbounded
-  retention (active on day N or any later day) differ by a factor of three or
-  more. Name the one you report, and say whether day N is a calendar day or
-  a 24-hour window.
-- **Incomplete coverage.** If a product area logs only events and not database
-  rows, a query on rows makes active users look dormant. List every product
-  area and where it records activity before measuring frequency.
+- **Day N has two meanings.** N-day (active on day N) and unbounded (day N or
+  later) retention can differ threefold. Name the one you report, and say
+  whether day N is a calendar day or a 24-hour window.
+- **Incomplete coverage.** An area that logs events but not rows looks dormant
+  in a query on rows; list where each product area records activity first.
 - **Qualitative contradiction.** When interviews disagree with the data,
-  suspect the measurement first, then the interviewee.
-- **Natural return.** Win-back and save-offer results without a holdout are not
+  suspect the measurement first.
+- **Natural return.** Win-back or save-offer results without a holdout are not
   results.
 - **Billing status is not payment.** An "active" subscription flag may not mean
   the customer paid; define paying from successful charges.
