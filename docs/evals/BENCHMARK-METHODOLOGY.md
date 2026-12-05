@@ -1,6 +1,6 @@
 # Benchmark methodology: does a skill improve agent output?
 
-Status: proposal. No benchmark has been run. No result in this repository may be published until it follows this method.
+Status: proposal. Small pilot rounds have run (3 trials per arm, Sonnet, one fictional dataset); see `evals/premise/RESULTS-run*.md`. They are below this method's bar (5 trials, 2 phrasings, length control) and are reported as pilots, not benchmark results. No result may be published as a benchmark until it follows this method.
 
 ## 1. Design
 
