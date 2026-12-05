@@ -91,9 +91,10 @@ step to return to.
 - If a skill is not available, say which plugin provides it ({installs}) and
   ask whether to skip that step. Record skipped steps.
 - Skip or reorder steps only when the user says so.
-- At the end, write `pipeline-runs/{p['command']}/00-summary.md`: the decision
-  at each gate, the output of each step in one line, open questions and the
-  next action.
+- Keep `pipeline-runs/{p['command']}/00-summary.md` up to date: the decision at
+  each gate (or "pending" while waiting at one), the output of each step in one
+  line, open questions and the next action. Write it before stopping at a gate
+  and again at the end.
 """
 
 

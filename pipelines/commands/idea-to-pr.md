@@ -57,6 +57,7 @@ step to return to.
 - If a skill is not available, say which plugin provides it (`/plugin install research@product-skills` `/plugin install design@product-skills` `/plugin install product@product-skills` `/plugin install engineering-extras@product-skills` `/plugin install ai@product-skills` `/plugin install review@product-skills`) and
   ask whether to skip that step. Record skipped steps.
 - Skip or reorder steps only when the user says so.
-- At the end, write `pipeline-runs/idea-to-pr/00-summary.md`: the decision
-  at each gate, the output of each step in one line, open questions and the
-  next action.
+- Keep `pipeline-runs/idea-to-pr/00-summary.md` up to date: the decision at
+  each gate (or "pending" while waiting at one), the output of each step in one
+  line, open questions and the next action. Write it before stopping at a gate
+  and again at the end.

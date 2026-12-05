@@ -92,17 +92,26 @@ Broad questions ("how engaged are our users?") often get answered without any sk
 
 ## Pipelines
 
-Pipelines are defined in [`map/pipelines.json`](map/pipelines.json):
-- idea to merged PR;
-- strategy to roadmap;
-- market discovery to positioning;
-- pricing change;
-- launch and GTM;
-- growth diagnosis and conversion;
-- AI code review before merge;
-- terms of service from code.
+Each pipeline in [`map/pipelines.json`](map/pipelines.json) is also a Claude Code command. Install the `pipelines` plugin plus the plugins whose skills the pipeline uses:
 
-Regenerate the map and the catalog above after changing any skill:
+```text
+/plugin install pipelines@product-skills
+```
+
+| Command | Pipeline | Plugins it uses |
+|---|---|---|
+| `/pipelines:idea-to-pr` | idea to merged PR | research, product, design, engineering-extras, ai, review |
+| `/pipelines:strategy-to-roadmap` | strategy to roadmap | research, product, gtm |
+| `/pipelines:discovery-to-positioning` | market discovery to positioning | research, design, product, gtm |
+| `/pipelines:pricing-change` | pricing change | growth, legal, gtm |
+| `/pipelines:launch-gtm` | launch and GTM | gtm |
+| `/pipelines:growth-diagnosis` | growth diagnosis and conversion | growth |
+| `/pipelines:code-review` | AI code review before merge | engineering-extras, ai, review |
+| `/pipelines:terms-from-code` | terms of service from code | legal |
+
+Add your context after the command, for example `/pipelines:growth-diagnosis signups are flat since March; data in ./exports`. The command runs the skills in order, passes each step's output to the next, saves every step to `pipeline-runs/<command>/`, and **stops at every ✋ gate** until you answer. Nothing that reaches users, spends money, merges or publishes happens without your approval.
+
+The commands are generated from `map/pipelines.json`, so the map and the commands stay in sync. Regenerate the map and the catalog above after changing any skill:
 
 ```bash
 python3 map/build_map.py
