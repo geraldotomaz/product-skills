@@ -37,7 +37,7 @@ Method markers in c2 answers (read from the traces):
 
 - **Day 30 (c1): no difference.** The model gets it right without any skill. Neither skill adds accuracy here.
 - **Engagement (c2): our skill changes the method; theirs does not.** With `cohort-analysis` the answers are weekly retention curves and monthly actives, the same as without a skill. With `retention`, the answers measure a 28-day window and, in 2 of 3 runs, split users into casual / regular / heavy tiers.
-- **Nobody hit the graded number.** The run that built tiers divided by all eligible users (heavy = 14%) instead of users active in the window (20.6%), even though the skill states the denominator. The rule is in a reference file; moving it into SKILL.md is the fix to test next.
+- **Nobody hit the graded number.** The run that built tiers divided by all eligible users (heavy = 14%) instead of users active in the window (20.6%), even though the skill states the denominator. The rule was only in a reference file, and SKILL.md said "eligible users only". SKILL.md now states the denominator (users active in the window); this change was not retested.
 
 ## Limits (read before quoting)
 

@@ -141,8 +141,12 @@ customers paying the same price can be worth very different things.
 2. **Measure on three levels:** total engagement, engagement per active user
    (plotted next to the active base, so breadth and depth are seen apart), and
    engagement tiers.
-3. **Start from the natural-frequency histogram** (distinct active days in the
-   last 28 complete days, eligible users only), then **define tiers from the
+3. **Start from the natural-frequency histogram:** distinct active days on the
+   core action in the last 28 complete days. **Eligible** = signed up before
+   the window started. **Tier shares use users active at least once in the
+   window as the denominator**, not all eligible users; eligible users with
+   zero active days are a separate line, outside the tiers, and the tiers add
+   up to 100% of users active in the window. Then **define tiers from the
    natural cadence, not from today's distribution,**
    then validate each boundary against long-term retention. There may be two
    tiers or five; draw lines where the data bends.
