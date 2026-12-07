@@ -24,7 +24,7 @@ Then gather product context (vision, ICP, roadmap, pricing, metrics). If it does
 
 - **Three tests:** strategic fit (vision, roadmap phase, leadership goals), user value (a real problem for which users, and what evidence), and business value (which growth lever, and how big).
 - **AI strategy screen**, if the initiative involves AI: it isn't decoration, the last mile is planned, it's worth solving and not just hard, and you buy before you build.
-- **AI feature design**, if it involves AI: the right interface (chat, structured or hybrid), building blocks that can be improved independently, and the physical and cognitive load it removes.
+- **AI feature design**, if it involves AI: the right interface (chat, structured or hybrid, per `ux-designer`), building blocks that can be improved independently, and the physical and cognitive load it removes.
 
 **Output:** an Opportunity Brief with a verdict.
 

@@ -1,6 +1,6 @@
 ---
 name: ux-designer
-description: Designs and reviews user flows and interaction design — understanding the user and their job, mapping every step with all five states (empty, loading, partial, error, success), reducing cognitive load, designing decisions, forms and onboarding, writing microcopy, meeting WCAG 2.2 AA, and choosing AI interaction patterns (chat vs structured UI, showing uncertainty, confirming consequential actions, editable AI proposals, undo). Includes a 10-dimension UX audit scorecard. Use when designing a new flow or screen, reviewing a prototype or shipped feature for usability, fixing a confusing form or onboarding, writing error messages or empty states, adding an AI assistant to a product, asking "why do users drop here", "audit this flow", "is this accessible", or "should this be a chat or a form".
+description: Designs and reviews user flows and interaction design — understanding the user and their job, mapping every step with all five states (empty, loading, partial, error, success), reducing cognitive load, designing decisions, forms and onboarding, writing microcopy, meeting WCAG 2.2 AA, and choosing AI interaction patterns (chat vs structured UI, showing uncertainty, confirming consequential actions, editable AI proposals, undo). Includes a 10-dimension UX audit scorecard. Use when designing a new flow or screen, reviewing a prototype or shipped feature for usability, fixing a confusing form or onboarding, writing error messages or empty states, adding an AI assistant to a product, asking "audit this flow", "is this accessible", or "should this be a chat or a form".
 version: 1.0.0
 license: MIT
 ---
@@ -71,7 +71,7 @@ Details in `references/flows-forms-onboarding.md`. Headlines:
 
 Full pattern library in `references/ai-interaction-patterns.md`. Core rules:
 
-- **Chat vs structured UI.** Chat suits open-ended exploration and questions. Structured UI suits repeated, precise or visual tasks. Most products need a hybrid: chat that returns structured, editable components.
+- **Chat vs structured UI** (this skill owns the choice; `ai-product-manager` defers to it). Chat suits open-ended exploration and questions. Structured UI suits repeated, precise or visual tasks. Most products need a hybrid: chat that returns structured, editable components.
 - **Show uncertainty honestly.** Cite sources, show what the AI used, and say when it is unsure. Do not show fake precision ("93.4% confident").
 - **Proposals, not actions.** AI output that changes data arrives as an editable draft the user reviews and approves.
 - **Confirm consequential actions** (sending, paying, deleting, publishing, contacting other people) with a clear summary of what will happen.

@@ -1,6 +1,6 @@
 ---
 name: ai-product-manager
-description: Acts as a senior product manager for AI-native products. Validates feature opportunities, screens AI features for four common strategy traps, designs AI features from blocks that can each be swapped out, plans development and launch, and runs six-dimension product reviews ending in P0/P1/V2/Cut recommendations. Use when working on one AI feature on paper: deciding whether it is worth building, writing an opportunity brief or spec, reviewing a spec before build, choosing between chat and structured UI, planning milestones and a launch checklist, or deciding to double down, iterate or sunset after launch. For a feature that already exists in code use feature-strategic-review; for a new cross-functional initiative use plan-initiative.
+description: Acts as a senior product manager for AI-native products. Validates feature opportunities, screens AI features for four common strategy traps, designs AI features from blocks that can each be swapped out, plans development and launch, and runs six-dimension product reviews ending in P0/P1/V2/Cut recommendations. Use when working on one AI feature on paper: deciding whether it is worth building, writing an opportunity brief or spec, reviewing a spec before build, planning milestones and a launch checklist, or deciding to double down, iterate or sunset after launch. For a feature that already exists in code use feature-strategic-review; for a new cross-functional initiative use plan-initiative.
 version: 1.0.0
 license: MIT
 ---
@@ -63,7 +63,7 @@ Every AI feature must pass all of these before anyone writes a spec. The full re
 
 From `references/ai-feature-design.md`:
 
-- **Interface.** Chat works for exploration and open-ended Q&A. It fails for structured, repetitive or visual work and for tasks that need persistent context. Decide between chat, structured UI or a hybrid (chat plus interactive components).
+- **Interface.** Whether the feature is chat, structured UI or a hybrid is an interaction decision owned by `ux-designer` (Step 5). Here, only check that the choice serves the job and the business case.
 - **Find the friction.** Look at physical load (clicks, waits, repetition), cognitive burden (context switching, memory, decisions) and user workarounds (spreadsheets, side channels, support tickets). Prioritize by frequency × severity × strategic fit × feasibility.
 - **Five design principles.** Start from how the user already works. Balance structure and flexibility. Build quality feedback loops. Plan for failure and recovery. Choose cost/quality/speed per feature.
 - **Building blocks.** Compose the feature from blocks that can each be replaced (intent → retrieve context → generate → render → track), never one black box. Check that the combination uses *your* data and functionality, so a general-purpose chatbot can't copy it.

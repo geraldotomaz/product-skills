@@ -34,7 +34,7 @@ Explore the codebase and list every file the feature touches, layer by layer. Us
 ## Phase 2: Product review (`ai-product-manager`)
 
 - **AI strategy screen:** is it decoration? Is the last mile handled? Is it worth solving or just hard? Buy or build?
-- **AI feature design:** is chat the right interface, or would structured UI or a hybrid work better? What load does it remove? Can its blocks be improved independently?
+- **AI feature design:** is chat the right interface, or would structured UI or a hybrid work better (`ux-designer` Step 5)? What load does it remove? Can its blocks be improved independently?
 - **Six dimensions:** product-market fit · UX gaps (walk each persona's journey) · completeness (what is built vs what launch needs) · metrics and analytics · risks (technical, UX, business, privacy, delivery) · P0/P1/V2/Cut.
 
 Cite file paths from Phase 1 for every finding that comes from code.
