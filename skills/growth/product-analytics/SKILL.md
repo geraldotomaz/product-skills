@@ -1,6 +1,6 @@
 ---
 name: product-analytics
-description: Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar). Covers metric trees and north-star metrics, precise metric definitions (numerator, denominator, window, filters), event taxonomy and tracking plans, data-quality checks before a number is trusted, segmentation and cohort analysis, step-by-step diagnosis of a metric change, common measurement traps, query hygiene, and a decision memo with a stated confidence level. Use when someone asks "why did this metric drop/spike", whether an A/B test result means we should ship, before writing the first query of any analysis, when defining or auditing a KPI or north-star metric, when writing or reviewing a tracking plan or event names, when building a BI card or dashboard, or before a number leaves the team in a report, deck or memo.
+description: Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar). Covers metric trees and north-star metrics, precise metric definitions (numerator, denominator, window, filters), event taxonomy and tracking plans, data-quality checks before a number is trusted, segmentation and cohort analysis, step-by-step diagnosis of a metric change, common measurement traps, query hygiene, and a decision memo with a stated confidence level. Use when someone asks "why did this metric drop/spike", whether an A/B test result means we should ship, when a number looks wrong or two sources disagree, when defining or auditing a KPI or north-star metric, when writing or reviewing a tracking plan or event names, when building a BI card or dashboard, or before a number leaves the team in a report, deck or memo.
 version: 1.0.0
 license: MIT
 ---
@@ -41,6 +41,10 @@ findings are reported. Link to those skills instead of redoing their work.
 - **Look for what already exists first.** Search the BI tool, the data catalog,
   past analyses and team channels for an existing card, definition or study
   before building a new one.
+
+**Simple counts take the short path:** for "how many X in period Y", write the
+definition, run the Step 4 checks that apply, and answer with source and window.
+The full flow is for "why did it move", "is this real" and numbers that leave the team.
 
 ## Step 0: Frame the question
 
@@ -211,12 +215,8 @@ Catalogue of traps and how to catch each: `references/measurement-traps.md`.
 
 A good insight is **actionable** (who, what, how much and the next step in one
 sentence), **clear** (you can explain how you got there), **robust** (survived
-Step 6) and **progressive** (it opens the next question).
-
-> Not an insight: "38% of learners use flashcards."
-> Insight (fictional): "Learners who finish a flashcard deck in week 1 are 2.1×
-> as likely to be active in week 8 (n = 4,200, 95% CI 1.8–2.4); the reverse
-> direction is not ruled out, so we propose a test that prompts decks in onboarding."
+Step 6) and **progressive** (it opens the next question). Example in
+`references/decision-memo.md`.
 
 Write the output as a decision memo: conclusion first, in the present tense, with
 the confidence level, what the data cannot say, and the decision requested. The

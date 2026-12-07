@@ -29,13 +29,19 @@ and discount policy belong to `pricing`; packaging and the value metric to
 measurement traps live in `product-analytics`. Consumer-law limits on
 cancellation flows go to `legal-terms`.
 
+**Quick question, quick path.** For a single number ("what is our Day 30?",
+"how many churned last month?"), skip Steps 1–6: state the definition (which
+Day N, calendar day or 24 hours, which cohorts are old enough), check the
+measurement traps below, and give the number with its count and window. Use
+the full flow when the question is why, what to change or whom to target.
+
 ## Step 0: Gather context
 
 Read the project's metric definitions and product docs if they exist. Otherwise
 ask for:
 
-- the use case(s) and the retention metric from `growth-model` (if there is none,
-  stop and define it there first: everything below depends on it);
+- the use case(s) and the retention metric from `growth-model` (for the full
+  flow, if there is none, define it there first: Steps 1–6 depend on it);
 - the billing model (free, trial, subscription, usage-based) and the cancel path;
 - what data exists: signup date, activity events per product area, billing
   events with failure codes, cancel reasons, survey text;
@@ -163,26 +169,20 @@ analysis, tier transitions and the opportunity sizing.
 
 ## Step 5: Churn diagnosis
 
-1. **Size the buckets first.** Split dormancy into voluntary and involuntary.
-   Involuntary is usually the cheapest to recover because the user did not
-   decide to leave.
-2. **Involuntary.** Failed payments (dunning: pre-expiry notices, retry
-   schedule, one-click card update, card-updater services, payment method mix,
-   a backup payment provider), plus product-caused exits: login failures,
-   undelivered email, fraud-rule false positives, lost extensions or devices.
-3. **Voluntary.** Read exit survey answers *and* the free text. Classify
-   reasons into a fixed taxonomy (no repeatable use case, missing capability,
-   unmet promise, habit too demanding, price versus alternative, competitor,
-   finished or paused).
-4. **Leading indicators.** Define *at risk* cheaply first (warning actions such
-   as visiting the cancel page, a detractor score, a support complaint, data
-   export), then by tier decline, and only later by a predictive model.
-   Prevention beats resurrection: the at-risk user has not decided yet.
-5. **Cancellation flow.** Answer the stated reason with a matching way out
-   (pause, downgrade, help, fix). Friction has a ceiling: past it you trade
-   churn for reputation, and the legal floor comes first.
+1. **Size voluntary and involuntary first.** Involuntary churn (failed
+   payments, login failures, undelivered email, fraud-rule false positives) is
+   usually the cheapest to recover: the user did not decide to leave.
+2. **Voluntary:** read exit answers and the free text, and code them into a
+   fixed reason taxonomy.
+3. **At risk before churned:** start with cheap warning actions (cancel-page
+   visit, complaint, data export), then tier decline, and only later a
+   predictive model.
+4. **Cancellation flow:** answer the stated reason with a matching way out
+   (pause, downgrade, help). Check the legal floor with `legal-terms` before
+   adding friction.
 
-Read `references/churn-diagnosis.md`.
+Read `references/churn-diagnosis.md` for the dunning checklist, the reason
+taxonomy and the cancellation flow.
 
 ## Step 6: Resurrection
 
@@ -191,18 +191,13 @@ Read `references/churn-diagnosis.md`.
 2. **Size honestly.** Measure return probability by time dormant (from data;
    it sets where "churned" starts). Then: inactive users − never-activated −
    dormant past that point, × response, × share that re-forms the habit.
-3. **Match the offer to the reason they left:** something new that fixes the
-   gap, a new use case, an incentive that rewards repeated use (not one
-   return), or a natural high-intent moment.
-4. **Trigger on activity or events** where possible; sequences from the
-   dormancy date decay fast.
-5. **Re-onboard.** Bringing someone back to the experience that made them leave
-   wastes the win. Show what changed and what they missed, then guide them to
-   the core action.
-6. **Measure against natural return** with a holdout group. A campaign that
+3. **Match the offer to the reason they left**, reward repeated use rather
+   than a single return, trigger on events rather than days since dormancy,
+   and re-onboard to what changed before the core action.
+4. **Measure against natural return** with a holdout group. A campaign that
    brings back fewer people than come back on their own did harm.
 
-Read `references/resurrection.md`.
+Read `references/resurrection.md` for offers by reason, triggers and sizing.
 
 ## Measurement traps
 

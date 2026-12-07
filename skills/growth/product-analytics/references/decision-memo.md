@@ -1,5 +1,12 @@
 # Decision memos, confidence levels and charts
 
+## 0. Insight or not (fictional example)
+
+> Not an insight: "38% of learners use flashcards."
+> Insight: "Learners who finish a flashcard deck in week 1 are 2.1× as likely
+> to be active in week 8 (n = 4,200, 95% CI 1.8–2.4); the reverse direction is
+> not ruled out, so we propose a test that prompts decks in onboarding."
+
 ## 1. Decision memo template
 
 Lead with the conclusion. Method and corrections go at the end. For narrative

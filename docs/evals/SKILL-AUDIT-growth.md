@@ -83,7 +83,7 @@ Static review, 2026-12-07. No agent runs, no API cost. This is **reviewer judgme
 
 ## Proposed changes (each needs the owner's OK)
 
-Applied 2026-12-07: 1, 2 and 3. Not retested.
+Applied 2026-12-07: all seven. Not retested. To make room in `product-analytics`, its insight example moved to `references/decision-memo.md`.
 
 | # | Skill | Change | Why |
 |---|---|---|---|

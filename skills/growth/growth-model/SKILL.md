@@ -82,6 +82,13 @@ per period, each cohort decaying on a retention curve by age, loops fed by the
 previous period's actives, the starting base decaying on its own curve (never
 re-added each period), calibrated against recent actuals before projecting.
 
+## When the data is thin
+
+- **Too few cohorts for the curve to flatten:** state retention as an assumption with a range, label anything borrowed from benchmarks, and set the date when real data will replace it.
+- **Curve not flat yet:** do not project a floor; give scenarios and say which cohort age will settle the question.
+- **Backtest off by more than a few percent:** fix the inputs before projecting, and report the error next to the projection.
+- **Small cohorts:** pool them by month or quarter, show counts, and widen the ranges.
+
 ## Step 5: Growth experiments
 
 1. **Observe:** look for drop-offs, cohort patterns and what users say.
