@@ -1,6 +1,6 @@
 ---
 name: plan-initiative
-description: Plans a new initiative from idea to launch in up to eight phases with gates between them. The phases are validate, growth model, monetization, positioning, narrative, design and build, launch, and iterate. A GO / REWORK / KILL verdict after validation decides whether to continue, and everything is consolidated into one plan document. Use when the user says "plan this initiative", wants to take a feature or market expansion from zero to launch, asks for a quick "is this worth pursuing?" assessment, needs a full strategy without code, or wants an end-to-end plan through implementation.
+description: Plans a new initiative from idea to launch in up to eight phases with gates between them. The phases are validate, growth model, monetization, positioning, narrative, design and build, launch, and iterate. A GO / REWORK / KILL verdict after validation decides whether to continue, and everything is consolidated into one plan document. Use when a new initiative spans product, growth, pricing and go-to-market and the user says "plan this initiative", wants to take a feature or market expansion from zero to launch, wants a quick go / no-go across those functions, needs a full strategy without code, or wants an end-to-end plan through implementation.
 version: 1.0.0
 license: MIT
 ---
@@ -76,7 +76,7 @@ Then gather product context (vision, ICP, roadmap, pricing, metrics). If it does
 
 - Design: set constraints, then explore. Narrow down by viability and feasibility. Prototype and test. Run a design review and update the PRD.
 - Build: a cross-functional work map, milestones and estimates, and a risk plan.
-- If code is involved, hand off to engineering for the API and data model, the frontend, and an architecture review.
+- If code is involved, hand off to engineering: `backend-engineer` for the API and data model, `frontend-engineer` for the screens (both in the engineering extras), and `ai-code-review` before merge.
 
 **Output:** an implementation plan with milestones, dependencies and risks. *This phase depends on all earlier phases.*
 
@@ -93,7 +93,7 @@ Then gather product context (vision, ICP, roadmap, pricing, metrics). If it does
 - A prioritized experiment queue (impact × confidence ÷ effort, `growth-model`)
 - Revenue analysis, new vs repeat (`monetization-strategy`)
 - Cohort and dimensional analysis (`saas-metrics-and-bizops`)
-- A UX audit of the launched screens (a UX review skill, if one is installed)
+- A UX audit of the launched screens (`ux-designer`, `ui-designer`)
 
 **Output:** a prioritized iteration backlog.
 

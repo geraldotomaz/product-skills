@@ -63,7 +63,7 @@
 - Timeline / Resources / Technical / Dependencies
 
 ## Recommendation
-Pursue | Defer | Kill, with reasoning
+GO | REWORK | KILL, with reasoning
 ```
 
 ## Development Plan

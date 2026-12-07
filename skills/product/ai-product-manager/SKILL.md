@@ -1,6 +1,6 @@
 ---
 name: ai-product-manager
-description: Acts as a senior product manager for AI-native products. Validates feature opportunities, screens AI features for four common strategy traps, designs AI features from blocks that can each be swapped out, plans development and launch, and runs six-dimension product reviews ending in P0/P1/V2/Cut recommendations. Use when reviewing a feature before launch, deciding whether an AI feature is worth building, writing an opportunity brief or spec, choosing between chat and structured UI, planning milestones and a launch checklist, or deciding to double down, iterate or sunset after launch.
+description: Acts as a senior product manager for AI-native products. Validates feature opportunities, screens AI features for four common strategy traps, designs AI features from blocks that can each be swapped out, plans development and launch, and runs six-dimension product reviews ending in P0/P1/V2/Cut recommendations. Use when working on one AI feature on paper: deciding whether it is worth building, writing an opportunity brief or spec, reviewing a spec before build, choosing between chat and structured UI, planning milestones and a launch checklist, or deciding to double down, iterate or sunset after launch. For a feature that already exists in code use feature-strategic-review; for a new cross-functional initiative use plan-initiative.
 version: 1.0.0
 license: MIT
 ---
@@ -33,6 +33,11 @@ Do not invent market claims, pricing or metrics. If a number is missing, say so 
 | Get a written deliverable | Templates | `references/templates.md` |
 
 Several modes often run together. A feature review usually includes the AI strategy screen.
+
+## Two checks, two purposes
+
+- **Validation tests (is the opportunity worth pursuing?):** **strategic fit** (fits strategy and the roadmap phase, leadership will back it), **user value** (a real, widespread problem the user can perceive) and **business value** (pulls a growth lever, can be sized, has a metric). All three must pass. Detail in `references/four-stages.md`.
+- **AI lenses (should *this* be solved with AI?):** user value, user alignment (trust, safety, bias, privacy) and business value (cost per use, how it pays). They are part of the screen below.
 
 ## Step 2: AI strategy screen (summary)
 
@@ -93,14 +98,13 @@ Any spec you write or review must cover all five of these, or it will create deb
 ## Product principles (defaults, override with the product's own)
 
 1. Progress over engagement: retain users through outcomes they can perceive, not vanity metrics.
-2. AI-native: AI is the core of the experience.
-3. Simple for the supply side: users "offer" something, they don't "build" it. One-click generation with an approve/reject step.
-4. Value on every side: in a multi-sided product, each feature should serve every side, or say explicitly why it doesn't.
-5. Evidence over opinion: validate with data and research.
+2. Let the AI do the first draft: users review and approve what it generates instead of building from a blank page, and can always edit or reject it.
+3. Value on every side: in a multi-sided product, each feature should serve every side, or say explicitly why it doesn't.
+4. Evidence over opinion: validate with data and research.
 
 ## Output
 
-Use the templates in `references/templates.md`: **Feature Review**, **Opportunity Brief** (Pursue / Defer / Kill), **Development Plan**. Write in the user's language. Cite files for anything you found in code.
+Use the templates in `references/templates.md`: **Feature Review**, **Opportunity Brief** (GO / REWORK / KILL, the verdict `plan-initiative` gates on), **Development Plan**. Write in the user's language. Cite files for anything you found in code.
 
 
 <!-- provenance: ported from DuoAI agent product-manager.md, scrubbed 2026-11-29 -->

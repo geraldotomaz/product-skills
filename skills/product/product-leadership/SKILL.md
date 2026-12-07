@@ -13,7 +13,7 @@ The shift in one line: **from optimizing your own output to optimizing the team'
 
 Leaders who keep working at the outcome level drift into a predictable loop: take over important work because "I'd do it better" → spend every hour firefighting → never grow the team's capacity → fall back to short-term outcomes. Each module below is a way out of that loop.
 
-**Ownership.** Strategy content (segment, problem, value pillars, moat, expansion) belongs to `product-strategy`. Pitch structure and rehearsal belong to `strategic-storytelling`. Metric definitions and cohort analysis belong to `saas-metrics-and-bizops`. Single-initiative planning belongs to `plan-initiative`. This skill decides **how the organization chooses, commits, decides and follows through**.
+**Ownership.** Strategy content (segment, problem, value pillars, moat, expansion) belongs to `product-strategy`. Pitch structure and rehearsal belong to `strategic-storytelling`. Metric definitions and metric trees belong to `product-analytics`; reading cohort curves belongs to `retention`; unit economics belong to `saas-metrics-and-bizops`. Single-initiative planning belongs to `plan-initiative`. This skill decides **how the organization chooses, commits, decides and follows through**.
 
 ## Step 0: Gather context
 
@@ -64,7 +64,7 @@ The same tension appears in three directions: **down** (your team), **across** (
 **Goals and roadmap**
 - Pick the target metric from a metric tree and evidence, not intuition.
 - Generate objectives from four sources: strategy, vision, customers, business. Overweighting any one source has a known failure mode.
-- Use scoring formulas (reach × impact × confidence ÷ effort, or votes) only *inside* objectives already chosen. Applied to the whole backlog they always favor safe, incremental work.
+- Use scoring formulas (impact × confidence ÷ effort, the repo convention in `conversion-optimization`, or votes) only *inside* objectives already chosen. Applied to the whole backlog they always favor safe, incremental work.
 - Every key result set mixes **outcomes** (did it matter?) with **deliverables** (did it ship?), and separates **must-hit commitments** from **stretch**.
 - Add a short context paragraph to every objective: why now, what we learned, what failed before.
 - Roadmap first, goals second. Socialize up (leadership) before across (peer teams).

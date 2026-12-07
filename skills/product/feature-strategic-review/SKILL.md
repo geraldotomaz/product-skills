@@ -1,6 +1,6 @@
 ---
 name: feature-strategic-review
-description: Runs a strategic review of an existing feature in several phases. It maps every layer of code the feature touches, then reviews it as a product (AI strategy screen plus a six-dimension review), for growth impact, for monetization impact and, where there are screens, for UX. Findings are combined into one document with P0/P1/V2/Cut recommendations and a launch-ready, beta-ready or needs-work verdict. Use when the user asks to review a feature end to end, audit whether a shipped area is launch-ready, assess the growth or revenue impact of something already built, or get a cross-functional critique of a code area before investing more in it.
+description: Runs a strategic review of an existing feature in several phases. It maps every layer of code the feature touches, then reviews it as a product (AI strategy screen plus a six-dimension review), for growth impact, for monetization impact and, where there are screens, for UX. Findings are combined into one document with P0/P1/V2/Cut recommendations and a launch-ready, beta-ready or needs-work verdict. Use when a feature already exists in code and the user asks to review it end to end, audit whether a built or shipped area is launch-ready, assess the growth or revenue impact of something already built, or get a cross-functional critique of a code area before investing more in it.
 version: 1.0.0
 license: MIT
 ---
@@ -12,6 +12,8 @@ This skill coordinates a multi-lens review of a feature that already exists. Pha
 ## Step 0: Scope
 
 Ask which feature or area to review, if it isn't clear. Read the project's product context docs if they exist (vision, ICP, metrics, pricing).
+
+**When evidence is missing** (the code cannot be bounded, there are no tests, no analytics events or no product context), say so in the summary, list each gap with how to close it, and cap the verdict at **beta-ready** or **needs-work**: launch-ready needs evidence.
 
 ## Phase 1: Map the feature (read-only)
 
@@ -56,7 +58,7 @@ Keep this short if the feature has no monetization angle.
 
 ## Phase 5: UX review (only if there are user-facing screens)
 
-Use a UX review skill if one is installed. Otherwise check:
+Apply `ux-designer` (flows and states) and `ui-designer` (visual hierarchy and polish). If they are not installed, check:
 - Copy clarity, layout and hierarchy, emphasis on the primary action, accessibility, and reward or feedback moments
 - The message layers on key screens (feeling, reason, nudge, payoff)
 - The state matrix for each screen: empty, loading, partial, error, success
