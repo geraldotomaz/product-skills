@@ -15,6 +15,7 @@ skills/<category>/<skill>/scripts/     helpers (only where a skill needs them)
 map/build_map.py                       builds map/index.html and the README catalog
 map/template.html                      map UI (data injected at /*__DATA__*/null)
 map/pipelines.json                     phases, category colours, curated pipelines
+map/catalog.json                       README catalog: title and one-line summary per skill
 extras/<category>/<skill>/             stack-specific skills, not in the default install
 .claude-plugin/marketplace.json        one Claude Code plugin per category
 tools/validate.py                      checks skills, pipelines, marketplace, secrets
@@ -32,6 +33,9 @@ and a plugin entry in `.claude-plugin/marketplace.json`.
 - **Description:** what the skill does, then "Use when ..." with concrete
   triggers, including phrases a user would actually type. Claude Code picks
   skills by this text, so be specific.
+- **Catalog entry:** add the skill to `map/catalog.json` with a human title
+  and one short line saying what it helps the reader do (the README catalog
+  is built from it; the description stays the trigger text for Claude).
 - **Length:** `SKILL.md` stays around 300 lines or less. Move long detail,
   templates and worked examples into `references/` and link them from the
   skill body.

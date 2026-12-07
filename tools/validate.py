@@ -89,6 +89,19 @@ for p in pipes.get("pipelines", []):
         if isinstance(step, str) and step not in names:
             err("map/pipelines.json", f"pipeline '{p.get('name')}' uses unknown skill '{step}'")
 
+# README catalog entries (map/catalog.json)
+cat_path = ROOT / "map" / "catalog.json"
+catalog = json.loads(cat_path.read_text(encoding="utf-8")).get("skills", {}) if cat_path.exists() else {}
+for n in sorted(names - set(catalog)):
+    err("map/catalog.json", f"no title and summary for skill '{n}'")
+for n in sorted(set(catalog) - names):
+    err("map/catalog.json", f"entry for unknown skill '{n}'")
+for n, entry in catalog.items():
+    if not entry.get("title") or not entry.get("summary"):
+        err("map/catalog.json", f"'{n}' needs both title and summary")
+    elif len(entry["summary"]) > 140:
+        warn("map/catalog.json", f"'{n}' summary is {len(entry['summary'])} characters; keep it to one short line")
+
 # marketplace
 mp_path = ROOT / ".claude-plugin" / "marketplace.json"
 if mp_path.exists():

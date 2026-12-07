@@ -84,6 +84,27 @@ def collect():
     return items
 
 
+def catalog_rows(items):
+    """README catalog: one section per phase, human title and one-line summary from map/catalog.json."""
+    cat = json.loads((ROOT / "map" / "catalog.json").read_text(encoding="utf-8"))["skills"]
+    order = list(cat)
+    rows = []
+    for phase in CONFIG["phases"]:
+        group = [i for i in items if i["kind"] == "skill" and i["phase"] == phase]
+        if not group:
+            continue
+        group.sort(key=lambda i: (i.get("extra", False), order.index(i["name"]) if i["name"] in order else len(order)))
+        rows += ["", f"### {phase}", "", "| Skill | Use it to | Plugin |", "|---|---|---|"]
+        for i in group:
+            entry = cat.get(i["name"], {})
+            title = entry.get("title", i["name"])
+            summary = entry.get("summary") or re.split(r"(?<=\.)\s", i["description"], maxsplit=1)[0]
+            plugin = "engineering-extras" if i.get("extra") else i["category"]
+            summary = summary.replace("|", "\\|")
+            rows.append(f"| [{title}]({Path(i['path']).parent}/) | {summary} | `{plugin}` |")
+    return rows[1:]
+
+
 def main():
     items = collect()
     data = {"config": CONFIG, "items": items}
@@ -96,12 +117,11 @@ def main():
         text = readme.read_text(encoding="utf-8")
         start, end = "<!-- catalog:start -->", "<!-- catalog:end -->"
         if start in text and end in text:
-            rows = ["| Category | Skill | What it does |", "|---|---|---|"]
-            for i in sorted(items, key=lambda x: (x.get("extra", False), x["category"], x["name"])):
-                desc = re.split(r"(?<=\.)\s", i["description"], maxsplit=1)[0].replace("|", "\\|")
-                cat = i["category"] + (" (extra)" if i.get("extra") else "")
-                rows.append(f"| {cat} | [`{i['name']}`]({i['path']}) | {desc} |")
+            rows = catalog_rows(items)
             text = text.split(start)[0] + start + "\n" + "\n".join(rows) + "\n" + end + text.split(end)[1]
+            n = sum(1 for i in items if i["kind"] == "skill")
+            text = re.sub(r"badge/skills-\d+-blue", f"badge/skills-{n}-blue", text)
+            text = re.sub(r"\*\*\d+ skills\*\*", f"**{n} skills**", text)
             readme.write_text(text, encoding="utf-8")
     kinds = {}
     for i in items:

@@ -1,0 +1,38 @@
+{
+  "_comment": "Human-facing title and one-line summary per skill, for the README catalog. The SKILL.md description stays the trigger text for Claude.",
+  "skills": {
+    "market-mining": {"title": "Market Mining", "summary": "Map a market's pains, jobs and competitors from thousands of public posts and reviews, with confidence levels."},
+    "ux-research": {"title": "UX Research", "summary": "Plan and synthesize user research that answers the decision you actually need to make."},
+
+    "product-strategy": {"title": "Product Strategy", "summary": "Choose where to play and how to win, then pressure-test the strategy before you commit."},
+    "ai-product-manager": {"title": "AI Product Manager", "summary": "Decide whether an AI feature is worth building and review it before launch."},
+    "plan-initiative": {"title": "Plan an Initiative", "summary": "Take an idea from validation to launch plan, with a go, rework or kill call along the way."},
+    "product-leadership": {"title": "Product Leadership", "summary": "Run a product org: decision rights, outcome roadmaps and OKRs, team design, review cadence."},
+    "strategic-storytelling": {"title": "Strategic Storytelling", "summary": "Turn a proposal into a story that leadership, investors or the team will act on."},
+
+    "ux-designer": {"title": "UX Design", "summary": "Design flows where every screen has its empty, loading, error and success states, including AI interactions."},
+    "ui-designer": {"title": "UI Design", "summary": "Give a screen clear hierarchy, spacing, type and contrast, without the generic AI look."},
+    "design-system": {"title": "Design System", "summary": "Build and govern tokens and components, and review UI changes against them."},
+
+    "backend-engineer": {"title": "Backend Engineer (Python)", "summary": "Build FastAPI and SQLAlchemy features with safe migrations, typed code and tests that keep LLM calls apart."},
+    "frontend-engineer": {"title": "Frontend Engineer (Next.js)", "summary": "Build Next.js and React screens with every state covered, including components inside AI chat."},
+
+    "llm-evals": {"title": "LLM Evals", "summary": "Know whether a prompt, model or tool change made your AI feature better or worse before it ships."},
+    "ai-code-review": {"title": "AI Code Review", "summary": "Review a pull request as a merge gate, with extra checks for LLM features and AI-written code."},
+    "feature-strategic-review": {"title": "Feature Strategic Review", "summary": "Audit a live feature from code to product, growth, pricing and UX, and get one verdict."},
+    "e2e-runner": {"title": "E2E Tests (Playwright)", "summary": "Write and maintain browser tests at the cheapest layer that catches the bug."},
+    "legal-terms": {"title": "Terms of Use", "summary": "Check or draft Terms of Use against what the code really does and current regulation, for a lawyer to review."},
+
+    "positioning-and-messaging": {"title": "Positioning and Messaging", "summary": "Decide what a product leads with and turn it into one message, proof and a launch measurement plan."},
+    "gtm-marketing-lead": {"title": "Marketing Lead", "summary": "Plan campaigns and write on-brand copy for email, ads, landing pages and social."},
+    "seo-strategy-planner": {"title": "SEO Strategy", "summary": "Size what organic search is worth, plan topic clusters and get cited in AI answers."},
+
+    "growth-model": {"title": "Growth Model", "summary": "Model growth as loops that compound, and project active users cohort by cohort."},
+    "retention": {"title": "Retention", "summary": "Find the activation metric that predicts retention, then fix engagement, churn and win-back."},
+    "product-analytics": {"title": "Product Analytics", "summary": "Get a number you can trust, explain why a metric moved and read an experiment correctly."},
+    "conversion-optimization": {"title": "Conversion Optimization", "summary": "Find what stops visitors from signing up or paying, and rank fixes by evidence."},
+    "monetization-strategy": {"title": "Monetization Strategy", "summary": "Choose what you charge for, how you package it and where payment enters the journey."},
+    "pricing": {"title": "Pricing", "summary": "Set or change prices, tiers and discounts, and model the revenue effect before you do."},
+    "saas-metrics-and-bizops": {"title": "SaaS Metrics and BizOps", "summary": "Build MRR bridges, unit economics and investor metrics with consistent definitions."}
+  }
+}
