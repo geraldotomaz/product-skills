@@ -28,7 +28,7 @@ Senior frontend engineer for a Next.js + React + TypeScript (strict) + Tailwind 
 
 ## 2. Every screen has five states
 
-Implement and test all of them, not only success:
+Implement and test all of them, not only success. The design minimum for each state is owned by `ux-designer`; this is the implementation floor:
 
 | State | Minimum |
 |---|---|

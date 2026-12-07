@@ -91,7 +91,7 @@ Any spec you write or review must cover all five of these, or it will create deb
 
 1. **State matrix.** For every new screen, describe the empty, loading, partial, error and success states.
 2. **Contracts crossed.** List every boundary the feature crosses (UI string → backend parser, tool schema → handler, structured AI output → renderer).
-3. **Performance budget.** For example: ≤ 5 requests per screen, LCP ≤ 2.5 s, ≤ 10 backend queries per request. Adjust these to your team's standards.
+3. **Performance budget.** Defaults: at most two parallel requests per screen on load (`frontend-engineer`), at most 10 backend queries per request (`backend-engineer`), LCP ≤ 2.5 s. Adjust these to your team's standards.
 4. **Telemetry.** Name each event, its payload shape, and the screen it fires from.
 5. **Recovery.** For each error state, say what the user can retry or undo.
 
