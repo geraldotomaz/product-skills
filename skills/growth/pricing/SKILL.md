@@ -9,7 +9,7 @@ license: MIT
 
 This skill turns a monetization model into numbers people pay, and changes those numbers safely. **Upstream:** `monetization-strategy` decides *what* you charge for (value metric, packaging, free vs paid, billing cadence) and runs willingness-to-pay research. **Downstream:** `conversion-optimization` for the pricing page, `saas-metrics-and-bizops` for LTV/CAC and payback, `legal-terms` for consumer-law exposure.
 
-Every number in a pricing recommendation carries its source: research, test, benchmark or assumption. Assumptions are labelled as such and get a sensitivity range.
+Every number in a pricing recommendation carries its source: research, test, benchmark or assumption. Assumptions are labelled as such and get a sensitivity range. The ranges below marked *rule of thumb* are common practice, not evidence: treat them as assumptions.
 
 ## Step 0: Context
 
@@ -21,7 +21,7 @@ Collect before proposing anything:
 
 ## Step 1: Anchor the price on value, then check it against alternatives
 
-1. **Economic value to the customer.** Estimate the value of the next-best alternative (what they would do or pay otherwise), then add the differentiated value you create (time saved × value of time, revenue gained, cost avoided, risk reduced) and subtract switching costs. Price captures a share of the differentiated value, typically 10–30% for new categories and more where you are the clear standard.
+1. **Economic value to the customer.** Estimate the value of the next-best alternative (what they would do or pay otherwise), then add the differentiated value you create (time saved × value of time, revenue gained, cost avoided, risk reduced) and subtract switching costs. Price captures a share of the differentiated value, *rule of thumb* 10–30% for new categories and more where you are the clear standard.
 2. **Reference points.** Map competitors and substitutes, including "do nothing", spreadsheets and hiring someone, on a value-versus-price chart. Decide where you want to sit and why.
 3. **Floor.** Price must cover cost to serve at the target gross margin, at realistic, not average, heavy-user usage. For AI features, model the 90th-percentile user.
 4. **Willingness-to-pay evidence** (from `monetization-strategy` research) narrows the range. Without it, propose a range and a test, not a single number.
@@ -31,21 +31,21 @@ Output: a **price range** with the reasoning for its floor, anchor and ceiling.
 ## Step 2: Build the ladder
 
 - **2–4 tiers.** Each tier targets a named segment and job, and is separated by a **fence** that the segment naturally crosses: usage limits, seats, advanced features, support or SLA, compliance. Fences must be hard to game and easy to understand.
-- **Spacing.** Adjacent tiers usually sit 2–3× apart. The middle tier is the one you want most people to buy: make it the visual default.
+- **Spacing.** Adjacent tiers often sit 2–3× apart (*rule of thumb*). The middle tier is the one you want most people to buy: make it the visual default.
 - **Decoy and anchor.** A high tier (or "contact sales") anchors the rest; it must still be a real offer.
 - **Free or trial.** Free tiers acquire, trials convert. Choose based on time-to-value: a short time-to-value suits a trial; a long one or network effects suit a free tier.
 - **Price endings and display.** Use round numbers in B2B and charm pricing only in B2C if tested. Show the monthly equivalent and the annual total honestly.
 
 ## Step 3: Discount and billing policy
 
-- **Annual plans:** a discount of 15–20% (about two months free) is typical. Make sure the cash-flow gain and lower churn are worth the ARPU given up.
+- **Annual plans:** a discount of 15–20% (about two months free) is a *rule of thumb*. Make sure the cash-flow gain and lower churn are worth the ARPU given up.
 - **Discount rules for sales-led deals:** a maximum discount per approver level, give-gets (a discount in exchange for a longer term, a case study or prepayment), and an expiry on every quote.
 - **Promotions:** time-boxed, never on the core list price in a way that resets the reference price. Track a promo cohort's retention separately; it is usually worse.
 - **No hidden fees** or drip pricing. They raise refunds, chargebacks and consumer-law risk.
 
 ## Step 4: Regional pricing
 
-- Decide between **one global price in USD**, **localized currency at parity**, or **purchasing-power-adjusted tiers** (for example, Brazil or India at 40–60% of US list).
+- Decide between **one global price in USD**, **localized currency at parity**, or **purchasing-power-adjusted tiers** (for example, Brazil or India at 40–60% of US list, a *rule of thumb*).
 - Guard against arbitrage: price by billing country plus payment method, with VPN-resistant checks where the gap is large.
 - Localize taxes (VAT/GST and local invoicing rules), payment methods (Pix, boleto, UPI, cards with installments) and rounding (R$49, not R$47.83).
 - Re-check every 6–12 months for FX drift. Write down the rule for when FX moves trigger a change.
@@ -72,7 +72,7 @@ Output: a **price range** with the reasoning for its floor, anchor and ceiling.
 | Sales quote ranges | Sales-led | Log every quote and outcome; track win rate and discount |
 | Sequential (before/after) | Last resort | Seasonality and mix shifts confound it |
 
-Decide the **primary metric before launching**: revenue per visitor or per trial, not conversion alone. Run the test long enough to see the first renewal or churn signal where possible. Size it with `ab-testing`-style power calculations, or a Bayesian read if available.
+Decide the **primary metric before launching**: revenue per visitor or per trial, not conversion alone. Run the test long enough to see the first renewal or churn signal where possible. Size and read it with the experiment method in `product-analytics` (`references/experiment-readout.md`).
 
 ## Step 7: Revenue-impact model
 

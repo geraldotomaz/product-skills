@@ -24,7 +24,7 @@ Read the project's metrics, pricing and phase docs if they exist. Otherwise ask 
 
 Typical models:
 - **Customer:** New → Free ↔ Paid → Churned, plus Churned → Paid (resurrected)
-- **Activity:** New → Light (< N sessions per period) ↔ Power (≥ N) → Dormant
+- **Activity:** New → Casual ↔ Core ↔ Power (tiers as in `retention` Step 4) → Dormant
 - **Revenue:** Start + New + Expansion + Resurrected − Contraction − Churn = End
 
 Show it as a waterfall. Example (fictional): start 60, plus 15 new, 6 upgraded and 2 resurrected, minus 4 downgraded and 7 churned, gives 72, a net change of +12.
@@ -38,15 +38,9 @@ In early hypergrowth, gross inflows can serve as the north star. Later you must 
 | **Dimensional** | You need to find *which factor* drove the change | Segment, geography, channel, plan, feature use |
 | **Cohort** | You need to see a *trend over time* | Whether newer cohorts retain or convert better |
 
-How to read cohort curves:
-
-| Pattern | Meaning | Action |
-|---|---|---|
-| Flattens high | Durable value | Invest in acquisition |
-| Flattens low | Users activate but don't stick | Fix engagement |
-| Never flattens | No fit for this segment | Revisit the ICP or the product |
-| Newer cohorts flatten higher | You are improving | Document what changed and repeat it |
-| Newer cohorts flatten lower | Something broke | Look for the cause right away (onboarding, pricing, competitors) |
+To read the shape of a cohort curve and choose the lever (activation,
+engagement or resurrection), use `retention` Step 2. This skill builds the
+chart; `retention` owns its reading.
 
 For two-sided products, also test whether demand-side engagement predicts supply-side retention.
 
@@ -61,6 +55,9 @@ LTV:CAC    → aim for > 3:1. Below 1:1 loses money; above 5:1 probably means yo
 Payback    = CAC / (ARPA × gross margin %)
              (aim for under 12 months, ideally under 6; plain ARPA overstates speed)
 ```
+
+The targets above, and the GDR, NDR and Magic Number cut-offs in Step 4, are
+common rules of thumb, not evidence: compare with your own history and stage.
 
 Before computing any of these, read `references/conventions.md`: MRR
 normalization, who counts as paying (successful, non-refunded charge within the

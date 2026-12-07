@@ -1,6 +1,6 @@
 ---
 name: growth-model
-description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, habit loops, acquisition loops (viral, content, paid, sales), a cohort layer-cake model that projects active users, product–channel and price–channel alignment, and ICE-scored growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, when defining a retention metric, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
+description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, habit loops, acquisition loops (viral, content, paid, sales), a cohort layer-cake model that projects active users, product–channel and price–channel alignment, and prioritized growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, when defining a retention metric, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
 version: 1.0.0
 license: MIT
 ---
@@ -93,7 +93,7 @@ re-added each period), calibrated against recent actuals before projecting.
 
 1. **Observe:** look for drop-offs, cohort patterns and what users say.
 2. **Hypothesize:** "We believe [change] will cause [metric] to [move] because [reason]."
-3. **Prioritize with ICE:** Impact × Confidence × Ease, each scored 1–10.
+3. **Prioritize:** impact × confidence ÷ effort, each scored 1–5, with the scales in `conversion-optimization` (`references/scoring-and-prioritization.md`), so every backlog in the team is comparable.
 4. **Test:** change one variable, set the sample size and significance level in advance, and keep a holdout group.
 5. **Analyze:** compare against control and check second-order effects.
 6. **Scale or kill:** decide quickly, document what you learned and update the model's assumptions.

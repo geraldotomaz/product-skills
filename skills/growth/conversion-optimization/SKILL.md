@@ -13,8 +13,7 @@ and adding the reasons a hesitant one would. Opinions about button colors are
 cheap; this skill ties each recommendation to a specific visitor, a specific
 step, a specific piece of evidence and a way to verify the result.
 
-**Ownership:** full flow design, states and the CLEAR scorecard belong to
-`ux-designer`; user interviews and usability tests belong to `ux-research`.
+**Ownership:** full flow design and states belong to `ux-designer`; user interviews and usability tests belong to `ux-research`.
 Metric definitions, tracking and data-quality checks belong to
 `product-analytics`. Messaging and positioning belong to
 `positioning-and-messaging`. Pricing and packaging decisions belong to

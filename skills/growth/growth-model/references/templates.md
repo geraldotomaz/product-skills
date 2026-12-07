@@ -73,7 +73,7 @@
 ## Experiment: [Name]
 ### Hypothesis: We believe [change] will cause [metric] to [move by X] because [reason].
 ### Design: variable, control, sample size per group, duration, success criterion (e.g. p < 0.05)
-### ICE: Impact _ / Confidence _ / Ease _ = _
+### Priority: Impact _ × Confidence _ ÷ Effort _ = _ (1–5 each)
 ### Results: outcome, actual vs target, learnings, next action (scale / iterate / kill)
 ```
 

@@ -86,8 +86,9 @@ Decision rules:                 win → ship to 100% (approval needed); flat →
 | Flow redesign, states, error handling, accessibility | `ux-designer` |
 | Usability tests, interviews, five-second and first-click tests | `ux-research` |
 | Headline and messaging alternatives | `positioning-and-messaging` |
-| Price levels, packaging, trial design | `monetization-strategy` |
-| Loop-level growth experiments and ICE across the growth model | `growth-model` |
+| Price levels and price tests | `pricing` |
+| Packaging and value metric | `monetization-strategy` |
+| Loop-level growth experiments across the growth model | `growth-model` |
 
 Launching the test, changing allocation and shipping the winner each need
 human approval.

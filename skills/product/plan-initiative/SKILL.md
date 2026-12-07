@@ -90,7 +90,7 @@ Then gather product context (vision, ICP, roadmap, pricing, metrics). If it does
 
 ## Phase 8: Iterate
 
-- An ICE-scored experiment queue (`growth-model`)
+- A prioritized experiment queue (impact × confidence ÷ effort, `growth-model`)
 - Revenue analysis, new vs repeat (`monetization-strategy`)
 - Cohort and dimensional analysis (`saas-metrics-and-bizops`)
 - A UX audit of the launched screens (a UX review skill, if one is installed)

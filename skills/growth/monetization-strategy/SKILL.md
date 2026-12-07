@@ -1,6 +1,6 @@
 ---
 name: monetization-strategy
-description: Designs and analyzes how a product captures value. Covers the value metric (feature, usage or outcome based), packaging, price level and billing cadence, where to place monetization friction in the funnel, revenue decomposition (breadth × depth, new vs repeat), cost to serve and gross margin for AI-heavy products, and willingness-to-pay research (Max-Diff, Van Westendorp). Use when choosing or changing a pricing model, designing tiers or plans, deciding what to give away free, estimating the margin impact of an AI feature, planning pricing research, or analyzing why revenue is or isn't growing.
+description: Designs and analyzes how a product captures value. Covers the value metric (feature, usage or outcome based), packaging, price level and billing cadence, where to place monetization friction in the funnel, revenue decomposition (breadth × depth, new vs repeat), cost to serve and gross margin for AI-heavy products, and willingness-to-pay research (Max-Diff, Van Westendorp). Use when choosing or changing a pricing model or value metric, deciding what to give away free, estimating the margin impact of an AI feature, planning pricing research, or splitting revenue into breadth and depth. Price points and tier ladders belong to the pricing skill; revenue reporting and NRR to saas-metrics-and-bizops.
 version: 1.0.0
 license: MIT
 ---
