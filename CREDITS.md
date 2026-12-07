@@ -15,3 +15,5 @@ These adaptations are published under the MIT license with DuoAI's permission.
 Thank you to the DuoAI team for the habits these encode: deterministic shells around LLM cores, five-state screens, contract tests across languages, and reviewing AI-written code like any other code.
 
 Third-party references are linked where they are used (for example the public Arctic Shift Reddit archive in `market-mining`). No third-party skill text is included.
+
+The static skill audits in `docs/evals/SKILL-AUDIT-*.md` use criteria drawn from published work, described in our own words and linked where used: SkillsBench ([arXiv 2602.12670](https://arxiv.org/abs/2602.12670)) for what makes curated skills help or hurt, SkillEval ([arXiv 2608.06891](https://arxiv.org/abs/2608.06891)) for the quality dimensions, and Vercel's agent evals post ([link](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)) for skill invocation. The scores are our own judgment, not those papers' metrics.
