@@ -1,6 +1,6 @@
 ---
 name: growth-model
-description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, habit loops, acquisition loops (viral, content, paid, sales), a cohort layer-cake model that projects active users, product–channel and price–channel alignment, and ICE-scored growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, when defining a retention metric or north-star metric, diagnosing weak retention or engagement, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
+description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, habit loops, acquisition loops (viral, content, paid, sales), a cohort layer-cake model that projects active users, product–channel and price–channel alignment, and ICE-scored growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, when defining a retention metric, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
 version: 1.0.0
 license: MIT
 ---
@@ -33,7 +33,7 @@ Define five elements for each use case. The details are in `references/retention
 
 1. **Problem**, in the user's own words (from interviews with healthy users *and* with target users you are not reaching yet)
 2. **Persona**: demographics (B2C) or firmographics (B2B). If two personas use the product differently, split them into separate use cases.
-3. **Alternatives**: what users would do if your product didn't exist. This is not the competitor list. Slack's real alternative was email.
+3. **Alternatives**: what users would do if your product didn't exist. This is not the competitor list. For Acme Learning, the real alternative to a course is a free video playlist, not another course platform.
 4. **Why**: the core motivation (personal, financial or social) plus a specific differentiator against those alternatives
 5. **Frequency**: daily, weekly or monthly cadences can form habits. Quarterly or less is a low-frequency risk: you have to win users back each time, or add a use case that happens more often.
 

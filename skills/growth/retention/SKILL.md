@@ -130,8 +130,7 @@ principles and the effort-versus-reward walk-through.
 
 ## Step 4: Engagement
 
-Retention says *whether* someone was active; engagement says *how much*. Two
-customers paying the same price can be worth very different things.
+Retention says *whether* someone was active; engagement says *how much*.
 
 1. **Pick the depth strategy before the metric.** Add a second use case, raise
    frequency within the natural cadence, broaden feature use within the same
@@ -146,10 +145,11 @@ customers paying the same price can be worth very different things.
    the window started. **Tier shares use users active at least once in the
    window as the denominator**, not all eligible users; eligible users with
    zero active days are a separate line, outside the tiers, and the tiers add
-   up to 100% of users active in the window. Then **define tiers from the
-   natural cadence, not from today's distribution,**
-   then validate each boundary against long-term retention. There may be two
-   tiers or five; draw lines where the data bends.
+   up to 100% of users active in the window. Starting cuts for a weekly
+   product: **casual 1–3, core 4–11, power 12+** active days in 28 (move them
+   up for a daily product). Tiers come from the natural cadence, not from
+   today's distribution; validate each boundary against long-term retention
+   and move the lines to where the data bends.
 4. **Promote features by retention lift, not by adoption.** A popular feature
    with no retention lift adds clutter; an unpopular one with a strong lift is
    the opportunity. Each feature gets its own mini activation path.
