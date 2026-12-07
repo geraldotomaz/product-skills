@@ -63,7 +63,7 @@ Scripts live in `scripts/` and read everything from one config file (copy `scrip
 2. **Save incrementally** after each community or brand, so a crash loses nothing.
 3. **Respect rate limits.** If the archive says to slow down, it is shedding load: never run two collections in parallel; sleep 0.5–1 s between requests, and back off 15–20 s × attempt on errors.
 4. **Avoid full-text comment search** on the archive (it times out server-side); search posts, then fetch comments by thread id.
-5. **Generic brand names produce false positives** ("Circle"): qualify the query ("circle.so") and validate a sample before trusting volume.
+5. **Generic brand names produce false positives** (a fictional tool called "Bridge" matches every bridge): qualify the query ("bridge app" or its domain) and validate a sample before trusting volume.
 6. **Background plus watcher:** run collections in the background and wait for the `_summary.json` file each script writes at the end.
 
 ---

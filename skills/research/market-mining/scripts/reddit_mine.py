@@ -9,11 +9,13 @@ Modes (all driven by config.json -> "reddit"):
 Usage: python3 reddit_mine.py config.json [full|keywords|brands]   (default: all)
 Writes JSON per mode to <out_dir>/reddit/ and a _summary.json at the end.
 Respect the archive's rate limits: never run two collections in parallel.
+HTTP 403 or 429 stops the run (a block or a rate limit is a "no"); results saved so far are kept.
 """
 import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -44,7 +46,14 @@ def get(url, retries=6):
             if data.get("error"):
                 raise RuntimeError(data["error"])
             return data
-        except Exception as e:  # noqa: BLE001 - log and back off on any network/API error
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429):
+                sys.exit(f"stopped: HTTP {e.code} from the archive. Do not retry around a block or rate limit; "
+                         "wait, check the archive's terms, and resume later.")
+            wait = 15 * (attempt + 1)
+            print(f"  retry {attempt + 1} in {wait}s (HTTP {e.code})", file=sys.stderr, flush=True)
+            time.sleep(wait)
+        except Exception as e:  # noqa: BLE001 - timeouts, 5xx bodies, archive errors: back off
             wait = 15 * (attempt + 1)
             print(f"  retry {attempt + 1} in {wait}s ({e})", file=sys.stderr, flush=True)
             time.sleep(wait)

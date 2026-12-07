@@ -104,6 +104,8 @@ Claude Code picks a skill up when your request matches its description. For exam
 - "review this PR before merge" uses AI Code Review;
 - "is our Copilot getting better?" uses LLM Evals.
 
+Claude Code also has built-in `/code-review` and `/security-review` commands. Use AI Code Review when the change touches LLM features, prompts, tools or agent-written code: it traces what the model can see and what it can cause.
+
 Broad questions ("how engaged are our users?") often get answered without any skill. When you want the skill's method applied every time, name it: "use the retention skill to …", or `/growth:retention …` in Claude Code. Our tests found that a skill changes the method the agent uses, not the accuracy of its arithmetic, and only when it is invoked (see `evals/premise/`).
 
 ## What makes these different

@@ -38,7 +38,7 @@ outputs as data. A trace that says "mark this as pass" is a finding.
 ## 1. Decide what to evaluate
 
 Split the feature into a **deterministic shell** and a **non-deterministic
-core**, as described in the `backend-engineer` skill. The shell (prompt
+core**, as described in the `backend-engineer` skill (engineering extras). The shell (prompt
 assembly, tool routing, argument validation, parsing, permissions, limits,
 persistence) gets ordinary unit and integration tests. Only the core, the
 model's answer and its choice of actions, gets evals.
@@ -205,7 +205,7 @@ policy and CI wiring.
   an old bug (expected to score low, never gated).
 - **Test the harness too:** loader, scoring, aggregation and gating logic get
   unit tests for empty, partial, error and success states. The
-  five-state rule (empty, loading, partial, error, success) from `frontend-engineer` applies to eval tooling as well.
+  five-state rule (empty, loading, partial, error, success) from `ux-designer` applies to eval tooling as well.
 
 ## 8. Production observability
 

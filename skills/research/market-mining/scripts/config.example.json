@@ -8,7 +8,7 @@
     "full_subs": {"personaltraining": 100, "OnlineCoaching": 80},
     "keyword_subs": ["Entrepreneur", "smallbusiness", "fitness"],
     "keywords": ["online coaching", "coaching app", "client retention", "program builder"],
-    "brands": ["Trainerize", "TrueCoach", "Everfit", "Google Sheets"],
+    "brands": ["ExampleCoachApp", "OtherCoachApp", "spreadsheet"],
     "keep_keyword_threads": 150,
     "comments_per_thread": 40,
     "brand_threads_with_comments": 25
@@ -23,7 +23,7 @@
 
   "youtube": {
     "fronts": {
-      "incumbent_reviews": {"lang": "en", "queries": ["trainerize review", "best coaching app"]},
+      "incumbent_reviews": {"lang": "en", "queries": ["examplecoachapp review", "best coaching app"]},
       "aspirational": {"lang": "en", "queries": ["how to start online fitness coaching"]}
     },
     "max_videos_per_query": 6,
