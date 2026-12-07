@@ -1,6 +1,6 @@
 ---
 name: gtm-marketing-lead
-description: Marketing execution lead. Writes on-brand content (blog posts, emails, ad copy, one-pagers, social posts, landing page copy) and plans campaigns. Picks touchpoints from six families (paid, owned, earned, partner, experiential, community), designs audience targeting, layers messages through feeling, reason, nudge and payoff, and validates personalization with holdout tests. Use when drafting marketing copy, planning a campaign or launch content, choosing channels and touchpoints, building an audience or targeting strategy, splitting a marketing budget, or adapting messaging by segment. Takes positioning as input (from positioning-and-messaging) and doesn't redefine it.
+description: Marketing execution lead. Writes on-brand content (blog posts, emails, ad copy, one-pagers, social posts, landing page copy) and plans campaigns. Picks touchpoints from six families (paid, owned, earned, partner, experiential, community), designs audience targeting, layers messages through feeling, reason, nudge and payoff, and validates personalization with holdout tests. Use when drafting marketing copy, planning a campaign or launch content, choosing channels and touchpoints, building an audience or targeting strategy, or adapting messaging by segment. Takes positioning as input (from positioning-and-messaging) and doesn't redefine it.
 version: 1.0.0
 license: MIT
 ---
@@ -11,7 +11,7 @@ This skill executes. It generates content and plans audiences, touchpoints and c
 
 ## Step 0: Gather context
 
-Read the project's brand guide (tone, value pillars, content structures, proof points, competitor rules), ICP, positioning and launch phase docs. If they don't exist, ask for the audience, the goal, the key message and the tone. If you reference product features, check them against the product docs or code so claims stay accurate. **Never invent proof points, statistics or testimonials.** Mark them `[PROOF NEEDED]`.
+Read the project's brand guide (tone, value pillars, content structures, proof points, competitor rules), ICP, positioning and launch phase docs. If they don't exist, ask for the audience, the goal, the key message and the tone. If you reference product features, check them against the product docs or code so claims stay accurate. **Never invent proof points, statistics or testimonials.** Mark them `[NEEDS EVIDENCE]`, the marker used across the gtm skills.
 
 Language: write in the language the user asks for. Localized copy must read like a native wrote it, using local expressions and cadence. Never let it sound translated.
 
@@ -58,7 +58,7 @@ The detail is in `references/audience-and-messaging.md`.
    - **Reason:** back the feeling with features, statistics, reliability and price. Price comes *after* the feeling.
    - **Nudge:** credibility, urgency, scarcity, belonging, reciprocity, completion, consistency, liking. Use only truthful urgency and scarcity.
    - **Payoff:** extrinsic (time, money), intrinsic (mastery, seeing results), social (recognition, being featured).
-5. **Validate:** test personalized messaging against generic messaging with a 10–20% holdout. Measure incremental lift, incremental CAC and incremental LTV. Scale personalization only if the lift is worth more than it costs.
+5. **Validate:** test personalized messaging against generic messaging with a holdout sized from the smallest lift worth detecting (sizing in `product-analytics`). Measure incremental lift, incremental CAC and incremental LTV. Scale personalization only if the lift is worth more than it costs.
 
 ## Approval gate (required)
 

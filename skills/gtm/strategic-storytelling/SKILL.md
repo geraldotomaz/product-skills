@@ -11,7 +11,7 @@ Write story arcs, not bullet points. A story here is any communication meant to 
 
 ## Step 0: Gather context
 
-Read whatever the project has on vision, positioning, ICP, strategy and the current phase. Otherwise ask for: what decision you need, from whom, by when, and what evidence exists. Ground every claim in the user's real context. **Never invent traction, metrics or customer quotes.** Mark gaps as `[NEEDS DATA]`.
+Read whatever the project has on vision, positioning, ICP, strategy and the current phase. Otherwise ask for: what decision you need, from whom, by when, and what evidence exists. Ground every claim in the user's real context. **Never invent traction, metrics or customer quotes.** Mark gaps as `[NEEDS EVIDENCE]`, the marker used across the gtm skills.
 
 ## Step 1: Check the story against three gates
 

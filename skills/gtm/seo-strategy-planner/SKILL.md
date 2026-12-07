@@ -13,7 +13,7 @@ Ground SEO in data, topical authority and business value. Work with topics rathe
 
 Read the project's brand guide (tone), ICP, positioning and competitive docs. If they don't exist, ask for: the domain, the primary market and language, the ICP, the main competitors, and the analytics you can reach (Search Console, a traffic-estimation tool). SEO content must still sound like the brand. Never write generic SEO filler.
 
-**Data honesty:** traffic, Domain Authority and volume numbers come from tools or exports the user provides. If none are available, leave labeled placeholders. Don't estimate them from memory.
+**Data honesty:** traffic, Domain Authority and volume numbers come from tools or exports the user provides. If none are available, leave labeled placeholders. Don't estimate them from memory. The thresholds below (the 0.5 intent discount, the 10–15 point authority gap, 50% keyword overlap, the 500-searches floor, the three-year ramp) are adjustable defaults, not evidence: state the ones you used.
 
 ## Step 1: Size the opportunity (top-down)
 
@@ -35,6 +35,8 @@ Each new page builds on the next: existing authority → adjacent topics → new
 2. **Find your authority themes** by mining recurring n-grams in non-branded, high-click queries. Keep the top 3 themes. Drop topics under about 500 searches per month and topics owned by much stronger domains.
 3. **Brainstorm 5–10 adjacent topics** from your strongest theme. Look for **information gain**: what the current top results are missing.
 4. **Prioritize** by potential traffic (the traffic of the top-ranking URL), closeness to your authority (1–5) and business value (1–5). Start with topics high on all three. Drop the ones low on traffic and authority.
+
+**New domain** (no Search Console history, no authority yet): start from the topics that the closest competitors rank for and the questions the ICP asks, prefer long-tail topics with weak results, and set the sizing target at the low end of the range until the first pages rank.
 
 ## Step 3: Write the content brief
 
@@ -62,6 +64,10 @@ AI answer engines answer directly and often don't link. There are two goals: **b
 - **Months 1–3:** size the opportunity, audit the current state, find your authority themes, plan 3–5 pillar clusters (problem-aware, solution-aware, category, "alternative to X", use-case).
 - **Months 3–6:** 2–4 briefed articles per month, internal linking, weekly Search Console checks, monthly reports, then double down or cut.
 - **Months 6–12:** adjacent clusters, programmatic pages (directories, showcases, niche landing pages), link earning through PR and partnerships, and additional languages in market-priority order.
+
+## Deliverables
+
+Opportunity sizing (target range, revenue upside, ramp), topic plan (themes, clusters, priorities), content briefs (the ten parts above), page diagnosis with fixes, and a 12-month roadmap. Templates and tables are in `references/briefs-and-optimization.md` and `references/ai-search.md`.
 
 ## Approval gate
 
