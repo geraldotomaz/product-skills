@@ -10,12 +10,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent.parent
 OUT = ROOT / "docs" / "assets" / "bench-growth.svg"
 
-# quality block: share of checks passed, blind-graded (label shows the 95% CI); None = not applicable
+# quality block: share of checks passed, blind-graded; None = not applicable
 QUALITY = [
-    ("Quality, method tasks", "4 tasks x 5 runs, blind-graded", 100, 56, "100% (95-100)", "56% (45-67)"),
-    ("Quality, control tasks", "2 tasks where method should not matter", 100, 100, "100% (91-100)", "100% (91-100)"),
-    ("Right skill reached", "no skill named, no slash command", 100, None, "20/20", None),
+    ("All method tasks", "20 answers per arm, 95% CI in brackets", 100, 56, "100% (95-100)", "56% (45-67)"),
+    ("e.g. Engagement", "28-day tiers, right denominator", 100, 25, "100%", "25%"),
+    ("e.g. Win-back", "lapsed learners, holdout, time dormant", 100, 65, "100%", "65%"),
+    ("e.g. Activation metric", "threshold chosen by a stated rule", 100, 60, "100%", "60%"),
+    ("e.g. Paying customers", "failed and refunded charges excluded", 100, 75, "100%", "75%"),
+    ("Control tasks: a tie", "Day 30, A/B readout: no method needed", 100, 100, "100%", "100%"),
 ]
+ROUTED = ("Right skill reached", "no skill named, no slash command", 100, None, "20/20", None)
+
 # efficiency block: absolute values per answer (geometric mean of per-task medians), both arms measured
 COST = [
     ("Output tokens", "per answer, method tasks", 3180, 5070, "3,180", "5,070"),
@@ -51,8 +56,8 @@ def block(rows, y, scale_max, fmt):
 
 
 def main():
-    parts = [f'<text x="60" y="292" fill="{INK2}" font-size="15" letter-spacing="3">QUALITY · SHARE OF CHECKS PASSED (95% CI)</text>']
-    q, y = block(QUALITY, 314, 100, lambda v: f"{v}%")
+    parts = [f'<text x="60" y="292" fill="{INK2}" font-size="15" letter-spacing="3">QUALITY · SHARE OF CHECKS PASSED, BLIND-GRADED</text>']
+    q, y = block(QUALITY + [ROUTED], 314, 100, lambda v: f"{v}%")
     parts += q
     parts.append(f'<text x="60" y="{y + 18}" fill="{INK2}" font-size="15" letter-spacing="3">EFFICIENCY · PER ANSWER, BOTH ARMS MEASURED</text>')
     y += 40
@@ -67,7 +72,7 @@ def main():
 <rect width="{W}" height="{H}" rx="24" fill="{SURFACE}"/>
 <text x="60" y="80" fill="{INK2}" font-size="16" letter-spacing="4">PILOT · SONNET · 4 METHOD + 2 CONTROL TASKS × 5 RUNS × 2 ARMS</text>
 <text x="60" y="140" fill="{INK}" font-size="40" font-weight="700">Same agent, same plain questions.</text>
-<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">Skills installed: quality <tspan fill="{WITH}">100%</tspan>, not 56%.</text>\n<text x="60" y="236" fill="{INK2}" font-size="22">37% fewer output tokens and 5% cheaper on method tasks; 24% dearer on controls.</text>
+<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">On method tasks: quality <tspan fill="{WITH}">100%</tspan>, not 56%.</text>\n<text x="60" y="236" fill="{INK2}" font-size="22">On control tasks, a tie. 37% fewer output tokens, 5% cheaper on method tasks.</text>
 {''.join(parts)}
 <rect x="60" y="{y + 4}" width="16" height="16" rx="4" fill="{WITH}"/><text x="86" y="{y + 18}" fill="{INK2}" font-size="16">with the growth skills (plugin: skills + router + always-on hook)</text>
 <rect x="60" y="{y + 34}" width="16" height="16" rx="4" fill="{WITHOUT}"/><text x="86" y="{y + 48}" fill="{INK2}" font-size="16">without</text>
