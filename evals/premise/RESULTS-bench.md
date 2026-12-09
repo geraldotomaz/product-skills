@@ -24,6 +24,16 @@ Skill reached in the with arm: 20/20. Engagement went `product-router` → `rete
 
 Cost and time, with plugin as a share of without (geometric mean of per-task medians): **cost 126%, time 133%, turns 149%**. Per task, cost ranged from 104% (paying) to 154% (engagement).
 
+## Summary metrics (as charted)
+
+| Metric | With plugin | Without | Basis |
+|---|---|---|---|
+| Precision | 100% (10/10) | 20% (2/10) | Runs with the right key number, on the two tasks that have one: engagement (power share) and paying customers (292) |
+| Method | 100% (20/20) | 15% (3/20) | Runs with the right method and scope, all four tasks |
+| Right skill reached | 100% (20/20) | n/a | Plain questions, no skill named, no slash command |
+| Cost | 126% | 100% | Geometric mean of per-task median cost, with as a share of without |
+| Time | 133% | 100% | Same, wall-clock time |
+
 ## What the without arm did instead
 
 - **Engagement:** monthly actives (74% active in November), sessions and lessons per active learner, a note that engagement is concentrated in heavy users. No 28-day window, no tiers with a stated denominator.
