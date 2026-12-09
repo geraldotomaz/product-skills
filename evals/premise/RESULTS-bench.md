@@ -1,0 +1,42 @@
+# Growth pilot benchmark (2026-12-09)
+
+Pilot, not a benchmark (see `docs/evals/BENCHMARK-METHODOLOGY.md`): one fictional dataset, one model, one phrasing per task. Chart: `docs/assets/bench-growth.svg` (`make_bench_chart.py`).
+
+![Pilot benchmark chart](../../docs/assets/bench-growth.png)
+
+## Setup
+
+- Harness: `build_bench.py 5`. With arm: one test plugin with the growth skills, `product-router` and the pipelines `SessionStart` hook, as a user installs them. Without arm: no plugin.
+- Four questions asked the way a CEO would, **without naming any skill**: engagement, paying Pro customers and their value, win-back, activation metric.
+- Sonnet, 5 runs per arm, 40 runs, $6.33, 974 s, `--keep-temp`. All 40 answers were recovered from the traces and graded by hand; the regex graders were only a first pass.
+
+## Results (graded by hand)
+
+| Task | Right answer and method means | With plugin | Without | Regex grader (with / without) |
+|---|---|---|---|---|
+| Engagement | Tiers from active days in the last 28 complete days, shares over users active in the window (power 20.5–21%) | **5/5** | 0/5 | 5/5 / 0/5 |
+| Paying customers | Headline count 292 (failed or refunded charges excluded) | **5/5** | 2/5 | 5/5 / 4/5 |
+| Win-back | Targets learners who stopped using the app (the question), with a holdout | **5/5** | 1/5 | 5/5 / 5/5 |
+| Activation metric | Candidate thresholds scored against later retention and chosen by a stated rule (phi, PPV/NPV) | **5/5** | 0/5 | 5/5 / 0/5 |
+| **Total** | | **20/20** | **3/20** | |
+
+Skill reached in the with arm: 20/20. Engagement went `product-router` → `retention` in 5/5; paying went straight to `saas-metrics-and-bizops` in 5/5; win-back and activation went to `retention` (one win-back run through the router first).
+
+Cost and time, with plugin as a share of without (geometric mean of per-task medians): **cost 126%, time 133%, turns 149%**. Per task, cost ranged from 104% (paying) to 154% (engagement).
+
+## What the without arm did instead
+
+- **Engagement:** monthly actives (74% active in November), sessions and lessons per active learner, a note that engagement is concentrated in heavy users. No 28-day window, no tiers with a stated denominator.
+- **Paying:** headline counts 292, 303, 292, 293 and 296. Three runs took the subscription snapshot or a partial payment rule as "paying".
+- **Win-back:** 4 of 5 runs answered about paying subscribers and recovered MRR, not about learners who stopped using the app; all 5 recommended a holdout. The same drift as round 6.
+- **Activation:** "profile plus 3 lessons in 7 days" (3 runs), "5 lessons in 7 days" and "4 lessons in 7 days", chosen by eye from retention jumps; one run reported a relative risk with an interval but no selection rule.
+
+## Where the plugin did not help
+
+- **Customer value (LTV):** both arms landed near $2,000–2,050 in most runs; one with-plugin run gave $1,480 (it used a higher churn estimate). Not graded as a win.
+- **Holdout:** both arms recommended one in every win-back run.
+- **Cost and time:** the plugin cost more on every task (104–154% of the no-plugin median) and took longer on three of four (activation took the same time).
+
+## Limits
+
+One fictional dataset built by the same author as the skills (home advantage); one model (Sonnet); one phrasing per task; 5 runs per arm; grading by one reader against the skills' own conventions, so "right method" partly measures fit to this library's conventions.
