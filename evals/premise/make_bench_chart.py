@@ -16,12 +16,12 @@ QUALITY = [
     ("Quality, control tasks", "2 tasks where method should not matter", 100, 100, "100% (91-100)", "100% (91-100)"),
     ("Right skill reached", "no skill named, no slash command", 100, None, "20/20", None),
 ]
-# efficiency block: with plugin as % of the no-plugin arm (geometric mean of per-task medians)
+# efficiency block: absolute values per answer (geometric mean of per-task medians), both arms measured
 COST = [
-    ("Output tokens", "method tasks", 63, 100, "63%", "100%"),
-    ("Time", "method tasks", 83, 100, "83%", "100%"),
-    ("Cost", "method tasks", 95, 100, "95%", "100%"),
-    ("Cost", "control tasks: skills add overhead", 124, 100, "124%", "100%"),
+    ("Output tokens", "per answer, method tasks", 3180, 5070, "3,180", "5,070"),
+    ("Time", "per answer, method tasks", 34, 41, "34 s", "41 s"),
+    ("Cost", "per answer, method tasks", 0.131, 0.137, "$0.131", "$0.137"),
+    ("Cost", "per answer, control tasks", 0.109, 0.088, "$0.109", "$0.088"),
 ]
 
 SURFACE, INK, INK2, GRID = "#191919", "#efefef", "#9c9c9c", "#303030"
@@ -54,8 +54,12 @@ def main():
     parts = [f'<text x="60" y="292" fill="{INK2}" font-size="15" letter-spacing="3">QUALITY · SHARE OF CHECKS PASSED (95% CI)</text>']
     q, y = block(QUALITY, 314, 100, lambda v: f"{v}%")
     parts += q
-    parts.append(f'<text x="60" y="{y + 18}" fill="{INK2}" font-size="15" letter-spacing="3">EFFICIENCY · NO PLUGIN = 100%</text>')
-    c, y = block(COST, y + 40, 140, lambda v: f"{v}%")
+    parts.append(f'<text x="60" y="{y + 18}" fill="{INK2}" font-size="15" letter-spacing="3">EFFICIENCY · PER ANSWER, BOTH ARMS MEASURED</text>')
+    y += 40
+    c = []
+    for row in COST:  # each row scales to its own larger arm: no fixed 100% reference
+        part, y = block([row], y, max(row[2], row[3]) * 1.15, None)
+        c += part
     parts += c
     H = y + 172
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
@@ -63,7 +67,7 @@ def main():
 <rect width="{W}" height="{H}" rx="24" fill="{SURFACE}"/>
 <text x="60" y="80" fill="{INK2}" font-size="16" letter-spacing="4">PILOT · SONNET · 4 METHOD + 2 CONTROL TASKS × 5 RUNS × 2 ARMS</text>
 <text x="60" y="140" fill="{INK}" font-size="40" font-weight="700">Same agent, same plain questions.</text>
-<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">Skills installed: quality <tspan fill="{WITH}">100%</tspan>, not 56%.</text>\n<text x="60" y="236" fill="{INK2}" font-size="22">37% fewer output tokens and 5% cheaper on method tasks.</text>
+<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">Skills installed: quality <tspan fill="{WITH}">100%</tspan>, not 56%.</text>\n<text x="60" y="236" fill="{INK2}" font-size="22">37% fewer output tokens and 5% cheaper on method tasks; 24% dearer on controls.</text>
 {''.join(parts)}
 <rect x="60" y="{y + 4}" width="16" height="16" rx="4" fill="{WITH}"/><text x="86" y="{y + 18}" fill="{INK2}" font-size="16">with the growth skills (plugin: skills + router + always-on hook)</text>
 <rect x="60" y="{y + 34}" width="16" height="16" rx="4" fill="{WITHOUT}"/><text x="86" y="{y + 48}" fill="{INK2}" font-size="16">without</text>

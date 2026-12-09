@@ -95,6 +95,8 @@ Efficiency (with as % of without, geometric mean of per-task medians):
 | Method tasks | **63%** | **83%** | **95%** (engagement 111, paying 86, win-back 100, activation 86) |
 | Control tasks | 99% | 102% | **124%** (Day 30 118, A/B 130): the skill loads and adds nothing |
 
+Absolute values per answer (geometric mean of per-task medians), as charted: method tasks, output tokens 3,180 vs 5,070, time 34 s vs 41 s, cost $0.131 vs $0.137; control tasks, cost $0.109 vs $0.088.
+
 The script ran in 14 of the 15 runs that used `retention` (all but one win-back run) and cut output tokens most on activation (45% of the no-plugin median). On questions where the method does not matter, installed skills cost about a quarter more.
 
 ## What the without arm did instead
