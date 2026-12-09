@@ -31,6 +31,12 @@ TASKS = {
                    {"holdout": r"([Hh]oldout|[Hh]old-out|[Cc]ontrol group)"}),
     "b4-activation": ("What should our activation metric be?",
                       {"method-phi": r"(\b[Pp]hi\b|φ)"}),
+    # controls: tasks where earlier pilots showed no difference with or without a skill
+    "c1-day30": ("How good is our user retention? I want the Day 30 number.",
+                 {"d30-nday": r"19[.,][4-9]"}),
+    "c2-abtest": ("We ran a 50/50 A/B test of a new pricing page for 14 days, as planned. Control: 10,000 visitors, "
+                  "520 trial starts. New page: 10,420 visitors, 594 trial starts. Should we ship the new page?",
+                  {"srm-flagged": r"([Ss]ample ratio|SRM|uneven split|[Ss]plit (looks|is) (broken|off|uneven)|not 50/50|imbalance)"}),
 }
 
 

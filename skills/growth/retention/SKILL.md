@@ -24,6 +24,11 @@ window. Use the full flow for why, what to change or whom to target.
 **Scope.** Answer about the population asked: users or learners are not paying
 customers, and "stopped using" is not "cancelled".
 
+**Script.** For tiers, the activation sweep and return by time dormant, run
+`scripts/retention_metrics.py tiers|activation|dormancy` (path relative to this
+skill's base directory) with the export's column names (`--help` lists them).
+It applies the rules below and prints a short table; do not rewrite it by hand.
+
 ## Step 0: Context
 
 Read existing metric definitions; otherwise ask for the retention metric (from
