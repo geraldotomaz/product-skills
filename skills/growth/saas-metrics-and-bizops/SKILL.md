@@ -99,6 +99,13 @@ Plan new and existing revenue separately. Expansion's share should grow as the c
 
 When large accounts appear, feed sales from product usage. Signups drive usage, which produces **product-qualified leads**, which go to sales. Define the PQL signals (usage thresholds, size, tenure). The team roles and post-sale motions are in `references/plg-and-sales.md`.
 
+## Before you answer
+
+Long analyses drift from their rules. Re-check the final answer: MRR
+normalized (annual ÷ 12), paying defined by a successful non-refunded charge,
+the LTV and payback variant named, the cohort behind every NRR or GRR stated,
+and the one-line conventions statement present.
+
 ## Approval gate
 
 Investor updates, board decks and any externally shared numbers are drafts until a human reviews them. Flag every figure that is an estimate.

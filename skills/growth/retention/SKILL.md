@@ -227,6 +227,8 @@ generic list (denominators, censoring, proxies) is in `product-analytics`.
   results.
 - **Billing status is not payment.** An "active" subscription flag may not mean
   the customer paid; define paying from successful charges.
+- **Re-check before answering** (long analyses drift from their rules): every
+  rate names its denominator, every Day N its definition, every number a source.
 
 ## Approval gate
 
