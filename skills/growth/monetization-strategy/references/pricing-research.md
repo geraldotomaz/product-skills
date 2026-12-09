@@ -39,7 +39,33 @@ Ask four questions in this order:
 3. At what price would it start to feel expensive, though you'd still consider it?
 4. At what price would it be too expensive to consider?
 
-Plot the cumulative curves. The intersections bound the acceptable price range and point to a range for the target price. Always run it per segment.
+Show the product and its value before asking, keep the question order fixed,
+and drop respondents whose answers are out of order (too cheap ≤ bargain ≤
+getting expensive ≤ too expensive must hold).
+
+**Convention used here** (state it in the output, because a second convention
+exists that intersects the raw "bargain" and "getting expensive" curves instead):
+
+| Curve | Plotted as |
+|---|---|
+| Too cheap | Share who call price *p* too cheap (falls as *p* rises) |
+| Not a bargain | 1 − share who call *p* a bargain (rises with *p*) |
+| Not expensive | 1 − share who call *p* getting expensive (falls with *p*) |
+| Too expensive | Share who call *p* too expensive (rises with *p*) |
+
+- **Lower bound of the acceptable range:** too cheap ∩ not a bargain.
+- **Upper bound:** too expensive ∩ not expensive.
+- **Optimal price point:** too cheap ∩ too expensive (fewest people reject it either way).
+- **Indifference point:** not a bargain ∩ not expensive.
+
+Rules: run it **per segment** with at least about 100 valid answers each (*rule
+of thumb*); report the range, not a single price; and treat it as stated
+willingness to pay, which runs higher or lower than behaviour, so confirm the
+chosen point with a price test (`pricing`, Step 6).
+
+Fictional example (Acme Learning, creator plan, 140 valid answers): acceptable
+range $29–$59 per month, optimal point $39, indifference point $45. The test
+then compares $39 and $49 on new visitors.
 
 ## Natural frequency interview (input to the cadence decision)
 

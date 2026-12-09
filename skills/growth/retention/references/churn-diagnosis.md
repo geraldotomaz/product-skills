@@ -29,6 +29,20 @@ Also plot the **cumulative active base** built from stacked cohorts. If every
 curve decays to zero, the stacked chart flattens and then falls even while
 acquisition continues.
 
+**Reading a cohort heatmap** (cohorts as rows, age as columns, colour by the
+percent-remaining value):
+
+| Pattern | Usually means | Check |
+|---|---|---|
+| **Vertical band** (one age column darker or lighter for every cohort) | A lifecycle moment: the end of a trial, a billing date, a course module that loses people | The product or billing event at that age |
+| **Diagonal band** (one calendar period across cohorts of different ages) | A calendar event hit everyone at once: an outage, a release, a price change, a holiday | The release and incident timeline for that date |
+| **Horizontal band** (one cohort row unlike its neighbours) | A different intake: a campaign, a channel, a promotion, a tracking change | Acquisition source and promo for that cohort |
+| **Gradient down the rows** (newer cohorts lighter or darker at the same age) | The product or the intake is getting better or worse | Which ages diverge first: early = activation, late = engagement |
+
+Read the pattern on the percent view, then size it on the absolute-lost view.
+Ignore cells with small counts (show n in each cell or hide cells under a
+stated minimum).
+
 ## 2. Diagnosis in three layers
 
 **Layer 1, top line**

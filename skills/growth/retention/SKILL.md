@@ -98,7 +98,8 @@ not to fight the ending (`growth-model` covers use-case layering).
 Then look across cohorts: are newer cohorts shifting up or down, and is the
 shift in the first periods (activation) or does the gap widen later
 (engagement)? Is the average slope steepening? Which cohorts are outliers, and
-what happened to them? A diagonal band in a cohort table is a calendar event
+what happened to them? In a cohort heatmap, a vertical band is a lifecycle moment, a horizontal band
+a different intake, and a diagonal band is a calendar event
 (an outage, a release, a price change) hitting every cohort at once, not
 behavior.
 

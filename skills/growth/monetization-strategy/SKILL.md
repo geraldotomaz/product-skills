@@ -81,7 +81,7 @@ Contribution   = gross margin − acquisition cost
 Four questions to answer: what to charge for and what to give away free, what customers will pay *more* for, which segments will pay more and for what, and how much to charge. Willingness to pay depends on the use case, the persona or firmographics, and how much they use the product.
 
 - **Qualitative first** when you are pre-product-market-fit, have few customers, or the category is new: founder interviews and card sorting.
-- **Quantitative** once you have a larger reachable base: **Max-Diff** (respondents pick the most and least valued item from rotating sets of 3–5, which produces a relative ranking) plus **Van Westendorp** (four price questions: too cheap, bargain, getting expensive, too expensive; the curve intersections give an acceptable price range).
+- **Quantitative** once you have a larger reachable base: **Max-Diff** (respondents pick the most and least valued item from rotating sets of 3–5, which produces a relative ranking) plus **Van Westendorp** (four price questions: too cheap, bargain, getting expensive, too expensive). Use the intersection convention in `references/pricing-research.md`, say which one you used, report a range per segment rather than a price, and confirm with a price test in `pricing`.
 - Segment respondents by use case, customer size, revenue tier and tenure.
 
 Use the results three ways: to set roadmap priorities, to design packages, and to decide what to highlight on the pricing page.

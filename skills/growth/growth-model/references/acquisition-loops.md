@@ -51,6 +51,33 @@ Use this once larger accounts justify the human cost.
 | Saturation | Where is its ceiling? Plan the next loop before you hit it. |
 | Channel dependency | What happens if the platform changes its rules? |
 
+## Measuring a viral loop
+
+**Convention: k per cycle, always stated with its cycle time.** "k = 0.3"
+means nothing without "per 14 days"; a lifetime k and a per-cycle k are
+different numbers, so never compare or add them.
+
+```
+k (per cycle) = invites sent per new user in one cycle × share of invites that activate
+cycle time    = median days from a user's activation to their invitees' activation
+multiplier    = 1 / (1 − k), for k < 1: total users eventually brought in by each user you acquire directly
+```
+
+- Measure k **by signup cohort**, on activated users (the retention metric, not
+  signups), and only on cohorts old enough to have finished a cycle.
+- **k below 1 is normal and still valuable:** it multiplies every other channel.
+  k at or above 1 rarely lasts; expect saturation and plan the next loop.
+- **Shorter cycles compound faster:** at the same k, halving the cycle time
+  doubles how fast the loop's contribution arrives.
+- Organic word of mouth (people who arrive without a tracked invite) is real
+  but not in k. Estimating it needs a model of growth against the active base;
+  report it separately, labelled as an estimate.
+
+Fictional example (Acme Learning): in the March cohort, each activated learner
+sends 0.8 invites in their first 14 days and 25% of invitees activate, so
+k = 0.2 per 14 days. Multiplier = 1 / 0.8 = 1.25: every 100 learners from
+paid ads bring about 25 more through invites, most of them within two cycles.
+
 ## Product–channel alignment checklist
 
 For each channel, write down: what the product must do to fit it (for example, indexable public pages for SEO, or share cards for viral), how well it fits today (good, partial or poor), and the gap.

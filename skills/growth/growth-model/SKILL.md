@@ -69,7 +69,7 @@ Apply three principles. The details are in `references/acquisition-loops.md`.
 2. **Product–channel alignment:** build the product *for* its channels. You can't bolt distribution on afterwards.
 3. **Price–channel alignment:** ARPU limits CAC. Low ARPU needs virality or user-generated SEO. Mid ARPU can afford paid ads and content. High ARPU can afford sales.
 
-There are four loop types: **viral, content, paid, sales**. Analyze each one by cycle time, conversion at each step, compounding rate, saturation risk and channel dependency.
+There are four loop types: **viral, content, paid, sales**. Analyze each one by cycle time, conversion at each step, compounding rate, saturation risk and channel dependency. Measure a viral loop as **k per cycle, stated with its cycle time**, by signup cohort on activated users; the multiplier is 1 / (1 − k) for k < 1 (`references/acquisition-loops.md`).
 
 **Two-sided marketplaces:** focus on supply first when the supply side brings its own demand (for example, creators bring their audiences). Then CAC applies only to the supply side, so you can afford a higher CAC per supplier. Evaluate every initiative by asking: "Does this bring more suppliers, or help existing suppliers bring more demand?"
 
