@@ -4,6 +4,8 @@ Pilot, not a benchmark (see `docs/evals/BENCHMARK-METHODOLOGY.md`): one fictiona
 
 ![Pilot benchmark chart](../../docs/assets/bench-growth.png)
 
+The chart shows round 3 (blind-graded) where noted.
+
 ## Setup
 
 - Harness: `build_bench.py 5`. With arm: one test plugin with the growth skills, `product-router` and the pipelines `SessionStart` hook, as a user installs them. Without arm: no plugin.
@@ -69,6 +71,31 @@ Four checks per answer (number, method, scope, definitions; see `RUBRIC-bench.md
 | With plugin, round 1 | **100%** | 100% | 100% | 100% | 100% |
 | With plugin, round 2 (lean) | **100%** | 100% | 100% | 100% | 100% |
 | Without | **56%** | 25% | 85% | 55% | 60% |
+
+## Round 3: scripts, controls, blind grading
+
+Changes: `retention` gained `scripts/retention_metrics.py` (stdlib; tiers, activation sweep, return by time dormant; column names as parameters, tested on a second export with different columns). Two **control tasks** were added where earlier pilots showed no difference: Day 30 retention with a clear definition, and a pricing-page A/B readout with an uneven split.
+
+Runs: with plugin, 6 tasks × 5 = 30; without plugin, the 2 controls × 5 = 10 (the 4 method tasks reuse round 1's without arm). $4.60.
+
+**Blind grading.** 60 answers (method tasks: round 3 with vs round 1 without; controls: both arms) were shuffled, stripped of skill names and convention lines, and graded by a separate agent against the rubric written before grading (`RUBRIC-bench.md`). Grades and the key: `blind/grades-round3.json`, `blind/key-round3.json`. The grader flagged four lenient calls (win-back "never-activated", Day 30 definitions, engagement definitions, win-back method); leniency favoured the without arm.
+
+| | With plugin | Without | 95% CI (Wilson, checks) |
+|---|---|---|---|
+| Quality, method tasks (80 checks per arm) | **100%** | **56%** | with 95–100%, without 45–67% |
+| Quality, control tasks (40 checks per arm) | 100% | 100% | both 91–100% |
+| Runs passing all four checks, method tasks | 20/20 | 3/20 | with 84–100%, without 5–36% |
+
+Per task (blind): engagement 100 vs 25, paying 100 vs 75, win-back 100 vs 65, activation 100 vs 60; Day 30 100 vs 100; A/B 100 vs 100.
+
+Efficiency (with as % of without, geometric mean of per-task medians):
+
+| | Output tokens | Time | Cost |
+|---|---|---|---|
+| Method tasks | **63%** | **83%** | **95%** (engagement 111, paying 86, win-back 100, activation 86) |
+| Control tasks | 99% | 102% | **124%** (Day 30 118, A/B 130): the skill loads and adds nothing |
+
+The script ran in 14 of the 15 runs that used `retention` (all but one win-back run) and cut output tokens most on activation (45% of the no-plugin median). On questions where the method does not matter, installed skills cost about a quarter more.
 
 ## What the without arm did instead
 
