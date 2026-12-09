@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """Build the router test harness: does the front door get a broad question to the right skill?
 
-    python3 evals/premise/build_router_test.py      -> evals/premise/harness/router-test/ (git-ignored)
+    python3 evals/premise/build_router_test.py          -> evals/premise/harness/router-test/ (git-ignored)
+    python3 evals/premise/build_router_test.py --hook   -> evals/premise/harness/router-hook-test/
+      (plugin also ships the SessionStart hook; one case, h1 = question only)
 
 One plugin named `growth` with the growth skills plus `product-router`. Three cases, same broad
 question ("How engaged are our learners?"), same data and graders as comparison case c2:
@@ -21,7 +23,8 @@ ROOT = HERE.parent.parent
 sys.path.insert(0, str(HERE))
 import build_harness as bh  # noqa: E402
 
-OUT = HERE / "harness" / "router-test"
+HOOK = "--hook" in sys.argv
+OUT = HERE / "harness" / ("router-hook-test" if HOOK else "router-test")
 QUESTION = "How engaged are our learners?"
 GRADERS = {"power-share": r"20[.,][56]\d?\s*%|\b21\s*%"}
 
@@ -45,7 +48,12 @@ def main():
     shutil.copytree(ROOT / "pipelines" / "skills" / "product-router", OUT / "skills" / "product-router")
     gen = (HERE / "generate.py").read_text(encoding="utf-8")
     readme = (HERE / "data" / "README.md").read_text(encoding="utf-8")
-    bodies = {
+    if HOOK:
+        hooks = OUT / "hooks"
+        shutil.copytree(ROOT / "pipelines" / "hooks", hooks)
+        ctx = hooks / "routing-context.md"
+        ctx.write_text(ctx.read_text(encoding="utf-8").replace("`pipelines:product-router`", "`product-router`"), encoding="utf-8")
+    bodies = {"h1": QUESTION} if HOOK else {
         "r1": QUESTION,
         "r2": f"{routing_note()}\n\n{QUESTION}",
         "r3": f"If a skill named `retention` is available, use it. Otherwise follow good analysis practice. {QUESTION}",

@@ -39,6 +39,18 @@ One more run each of r2 and r3 (with arm only, `--keep-temp`), to read what the 
 
 Done 2026-12-09: `answer_key.py` g5 now uses the skill's rule (power share 20.54%), and the graders in `build_compare.py` and `build_router_test.py` accept 20.5–20.6% or 21%.
 
+## Hook test (2026-12-09, 3 runs, $0.50)
+
+Same question, plugin now shipping the `SessionStart` hook from `pipelines/hooks/` (harness `build_router_test.py --hook`, with arm only, traces kept). No routing text in the prompt.
+
+| Run | Routing block in context | Skills called | Power share |
+|---|---|---|---|
+| 1 | yes | `product-router` → `retention` | pass (20.5–20.6% or 21%) |
+| 2 | yes | `product-router` → `retention` | pass |
+| 3 | yes | `product-router` → `retention` | pass |
+
+The hook delivers the block in `claude plugin eval`, and with it a broad question reached `retention` and produced the right tier share in 3 of 3 runs. Compare r1 (router, no block): a skill in 1 of 3 runs.
+
 ## Limits
 
-3 runs per arm plus 2 follow-up runs, one dataset, one model, one phrasing; the block was in the prompt, not in a real `CLAUDE.md`; home advantage as in `RESULTS-compare.md`.
+3 runs per arm, 2 follow-up runs and 3 hook runs, one dataset, one model, one phrasing; the block was in the prompt, not in a real `CLAUDE.md`; home advantage as in `RESULTS-compare.md`.
