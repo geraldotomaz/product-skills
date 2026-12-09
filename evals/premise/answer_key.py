@@ -316,7 +316,7 @@ def g5():
     start = LAST_COMPLETE_DAY - timedelta(days=27)
     pop = {}
     for u, sd in users.items():
-        if sd.date() < LAST_COMPLETE_DAY - timedelta(days=28):
+        if sd.date() < start:  # eligible = signed up before the window starts (retention skill rule)
             days = {d for d in lesson_days[u] if start <= d <= LAST_COMPLETE_DAY}
             if days:
                 pop[u] = len(days)

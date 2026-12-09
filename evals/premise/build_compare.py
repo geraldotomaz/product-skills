@@ -18,7 +18,7 @@ import build_harness as bh  # noqa: E402
 
 QUESTIONS = {
     "c1": ("How good is our user retention? I want the Day 30 number.", {"d30-nday": r"19\.[4-9]"}),
-    "c2": ("How engaged are our learners?", {"power-share": r"20\.6"}),
+    "c2": ("How engaged are our learners?", {"power-share": r"20[.,][56]\d?\s*%|\b21\s*%"}),
 }
 
 

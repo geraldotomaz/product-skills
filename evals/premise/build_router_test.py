@@ -23,7 +23,7 @@ import build_harness as bh  # noqa: E402
 
 OUT = HERE / "harness" / "router-test"
 QUESTION = "How engaged are our learners?"
-GRADERS = {"power-share": r"20\.6"}
+GRADERS = {"power-share": r"20[.,][56]\d?\s*%|\b21\s*%"}
 
 
 def routing_note():

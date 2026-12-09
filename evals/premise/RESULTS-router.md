@@ -37,7 +37,7 @@ One more run each of r2 and r3 (with arm only, `--keep-temp`), to read what the 
 
 ## To fix before reusing this case
 
-Align `answer_key.py` g5 with the skill's eligibility rule (signed up before the window starts) and let the grader accept 20.5–20.6% or 21%.
+Done 2026-12-09: `answer_key.py` g5 now uses the skill's rule (power share 20.54%), and the graders in `build_compare.py` and `build_router_test.py` accept 20.5–20.6% or 21%.
 
 ## Limits
 
