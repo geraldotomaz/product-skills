@@ -130,6 +130,8 @@ def main():
     sys.path.insert(0, str(ROOT / "tools"))
     import build_commands
     build_commands.main()
+    import build_router
+    build_router.main()
 
 
 if __name__ == "__main__":

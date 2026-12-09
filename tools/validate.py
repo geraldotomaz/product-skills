@@ -102,6 +102,16 @@ for n, entry in catalog.items():
     elif len(entry["summary"]) > 140:
         warn("map/catalog.json", f"'{n}' summary is {len(entry['summary'])} characters; keep it to one short line")
 
+# front-door router lists every skill
+router = ROOT / "pipelines" / "skills" / "product-router" / "SKILL.md"
+if not router.exists():
+    err("pipelines/skills/product-router", "missing; run python3 map/build_map.py")
+else:
+    rtext = router.read_text(encoding="utf-8")
+    for n in sorted(names):
+        if f":{n}`" not in rtext:
+            err("pipelines/skills/product-router/SKILL.md", f"does not route to '{n}'; run python3 map/build_map.py")
+
 # marketplace
 mp_path = ROOT / ".claude-plugin" / "marketplace.json"
 if mp_path.exists():

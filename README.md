@@ -108,6 +108,8 @@ Claude Code also has built-in `/code-review` and `/security-review` commands. Us
 
 Broad questions ("how engaged are our users?") often get answered without any skill. When you want the skill's method applied every time, name it: "use the retention skill to …", or `/growth:retention …` in Claude Code. Our tests found that a skill changes the method the agent uses, not the accuracy of its arithmetic, and only when it is invoked (see `evals/premise/`).
 
+**Make it automatic.** Install the `pipelines` plugin: its `product-router` skill picks the right skill for a plain request. For broad questions to reach it reliably, paste the short block in [`ROUTING.md`](ROUTING.md) into your project's `CLAUDE.md`; it also keeps the conventions that matter most (denominators, Day N, sources, approval gates) loaded on every turn. Untested so far.
+
 ## What makes these different
 
 - **Built for AI products:** evals with calibrated LLM judges (`llm-evals`), Generative UI and chat-surface rules (`frontend-engineer`), guardrails for tool-using agents (`ai-code-review`), cost to serve in pricing (`pricing`).
