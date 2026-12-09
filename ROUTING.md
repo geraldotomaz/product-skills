@@ -2,7 +2,9 @@
 
 Skills are chosen by their descriptions, and broad questions ("how engaged are our users?") often get answered without one. Text in your project's `CLAUDE.md` (or `AGENTS.md`) is loaded on every turn, so a short note there sends product work through the router and keeps the conventions that matter most in front of the agent.
 
-Install the `pipelines` plugin (it holds `product-router`) and the category plugins you use, then paste this block into your project's `CLAUDE.md`:
+**In Claude Code you do not need to paste anything.** The `pipelines` plugin (which holds `product-router`) adds this block to the context at the start of every session and again after `/clear` or a compaction, through a `SessionStart` hook that only prints this text (`pipelines/hooks/hooks.json`). To turn it off, set `PRODUCT_SKILLS_ROUTING=off` in your environment.
+
+Paste the block yourself into your project's `CLAUDE.md` (or `AGENTS.md`) when you use another agent, do not install the `pipelines` plugin, or turned the hook off:
 
 ```markdown
 ## Product work (product-skills)

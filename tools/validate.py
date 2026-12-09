@@ -112,6 +112,10 @@ else:
         if f":{n}`" not in rtext:
             err("pipelines/skills/product-router/SKILL.md", f"does not route to '{n}'; run python3 map/build_map.py")
 
+hook_text = ROOT / "pipelines" / "hooks" / "routing-context.md"
+if not hook_text.exists() or "product-router" not in hook_text.read_text(encoding="utf-8"):
+    err("pipelines/hooks/routing-context.md", "missing or stale; run python3 map/build_map.py")
+
 # marketplace
 mp_path = ROOT / ".claude-plugin" / "marketplace.json"
 if mp_path.exists():

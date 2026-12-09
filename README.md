@@ -108,7 +108,7 @@ Claude Code also has built-in `/code-review` and `/security-review` commands. Us
 
 Broad questions ("how engaged are our users?") often get answered without any skill. When you want the skill's method applied every time, name it: "use the retention skill to …", or `/growth:retention …` in Claude Code. Our tests found that a skill changes the method the agent uses, not the accuracy of its arithmetic, and only when it is invoked (see `evals/premise/`).
 
-**Make it automatic.** Install the `pipelines` plugin: its `product-router` skill picks the right skill for a plain request. For broad questions to reach it reliably, paste the short block in [`ROUTING.md`](ROUTING.md) into your project's `CLAUDE.md`; it also keeps the conventions that matter most (denominators, Day N, sources, approval gates) loaded on every turn. Untested so far.
+**Make it automatic.** Install the `pipelines` plugin. Its `product-router` skill picks the right skill for a plain request, and a session-start hook adds a short block ([`ROUTING.md`](ROUTING.md)) that sends product work to the router and keeps the conventions that matter most (denominators, Day N, sources, approval gates) in context, again after `/clear` or compaction. Turn it off with `PRODUCT_SKILLS_ROUTING=off`. With other agents, paste the block into your `CLAUDE.md` or `AGENTS.md`. In a small pilot, with the block placed in the prompt, a broad question called a skill in 3 of 3 runs, against 1 of 3 with the router alone; in the one run we could read, the route was router → `retention` (`evals/premise/RESULTS-router.md`). The hook itself is not yet tested.
 
 ## What makes these different
 
