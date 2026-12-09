@@ -60,6 +60,16 @@ Per task, round 2 cost: engagement 110%, paying 85%, win-back 114%, activation 1
 
 Caveat: the two arms were run about an hour apart with the same model and dataset; win-back answers stayed long (600–860 words) despite the answer format.
 
+## Quality score
+
+Four checks per answer (number, method, scope, definitions; see `RUBRIC-bench.md`), score = share passed.
+
+| Arm | Quality | Engagement | Paying | Win-back | Activation |
+|---|---|---|---|---|---|
+| With plugin, round 1 | **100%** | 100% | 100% | 100% | 100% |
+| With plugin, round 2 (lean) | **100%** | 100% | 100% | 100% | 100% |
+| Without | **56%** | 25% | 85% | 55% | 60% |
+
 ## What the without arm did instead
 
 - **Engagement:** monthly actives (74% active in November), sessions and lessons per active learner, a note that engagement is concentrated in heavy users. No 28-day window, no tiers with a stated denominator.

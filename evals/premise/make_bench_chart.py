@@ -12,6 +12,7 @@ OUT = ROOT / "docs" / "assets" / "bench-growth.svg"
 
 # quality block: share of runs, with / without (None = not applicable)
 QUALITY = [
+    ("Quality score", "number, method, scope, definitions", 100, 56),
     ("Precision", "right key number (2 tasks, 10 runs per arm)", 100, 20),
     ("Method", "right method and scope (4 tasks, 20 runs per arm)", 100, 15),
     ("Right skill reached", "no skill named, no slash command", 100, None),
@@ -56,18 +57,19 @@ def main():
     parts.append(f'<text x="60" y="{y + 18}" fill="{INK2}" font-size="15" letter-spacing="3">EFFICIENCY · NO PLUGIN = 100%</text>')
     c, y = block(COST, y + 40, 140, lambda v: f"{v}%")
     parts += c
-    H = y + 150
+    H = y + 172
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
-<title>Same agent, same plain questions: 100% precision with the growth skills installed, 20% without; 87% of the output tokens, 92% of the time, 105% of the cost</title>
+<title>Same agent, same plain questions: quality score 100% vs 56%, 100% precision with the growth skills installed, 20% without; 87% of the output tokens, 92% of the time, 105% of the cost</title>
 <rect width="{W}" height="{H}" rx="24" fill="{SURFACE}"/>
 <text x="60" y="80" fill="{INK2}" font-size="16" letter-spacing="4">PILOT BENCHMARK · SONNET · 4 TASKS × 5 RUNS × 2 ARMS</text>
 <text x="60" y="140" fill="{INK}" font-size="40" font-weight="700">Same agent, same plain questions.</text>
-<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">Skills installed: <tspan fill="{WITH}">100%</tspan> precision, not 20%.</text>\n<text x="60" y="236" fill="{INK2}" font-size="22">13% fewer output tokens, 8% faster, 5% more cost.</text>
+<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">Skills installed: quality <tspan fill="{WITH}">100%</tspan>, not 56%.</text>\n<text x="60" y="236" fill="{INK2}" font-size="22">13% fewer output tokens, 8% faster, 5% more cost.</text>
 {''.join(parts)}
 <rect x="60" y="{y + 4}" width="16" height="16" rx="4" fill="{WITH}"/><text x="86" y="{y + 18}" fill="{INK2}" font-size="16">with the growth skills (plugin: skills + router + always-on hook)</text>
 <rect x="60" y="{y + 34}" width="16" height="16" rx="4" fill="{WITHOUT}"/><text x="86" y="{y + 48}" fill="{INK2}" font-size="16">without</text>
-<text x="60" y="{y + 88}" fill="{INK2}" font-size="14">Graded by hand against an answer key. Tasks: engagement, paying customers, win-back, activation metric.</text>
-<text x="60" y="{y + 110}" fill="{INK2}" font-size="14">Fictional dataset, one model, 40 runs: a pilot, not a benchmark. evals/premise/RESULTS-bench.md</text>
+<text x="60" y="{y + 88}" fill="{INK2}" font-size="14">Graded against an answer key (RUBRIC-bench.md), failures read by hand.</text>
+<text x="60" y="{y + 110}" fill="{INK2}" font-size="14">Tasks: engagement, paying customers, win-back, activation metric.</text>
+<text x="60" y="{y + 132}" fill="{INK2}" font-size="14">Fictional dataset, one model, 40 runs: a pilot, not a benchmark. evals/premise/RESULTS-bench.md</text>
 </svg>
 '''
     OUT.parent.mkdir(parents=True, exist_ok=True)
