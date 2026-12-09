@@ -44,3 +44,5 @@ Method markers in c2 answers (read from the traces):
 - **Home advantage.** Our engagement method was written while building these test questions, on this dataset. A fair comparison needs tasks written by someone else, or tasks from their library.
 - 3 runs per arm, one dataset, one model, one phrasing per question.
 - Their skill is a general checklist and does not claim the 28-day tier method; c2 measures fit to our convention, not quality in general.
+
+**Update 2026-12-09:** the answer key for c2 is one day stricter on eligibility than the skill (see `RESULTS-router.md`): with the skill's rule the share is 20.54%, and answers following it read "20.5%" or "21%". The 14% run above was still wrong (wrong denominator).
