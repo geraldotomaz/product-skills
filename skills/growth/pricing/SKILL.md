@@ -1,10 +1,11 @@
 ---
 name: pricing
-description: Sets and changes prices once the monetization model is chosen — value-based price points, tier ladders and fences, discount and annual-plan policy, regional pricing (purchasing-power and currency), price increases for existing customers (grandfathering, notice, communication), price tests (new-visitor A/B, geo, painted door, sales quotes), elasticity and a revenue-impact model that nets conversion, ARPU, churn and margin. Use when someone asks "what should we charge", "should we raise prices", "how much discount for annual", "price for Brazil/India vs US", "how do we test a price", "will this price change grow revenue", or needs a pricing page or a price-change rollout plan.
+description: Sets and changes prices once the model is chosen - value-based price points, tier ladders and fences, discount, annual and regional pricing, price increases for existing customers, price tests and a revenue-impact model. Use when someone asks what to charge, whether to raise prices, how much discount for annual, regional prices, how to test a price, whether a price change grows revenue, or needs a price-change rollout plan.
 version: 1.0.0
 license: MIT
 ---
 
+<!-- references/ paths below are relative to this skill's base directory -->
 # Pricing
 
 This skill turns a monetization model into numbers people pay, and changes those numbers safely. **Upstream:** `monetization-strategy` decides *what* you charge for (value metric, packaging, free vs paid, billing cadence) and runs willingness-to-pay research. **Downstream:** `conversion-optimization` for the pricing page, `saas-metrics-and-bizops` for LTV/CAC and payback, `legal-terms` for consumer-law exposure.

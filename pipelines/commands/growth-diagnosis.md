@@ -25,12 +25,12 @@ Run the steps in this order. For each step:
    current folder (NN = step number), unless the user asked for another place.
 - Tell the user in one or two lines what the step produced, then continue.
 
-1. **`growth:product-analytics`** — Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar).
-2. **`growth:growth-model`** — Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel.
-3. **`growth:retention`** — Diagnoses and improves what happens after signup - activation (choosing and validating an activation metric with a threshold sweep: PPV, NPV, risk ratio, odds ratio, phi), engagement (frequency, depth, tiers, feature adoption, user states), churn (cohort curves, Day N retention, voluntary vs involuntary churn, dunning, exit surveys) and resurrection (win-back versus natural return).
-4. **`growth:conversion-optimization`** — Audits and improves conversion on landing pages, pricing pages, signup flows, checkout and other forms.
+1. **`growth:product-analytics`** — Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, reading an A/B test, and a decision memo with stated confidence.
+2. **`growth:growth-model`** — Growth as compounding loops - use case canvas, retention metric (cadence x value action x actor), habit and acquisition loops, viral k per cycle, a cohort model that projects active users, and prioritized growth experiments.
+3. **`growth:retention`** — Diagnoses and improves what happens after signup - activation metric (threshold sweep with phi, PPV, NPV, risk ratio), engagement tiers, churn and Day N retention, and win-back versus natural return.
+4. **`growth:conversion-optimization`** — Audits and improves conversion on landing, pricing, signup and checkout pages - locates the leak with funnel data, audits clarity, friction, trust and motivation, scores issues by severity and evidence, and turns them into prioritized test hypotheses.
    - ✋ **Gate: Human approves page changes, campaigns and test launch.** Stop here (see Gates below).
-5. **`growth:product-analytics`** — Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar).
+5. **`growth:product-analytics`** — Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, reading an A/B test, and a decision memo with stated confidence.
 
 ## Gates
 

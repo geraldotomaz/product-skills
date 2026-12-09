@@ -1,10 +1,11 @@
 ---
 name: growth-model
-description: Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel. Covers use case canvases, retention metrics built from cadence × value action × actor, habit loops, acquisition loops (viral, content, paid, sales), a cohort layer-cake model that projects active users, product–channel and price–channel alignment, and prioritized growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, when defining a retention metric, designing notifications or habit triggers, choosing or evaluating acquisition channels and loops, building a growth model for a two-sided or creator marketplace, or writing and prioritizing growth experiments.
+description: Growth as compounding loops - use case canvas, retention metric (cadence x value action x actor), habit and acquisition loops, viral k per cycle, a cohort model that projects active users, and prioritized growth experiments. Use when someone asks to project or forecast active users, what a retention or loop change is worth, to define a retention metric, to design notifications or habit triggers, to choose acquisition channels or loops, or to prioritize growth experiments.
 version: 1.0.0
 license: MIT
 ---
 
+<!-- references/ paths below are relative to this skill's base directory -->
 # Growth Model
 
 Think in compounding loops, not funnels. A funnel leaks at every step. A loop feeds its output back in as input. Keep the approach systematic and repeatable.
@@ -99,6 +100,12 @@ re-added each period), calibrated against recent actuals before projecting.
 6. **Scale or kill:** decide quickly, document what you learned and update the model's assumptions.
 
 A human approves before any experiment that sends messages to real users, changes prices or spends budget.
+
+## Answer format
+
+Lead with the answer in one or two sentences, then one table, then the
+conventions used in one line and at most three caveats. No restating the
+question, no method section unless asked.
 
 ## Deliverables
 

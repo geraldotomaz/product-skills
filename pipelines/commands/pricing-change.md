@@ -25,10 +25,10 @@ Run the steps in this order. For each step:
    current folder (NN = step number), unless the user asked for another place.
 - Tell the user in one or two lines what the step produced, then continue.
 
-1. **`growth:growth-model`** — Designs and analyzes a product's growth model as a system of loops that compound, not a linear funnel.
-2. **`growth:monetization-strategy`** — Designs and analyzes how a product captures value.
-3. **`growth:pricing`** — Sets and changes prices once the monetization model is chosen — value-based price points, tier ladders and fences, discount and annual-plan policy, regional pricing (purchasing-power and currency), price increases for existing customers (grandfathering, notice, communication), price tests (new-visitor A/B, geo, painted door, sales quotes), elasticity and a revenue-impact model that nets conversion, ARPU, churn and margin.
-4. **`growth:saas-metrics-and-bizops`** — Business operations and finance analyst for SaaS and marketplace products.
+1. **`growth:growth-model`** — Growth as compounding loops - use case canvas, retention metric (cadence x value action x actor), habit and acquisition loops, viral k per cycle, a cohort model that projects active users, and prioritized growth experiments.
+2. **`growth:monetization-strategy`** — How a product captures value - value metric, packaging, billing cadence, where payment friction sits, revenue breadth and depth, AI cost to serve and margin, and willingness-to-pay research (Max-Diff, Van Westendorp).
+3. **`growth:pricing`** — Sets and changes prices once the model is chosen - value-based price points, tier ladders and fences, discount, annual and regional pricing, price increases for existing customers, price tests and a revenue-impact model.
+4. **`growth:saas-metrics-and-bizops`** — SaaS and marketplace metrics with explicit conventions - MRR bridges, paying customers, churn, LTV, CAC and payback, NRR/GRR, growth accounting, investor metrics and plans that turn a revenue target into signup targets.
    - ✋ **Gate: Human picks the price to test.** Stop here (see Gates below).
 5. **`legal:legal-terms`** — Audits, updates or drafts from scratch a product's Terms of Use (and flags what the Privacy Policy must match), grounded in evidence from the codebase about what the product actually does today and in current regulation (LGPD, Marco Civil, CDC, ECA Digital, GDPR, EU AI Act).
 6. **`gtm:strategic-storytelling`** — Builds persuasive narratives for internal and external audiences.

@@ -1,6 +1,6 @@
 ---
 name: saas-metrics-and-bizops
-description: Business operations and finance analyst for SaaS and marketplace products. Builds MRR bridges, growth accounting (inflows and outflows between states), PLG funnel reports, cohort and dimensional analyses, unit economics (paying customers, LTV, CAC, LTV:CAC, payback), investor metrics (ARR vs bookings, billings and revenue, NRR/GRR, Rule of 40, SaaS Magic Number, RPO, bottom-up TAM) and annual plans that turn a revenue target into signup targets, with explicit conventions for each metric. Use when someone asks for MRR, NRR, churn, how many paying customers there are, what a customer is worth, whether acquisition pays back, when preparing a metrics review or investor update, explaining why a user or revenue count changed, building a cohort chart, sizing a market, or planning a self-serve-to-sales motion.
+description: SaaS and marketplace metrics with explicit conventions - MRR bridges, paying customers, churn, LTV, CAC and payback, NRR/GRR, growth accounting, investor metrics and plans that turn a revenue target into signup targets. Use when someone asks for MRR, NRR, churn, how many paying customers there are, what a customer is worth, whether acquisition pays back, why a revenue or user count changed, or for a metrics review or investor update.
 version: 1.0.0
 license: MIT
 ---
@@ -59,10 +59,21 @@ Payback    = CAC / (ARPA × gross margin %)
 The targets above, and the GDR, NDR and Magic Number cut-offs in Step 4, are
 common rules of thumb, not evidence: compare with your own history and stage.
 
-Before computing any of these, read `references/conventions.md`: MRR
-normalization, who counts as paying (successful, non-refunded charge within the
-billing cycle plus grace), churn, LTV and payback variants, NRR/GRR cohorts.
+**Default conventions** (use these unless the project defines its own):
+- **MRR:** annual plans = annual amount ÷ 12; say whether a number is entitlement
+  (snapshot) or collected (payments).
+- **Paying now:** active this period **and** a successful, non-refunded charge in
+  the current billing cycle (monthly: this month; annual: last 12 months) plus a
+  stated grace for retries. Match refunds to their charge id. Report active vs
+  paying when they differ.
+- **Churn:** customers with MRR at the start of the month and none at the end. A move
+  to another plan is contraction or expansion, not churn.
+- **LTV:** margin LTV (ARPA × gross margin ÷ monthly churn), churn averaged over
+  several months, per plan.
+
 End every metric answer with a one-line statement of the conventions used.
+More cases (NRR/GRR cohorts, payback variants) are in `references/conventions.md`
+inside this skill's base directory; do not search the filesystem for it.
 
 Be careful: more top-of-funnel volume from lower-quality traffic can *lower* activation and conversion. Always check the net effect across stages.
 
@@ -105,6 +116,12 @@ Long analyses drift from their rules. Re-check the final answer: MRR
 normalized (annual ÷ 12), paying defined by a successful non-refunded charge,
 the LTV and payback variant named, the cohort behind every NRR or GRR stated,
 and the one-line conventions statement present.
+
+## Answer format
+
+Lead with the answer in one or two sentences, then one table, then the
+conventions used in one line and at most three caveats. No restating the
+question, no method section unless asked.
 
 ## Approval gate
 

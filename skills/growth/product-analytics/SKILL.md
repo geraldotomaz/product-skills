@@ -1,6 +1,6 @@
 ---
 name: product-analytics
-description: Runs product analysis end to end with any SQL warehouse, BI tool and event analytics product (GA4, Amplitude, Mixpanel and similar). Covers metric trees and north-star metrics, precise metric definitions (numerator, denominator, window, filters), event taxonomy and tracking plans, data-quality checks before a number is trusted, segmentation and cohort analysis, step-by-step diagnosis of a metric change, common measurement traps, query hygiene, and a decision memo with a stated confidence level. Use when someone asks "why did this metric drop/spike", whether an A/B test result means we should ship, when a number looks wrong or two sources disagree, when defining or auditing a KPI or north-star metric, when writing or reviewing a tracking plan or event names, when building a BI card or dashboard, or before a number leaves the team in a report, deck or memo.
+description: Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, reading an A/B test, and a decision memo with stated confidence. Use when someone asks why a metric dropped or spiked, whether a test result means ship, to define or audit a KPI or north-star, to review a tracking plan, when a number looks wrong or two sources disagree, or before a number leaves the team.
 version: 1.0.0
 license: MIT
 ---
@@ -76,7 +76,7 @@ North star: Weekly Active Learners (completed ≥1 lesson in the week)
 - A higher-level metric never proves a lower-level solution worked. If two
   changes ship in the same window, the top metric cannot tell them apart.
 
-Read `references/metric-definitions.md` for the tree method, north-star tests
+Read `references/metric-definitions.md` (paths are relative to this skill's base directory) for the tree method, north-star tests
 and the scorecard template.
 
 ## Step 2: Define the metric precisely

@@ -35,6 +35,11 @@ TASKS = {
 
 
 def main():
+    results = OUT / "evals" / "results"
+    keep = HERE / "harness" / ".bench-results-keep"
+    if results.exists():  # keep earlier runs' results across rebuilds
+        shutil.rmtree(keep, ignore_errors=True)
+        shutil.move(str(results), str(keep))
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / ".claude-plugin").mkdir(parents=True)
@@ -66,6 +71,8 @@ def main():
         for gname, pat in graders.items():
             (d / "graders" / f"{gname}.md").write_text(
                 f"---\ntype: regex\ntarget:\n  source: file\n  path: answer.md\npattern: '{pat}'\n---\n")
+    if keep.exists():
+        shutil.move(str(keep), str(results))
     print(f"harness: {OUT} ({len(TASKS)} tasks x {RUNS} runs x 2 arms = {len(TASKS) * RUNS * 2} runs)")
 
 

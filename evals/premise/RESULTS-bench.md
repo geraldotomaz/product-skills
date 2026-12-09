@@ -31,8 +31,34 @@ Cost and time, with plugin as a share of without (geometric mean of per-task med
 | Precision | 100% (10/10) | 20% (2/10) | Runs with the right key number, on the two tasks that have one: engagement (power share) and paying customers (292) |
 | Method | 100% (20/20) | 15% (3/20) | Runs with the right method and scope, all four tasks |
 | Right skill reached | 100% (20/20) | n/a | Plain questions, no skill named, no slash command |
-| Cost | 126% | 100% | Geometric mean of per-task median cost, with as a share of without |
-| Time | 133% | 100% | Same, wall-clock time |
+| Cost | 126% (round 2: 105%) | 100% | Geometric mean of per-task median cost, with as a share of without |
+| Time | 133% (round 2: 92%) | 100% | Same, wall-clock time |
+
+## Round 2: leaner plugin (same day)
+
+Round 1 cost 126% of the no-plugin arm. Token usage showed why: the agent did the same work in both arms (about 4 analysis scripts per answer), but the plugin put more text in context (the router, then the skill, re-read every turn) and one paying run spent ~100 s searching the disk for a reference file the skill pointed to.
+
+Changes (commit with this file):
+- `retention` condensed from ~3,600 to ~1,700 tokens, every decision rule kept; added a scope rule (answer about the population asked).
+- Growth descriptions cut from ~700 to ~430–490 characters, trigger phrases kept.
+- The hook block now lists `plugin: skills`, so the agent calls the skill directly; `product-router` only when unsure.
+- An answer format (result first, one table, at most three caveats) in the hook and in `retention`, `saas-metrics-and-bizops`, `growth-model`.
+- `saas-metrics-and-bizops`: default conventions (MRR, paying now, churn, LTV) inline, with "a plan change is not churn"; reference paths marked as relative to the skill's base directory.
+
+With arm re-run, 5 runs per task (engagement, win-back, activation from one run; paying from a run after the churn rule was added). Without arm reused from round 1. Graded by hand as above.
+
+| Metric | Round 1 with | Round 2 with | Without |
+|---|---|---|---|
+| Precision | 10/10 | 10/10 | 2/10 |
+| Method | 20/20 | 20/20 | 3/20 |
+| Skill reached directly (no router hop) | 15/20 | 20/20 | n/a |
+| Output tokens | not computed | **87%** | 100% |
+| Time | 133% | **92%** | 100% |
+| Cost | 126% | **105%** | 100% |
+
+Per task, round 2 cost: engagement 110%, paying 85%, win-back 114%, activation 114%. LTV in the paying task: $2,000–2,040 in 5/5 runs (key $2,033), better than round 1. An intermediate paying run without the churn rule gave $1,465–1,470 in 4/5 runs (it counted plan changes as churn); that run was discarded and the rule added.
+
+Caveat: the two arms were run about an hour apart with the same model and dataset; win-back answers stayed long (600–860 words) despite the answer format.
 
 ## What the without arm did instead
 

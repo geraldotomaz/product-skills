@@ -1,11 +1,12 @@
 ---
 name: conversion-optimization
-description: Audits and improves conversion on landing pages, pricing pages, signup flows, checkout and other forms. Applies a prioritized audit (value proposition clarity, relevance to the traffic source, friction, trust, motivation and urgency, mobile), diagnoses funnel steps with data, scores each issue on heuristic severity and strength of evidence, turns issues into testable hypotheses, ranks them by impact × confidence × effort, and hands the top ones to experiment design. Use when a page or form "isn't converting", when someone asks for a conversion or landing-page audit, when signup, trial-start or checkout completion drops, before redesigning a pricing or signup page, when building a test backlog, or when choosing what to test next.
+description: Audits and improves conversion on landing, pricing, signup and checkout pages - locates the leak with funnel data, audits clarity, friction, trust and motivation, scores issues by severity and evidence, and turns them into prioritized test hypotheses. Use when a page or form is not converting, for a landing-page or signup audit, when trial-start or checkout completion drops, before redesigning a pricing or signup page, or to build a test backlog.
 version: 1.0.0
 license: MIT
 argument-hint: "[url, screenshot, or page/flow name]"
 ---
 
+<!-- references/ paths below are relative to this skill's base directory -->
 # Conversion Optimization
 
 Conversion work is about removing the reasons a motivated visitor does not act,
