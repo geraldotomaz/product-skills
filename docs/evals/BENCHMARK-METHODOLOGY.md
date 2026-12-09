@@ -91,3 +91,12 @@ Status: proposal. Small pilot rounds have run (3 trials per arm, Sonnet, one fic
 3. Judge-heavy skills such as `product-strategy` only after that.
 
 **Cost estimate formula (print before running):** tasks × phrasings × trials × arms × (agent cost per run + judge calls). Example: 25 × 1 × 5 × 2 = 250 agent runs plus pairwise judging in both orders; expect a few hundred dollars depending on the model. The owner approves the figure first.
+
+## 9. Additions from published skill benchmarks (2026-12-07)
+
+Most of this method matches SkillsBench ([arXiv 2602.12670](https://arxiv.org/abs/2602.12670)): paired runs with and without the skill, deterministic verifiers, tasks as the unit, 3 trials per cell. Four points to add:
+
+1. **Report normalized gain next to the raw Δ:** g = (pass_with − pass_without) / (1 − pass_without), computed per task and averaged. A 10-point gain means more when the baseline is already at 85%.
+2. **Reject low-signal tasks before the run counts.** A task both arms pass every time (our Day 30 case, c1) or both always fail measures nothing about the skill; drop or rewrite it, and say how many were dropped.
+3. **Separate triggering from content.** Run an explicit-invocation arm ("if a skill named X is available, use it") next to the automatic one. Our pilots and the Vercel evals ([post](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)) both found skills often not invoked; without this arm a content effect and a triggering failure look the same.
+4. **Record skill size with the result.** SkillsBench found compact and standard skills gain most and exhaustive ones almost nothing; report the `SKILL.md` line count and whether the tested rule lives in the body or a reference.

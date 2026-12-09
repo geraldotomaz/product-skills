@@ -14,7 +14,7 @@ Also done 2026-12-02: SaaS metric conventions (paying now, margin LTV, payback, 
 | `retention` (`churn-diagnosis.md`, `engagement.md`) | Five cohort views (absolute, %, relative change, vs average) and heatmap patterns; engagement LTV per cohort; natural-frequency histogram procedure | Partial |
 | `growth-model` (`references/quantitative-model.md`, new) | Weekly bottom-up model: loops fed by last period's actives and content stock, retention by cohort age, key-action maturation by cohort age, engagement-state mix; decay of the starting base; scenario and sensitivity | Absent |
 | `growth-model` (`references/acquisition-loops.md`) | Growth multiplier 1/(1−V) and horizon-adjusted version; viral k = i × c read by cohort; ROAS by cohort; word-of-mouth coefficient with regression check; layer-cake projection model | Loops described qualitatively |
-| `growth-model` | One ICE convention (state it) | Uses product; other common use is the mean |
+| `growth-model` | One prioritization convention | **Done 2026-12-07:** ICE replaced by impact × confidence ÷ effort (1–5 each, scales in `conversion-optimization`), used across the repo |
 | `conversion-optimization` | Bayesian Beta-Binomial read (P(beats control), uplift interval, expected-loss stopping rule); A/B/n sample multiplier and Bonferroni; triggered analysis; per-field form friction metrics; weighted scorecard | Frequentist basics only |
 | `monetization-strategy` (`references/pricing-research.md`) | Van Westendorp intersections; conjoint sample size, fit and marginal willingness to pay; paywall exposure rate; free-vs-paid value diagnosis rules | Partial |
 | `pricing` (`references/pricing-math.md`) | Time-to-convert distribution with Kaplan–Meier for discount triggers | Absent |
@@ -24,4 +24,4 @@ Also done 2026-12-02: SaaS metric conventions (paying now, margin LTV, payback, 
 | `product-leadership` | Decision budget (impact × reversibility), decision circles, decision journal with process-vs-luck review (also the seed of the product ledger `decision` record) | Partial |
 | `saas-metrics-and-bizops` | Driver trees (revenue, new, active users) and shortlisting KPIs by correlation with the outcome | Absent |
 
-All additions go into `references/` to keep each `SKILL.md` short, since evidence suggests long skills can hurt agent performance. Each addition is also a candidate definition for `DEFINITIONS.md` and, if `product-calc` is built, a tested function.
+Formulas and worked examples go into `references/`; the decision rule and default convention go in the `SKILL.md` body (see the lesson above). This keeps each `SKILL.md` short, since evidence suggests long skills can hurt agent performance. Each addition is also a candidate definition for `DEFINITIONS.md` and, if `product-calc` is built, a tested function.
