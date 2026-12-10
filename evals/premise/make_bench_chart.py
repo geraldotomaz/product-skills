@@ -55,8 +55,11 @@ def block(rows, y, scale_max, fmt):
 
 
 def main():
-    parts = [f'<text x="60" y="326" fill="{INK2}" font-size="15" letter-spacing="3">QUALITY · SHARE OF CHECKS PASSED, BLIND-GRADED</text>']
-    q, y = block(QUALITY + [ROUTED], 348, 100, lambda v: f"{v}%")
+    parts = [f'<text x="60" y="326" fill="{INK2}" font-size="15" letter-spacing="3">INPUT EVAL · DID THE RIGHT SKILL FIRE?</text>']
+    r, y = block([ROUTED], 348, 100, None)
+    parts += r
+    parts.append(f'<text x="60" y="{y + 18}" fill="{INK2}" font-size="15" letter-spacing="3">OUTPUT EVAL · SHARE OF CHECKS PASSED, BLIND-GRADED</text>')
+    q, y = block(QUALITY, y + 40, 100, None)
     parts += q
     parts.append(f'<text x="60" y="{y + 18}" fill="{INK2}" font-size="15" letter-spacing="3">EFFICIENCY · PER ANSWER, BOTH ARMS MEASURED</text>')
     y += 40
@@ -77,7 +80,7 @@ def main():
 {''.join(parts)}
 <rect x="60" y="{y + 4}" width="16" height="16" rx="4" fill="{WITH}"/><text x="86" y="{y + 18}" fill="{INK2}" font-size="16">with the growth skills (plugin: skills + router + always-on hook)</text>
 <rect x="60" y="{y + 34}" width="16" height="16" rx="4" fill="{WITHOUT}"/><text x="86" y="{y + 48}" fill="{INK2}" font-size="16">without</text>
-<text x="60" y="{y + 88}" fill="{INK2}" font-size="14">Blind-graded against a written rubric (RUBRIC-bench.md) by a separate grader.</text>
+<text x="60" y="{y + 88}" fill="{INK2}" font-size="14">Method written up in the llm-evals skill: input and output evals, with and without skills, blind-graded.</text>
 <text x="60" y="{y + 110}" fill="{INK2}" font-size="14">Method tasks: engagement, paying, win-back, activation. Controls: Day 30, A/B readout.</text>
 <text x="60" y="{y + 132}" fill="{INK2}" font-size="14">Fictional dataset by the skills' author, one model, 60 answers: a pilot, not a benchmark. evals/premise/RESULTS-bench.md</text>
 </svg>

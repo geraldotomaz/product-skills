@@ -70,7 +70,7 @@ Grouped by the phase of product work they serve. The plugin column says what to 
 
 | Skill | Use it to | Plugin |
 |---|---|---|
-| [LLM Evals](skills/ai/llm-evals/) | Know whether a prompt, model or tool change made your AI feature better or worse before it ships. | `ai` |
+| [LLM Evals](skills/ai/llm-evals/) | Know whether a prompt, model, tool or new skill made your AI feature better or worse before it ships. | `ai` |
 | [AI Code Review](skills/review/ai-code-review/) | Review a pull request as a merge gate, with extra checks for LLM features and AI-written code. | `review` |
 | [Feature Strategic Review](skills/product/feature-strategic-review/) | Audit a live feature from code to product, growth, pricing and UX, and get one verdict. | `product` |
 | [Terms of Use](skills/legal/legal-terms/) | Check or draft Terms of Use against what the code really does and current regulation, for a lawyer to review. | `legal` |

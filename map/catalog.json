@@ -17,7 +17,7 @@
     "backend-engineer": {"title": "Backend Engineer (Python)", "summary": "Build FastAPI and SQLAlchemy features with safe migrations, typed code and tests that keep LLM calls apart."},
     "frontend-engineer": {"title": "Frontend Engineer (Next.js)", "summary": "Build Next.js and React screens with every state covered, including components inside AI chat."},
 
-    "llm-evals": {"title": "LLM Evals", "summary": "Know whether a prompt, model or tool change made your AI feature better or worse before it ships."},
+    "llm-evals": {"title": "LLM Evals", "summary": "Know whether a prompt, model, tool or new skill made your AI feature better or worse before it ships."},
     "ai-code-review": {"title": "AI Code Review", "summary": "Review a pull request as a merge gate, with extra checks for LLM features and AI-written code."},
     "feature-strategic-review": {"title": "Feature Strategic Review", "summary": "Audit a live feature from code to product, growth, pricing and UX, and get one verdict."},
     "e2e-runner": {"title": "E2E Tests (Playwright)", "summary": "Write and maintain browser tests at the cheapest layer that catches the bug."},

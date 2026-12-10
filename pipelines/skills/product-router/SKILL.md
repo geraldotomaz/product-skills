@@ -45,7 +45,7 @@ deployed or priced without the user's approval.
 | Design System | `design:design-system` | Build and govern tokens and components, and review UI changes against them. |
 | Backend Engineer (Python) | `engineering-extras:backend-engineer` | Build FastAPI and SQLAlchemy features with safe migrations, typed code and tests that keep LLM calls apart. |
 | Frontend Engineer (Next.js) | `engineering-extras:frontend-engineer` | Build Next.js and React screens with every state covered, including components inside AI chat. |
-| LLM Evals | `ai:llm-evals` | Know whether a prompt, model or tool change made your AI feature better or worse before it ships. |
+| LLM Evals | `ai:llm-evals` | Know whether a prompt, model, tool or new skill made your AI feature better or worse before it ships. |
 | AI Code Review | `review:ai-code-review` | Review a pull request as a merge gate, with extra checks for LLM features and AI-written code. |
 | Feature Strategic Review | `product:feature-strategic-review` | Audit a live feature from code to product, growth, pricing and UX, and get one verdict. |
 | E2E Tests (Playwright) | `engineering-extras:e2e-runner` | Write and maintain browser tests at the cheapest layer that catches the bug. |
