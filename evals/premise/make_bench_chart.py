@@ -44,12 +44,13 @@ LABEL_W, BAR_MAX, BAR_H, GAP = 330, 640, 16, 5
 BG, INK, MUTED, RULE = "#ffffff", "#1a1a1a", "#6b6b6b", "#e6e6e6"
 WITH, WITHOUT = "#2563eb", "#b4b4b4"
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+DISPLAY = "Charter, 'Iowan Old Style', Georgia, serif"  # a display face, not the system face
 
 
 def header():
     return [
-        f'<text x="{PAD}" y="84" fill="{INK}" font-size="34" font-weight="600">{TITLE[0]}</text>',
-        f'<text x="{PAD}" y="128" fill="{INK}" font-size="34" font-weight="600">{TITLE[1]}</text>',
+        f'<text x="{PAD}" y="84" fill="{INK}" font-family="{DISPLAY}" font-size="36" font-weight="700">{TITLE[0]}</text>',
+        f'<text x="{PAD}" y="130" fill="{INK}" font-family="{DISPLAY}" font-size="36" font-weight="700">{TITLE[1]}</text>',
         f'<text x="{PAD}" y="170" fill="{MUTED}" font-size="18">{SUBTITLE}</text>',
         f'<rect x="{PAD}" y="196" width="12" height="12" fill="{WITH}"/>'
         f'<text x="{PAD + 20}" y="207" fill="{INK}" font-size="15">with the skills</text>',
@@ -64,14 +65,20 @@ def row(y, label, w, wo, lw, lwo, top):
     for i, (value, color, text) in enumerate(((w, WITH, lw), (wo, WITHOUT, lwo))):
         by = y + i * (BAR_H + GAP)
         width = max(BAR_MAX * value / top, 3)
-        parts.append(f'<rect x="{x0}" y="{by}" width="{width:.0f}" height="{BAR_H}" rx="2" fill="{color}"/>')
+        parts.append(f'<path d="{bar_path(x0, by, width)}" fill="{color}"/>')
         parts.append(f'<text x="{x0 + width + 10:.0f}" y="{by + 13}" fill="{INK}" font-size="14">{text}</text>')
     return parts, y + 2 * BAR_H + GAP + 30
 
 
+def bar_path(x, y, w, r=2):
+    """A bar square at the baseline, rounded only at the data end."""
+    return (f"M{x},{y} H{x + w - r:.1f} Q{x + w:.1f},{y} {x + w:.1f},{y + r} "
+            f"V{y + BAR_H - r} Q{x + w:.1f},{y + BAR_H} {x + w - r:.1f},{y + BAR_H} H{x} Z")
+
+
 def svg(body, height, title):
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{height}" '
-            f'viewBox="0 0 {W} {height}" font-family="{FONT}">\n<title>{title}</title>\n'
+            f'viewBox="0 0 {W} {height}" font-family="{FONT}" style="font-variant-numeric: tabular-nums">\n<title>{title}</title>\n'
             f'<rect width="{W}" height="{height}" fill="{BG}"/>\n' + "\n".join(body) + "\n</svg>\n")
 
 
@@ -97,8 +104,8 @@ def full():
     body, y = header(), 250
     for section, rows in FULL:
         body.append(f'<line x1="{PAD}" y1="{y}" x2="{W - PAD}" y2="{y}" stroke="{RULE}"/>')
-        body.append(f'<text x="{PAD}" y="{y + 30}" fill="{MUTED}" font-size="15" font-weight="600">{section}</text>')
-        y += 48
+        body.append(f'<text x="{PAD}" y="{y + 40}" fill="{INK}" font-family="{DISPLAY}" font-size="22" font-weight="700">{section}</text>')
+        y += 66
         for r in rows:
             parts, y = row(y, *r)
             body += parts

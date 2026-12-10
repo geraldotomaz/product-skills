@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="471" viewBox="0 0 1200 471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="471" viewBox="0 0 1200 471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
 <title>With product skills, Claude follows the method instead of improvising. Method questions: 100% of checks passed with the skills, 56% without. Simple questions: a tie. Output tokens per answer: 3,180 vs 5,070.</title>
 <rect width="1200" height="471" fill="#ffffff"/>
-<text x="64" y="84" fill="#1a1a1a" font-size="34" font-weight="600">With product skills, Claude follows</text>
-<text x="64" y="128" fill="#1a1a1a" font-size="34" font-weight="600">the method instead of improvising.</text>
+<text x="64" y="84" fill="#1a1a1a" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="36" font-weight="700">With product skills, Claude follows</text>
+<text x="64" y="130" fill="#1a1a1a" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="36" font-weight="700">the method instead of improvising.</text>
 <text x="64" y="170" fill="#6b6b6b" font-size="18">First test: growth questions, same model, with and without the skills.</text>
 <rect x="64" y="196" width="12" height="12" fill="#2563eb"/><text x="84" y="207" fill="#1a1a1a" font-size="15">with the skills</text>
 <rect x="224" y="196" width="12" height="12" fill="#b4b4b4"/><text x="244" y="207" fill="#1a1a1a" font-size="15">without</text>
 <text x="64" y="270" fill="#1a1a1a" font-size="17">Method questions</text>
-<rect x="394" y="250" width="640" height="16" rx="2" fill="#2563eb"/>
+<path d="M394,250 H1032.0 Q1034.0,250 1034.0,252 V264 Q1034.0,266 1032.0,266 H394 Z" fill="#2563eb"/>
 <text x="1044" y="263" fill="#1a1a1a" font-size="14">100%</text>
-<rect x="394" y="271" width="358" height="16" rx="2" fill="#b4b4b4"/>
+<path d="M394,271 H750.4 Q752.4,271 752.4,273 V285 Q752.4,287 750.4,287 H394 Z" fill="#b4b4b4"/>
 <text x="762" y="284" fill="#1a1a1a" font-size="14">56%</text>
 <text x="64" y="337" fill="#1a1a1a" font-size="17">Simple questions (a tie)</text>
-<rect x="394" y="317" width="640" height="16" rx="2" fill="#2563eb"/>
+<path d="M394,317 H1032.0 Q1034.0,317 1034.0,319 V331 Q1034.0,333 1032.0,333 H394 Z" fill="#2563eb"/>
 <text x="1044" y="330" fill="#1a1a1a" font-size="14">100%</text>
-<rect x="394" y="338" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<path d="M394,338 H1032.0 Q1034.0,338 1034.0,340 V352 Q1034.0,354 1032.0,354 H394 Z" fill="#b4b4b4"/>
 <text x="1044" y="351" fill="#1a1a1a" font-size="14">100%</text>
 <text x="64" y="404" fill="#1a1a1a" font-size="17">Output tokens per answer</text>
-<rect x="394" y="384" width="401" height="16" rx="2" fill="#2563eb"/>
+<path d="M394,384 H793.4 Q795.4,384 795.4,386 V398 Q795.4,400 793.4,400 H394 Z" fill="#2563eb"/>
 <text x="805" y="397" fill="#1a1a1a" font-size="14">3,180</text>
-<rect x="394" y="405" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<path d="M394,405 H1032.0 Q1034.0,405 1034.0,407 V419 Q1034.0,421 1032.0,421 H394 Z" fill="#b4b4b4"/>
 <text x="1044" y="418" fill="#1a1a1a" font-size="14">5,070</text>
 </svg>

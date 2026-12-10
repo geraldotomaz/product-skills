@@ -17,3 +17,5 @@ Thank you to the DuoAI team for the habits these encode: deterministic shells ar
 Third-party references are linked where they are used (for example the public Arctic Shift Reddit archive in `market-mining`). No third-party skill text is included.
 
 The static skill audits in `docs/evals/SKILL-AUDIT-*.md` use criteria drawn from published work, described in our own words and linked where used: SkillsBench ([arXiv 2602.12670](https://arxiv.org/abs/2602.12670)) for what makes curated skills help or hurt, SkillEval ([arXiv 2608.06891](https://arxiv.org/abs/2608.06891)) for the quality dimensions, and Vercel's agent evals post ([link](https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals)) for skill invocation. The scores are our own judgment, not those papers' metrics.
+
+The benchmark charts in `docs/assets/` follow the data-viz rules of [Hallmark](https://github.com/nutlope/hallmark) (MIT): one accent series against a neutral baseline, a display face instead of the system face, tabular numerals, bars rounded only at the data end, no tracked-caps labels. No Hallmark text or code is included.
