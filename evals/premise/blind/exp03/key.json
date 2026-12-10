@@ -1,0 +1,202 @@
+{
+ "B01": {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 4
+ },
+ "B02": {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 5
+ },
+ "B03": {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 3
+ },
+ "B04": {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 3
+ },
+ "B05": {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 4
+ },
+ "B06": {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 2
+ },
+ "B07": {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 2
+ },
+ "B08": {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 1
+ },
+ "B09": {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 5
+ },
+ "B10": {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 5
+ },
+ "B11": {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 1
+ },
+ "B12": {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 1
+ },
+ "B13": {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 1
+ },
+ "B14": {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 3
+ },
+ "B15": {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 5
+ },
+ "B16": {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 3
+ },
+ "B17": {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 4
+ },
+ "B18": {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 3
+ },
+ "B19": {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 2
+ },
+ "B20": {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 2
+ },
+ "B21": {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 4
+ },
+ "B22": {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 5
+ },
+ "B23": {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 1
+ },
+ "B24": {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 3
+ },
+ "B25": {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 4
+ },
+ "B26": {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 3
+ },
+ "B27": {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 1
+ },
+ "B28": {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 3
+ },
+ "B29": {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 5
+ },
+ "B30": {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 5
+ },
+ "B31": {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 2
+ },
+ "B32": {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 4
+ },
+ "B33": {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 4
+ },
+ "B34": {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 2
+ },
+ "B35": {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 1
+ },
+ "B36": {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 2
+ },
+ "B37": {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 4
+ },
+ "B38": {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 2
+ },
+ "B39": {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 5
+ },
+ "B40": {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 1
+ }
+}

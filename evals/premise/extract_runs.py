@@ -29,11 +29,11 @@ def answer_from_trace(path):
                 if c.get("type") != "tool_use":
                     continue
                 name, inp = c.get("name"), c.get("input", {})
-                fp = str(inp.get("file_path", ""))
+                fp = str(inp.get("file_path") or inp.get("path") or "")
                 if name == "Skill":
                     skills.append(inp.get("skill") or inp.get("command"))
                 elif name == "Write" and fp.endswith("answer.md"):
-                    text = inp.get("content", "")
+                    text = inp.get("content", inp.get("file_text", ""))
                 elif name == "Edit" and fp.endswith("answer.md") and text is not None:
                     old, new = inp.get("old_string", ""), inp.get("new_string", "")
                     text = text.replace(old, new) if inp.get("replace_all") else text.replace(old, new, 1)

@@ -1,0 +1,522 @@
+[
+ {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.09682080000000001,
+  "secs": 18,
+  "out": 1990,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.1088706,
+  "secs": 24,
+  "out": 2701,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.09977860000000001,
+  "secs": 18,
+  "out": 1991,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.0976694,
+  "secs": 17,
+  "out": 1796,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.09922859999999999,
+  "secs": 19,
+  "out": 2006,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.075298,
+  "secs": 19,
+  "out": 2037,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.0809172,
+  "secs": 19,
+  "out": 2229,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.0744506,
+  "secs": 20,
+  "out": 1932,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.0785409,
+  "secs": 18,
+  "out": 2043,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a1-split",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.0745888,
+  "secs": 18,
+  "out": 1940,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.09311670000000002,
+  "secs": 14,
+  "out": 1577,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.094584,
+  "secs": 15,
+  "out": 1764,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.0943274,
+  "secs": 15,
+  "out": 1724,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.09419980000000001,
+  "secs": 15,
+  "out": 1700,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.09933550000000002,
+  "secs": 19,
+  "out": 1962,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.0701018,
+  "secs": 15,
+  "out": 1529,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.0662016,
+  "secs": 13,
+  "out": 1239,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.0694091,
+  "secs": 14,
+  "out": 1530,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.0654077,
+  "secs": 13,
+  "out": 1179,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a2-rule",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.0651138,
+  "secs": 12,
+  "out": 1123,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.0921254,
+  "secs": 15,
+  "out": 1600,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.09088329999999999,
+  "secs": 15,
+  "out": 1545,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.0913787,
+  "secs": 13,
+  "out": 1290,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.09068780000000001,
+  "secs": 14,
+  "out": 1444,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.090555,
+  "secs": 14,
+  "out": 1477,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.06609390000000001,
+  "secs": 13,
+  "out": 1266,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.0678557,
+  "secs": 13,
+  "out": 1406,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.0669163,
+  "secs": 13,
+  "out": 1321,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.0670256,
+  "secs": 13,
+  "out": 1363,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a3-duration",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.06650650000000001,
+  "secs": 14,
+  "out": 1483,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.1053338,
+  "secs": 22,
+  "out": 2406,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.11029649999999999,
+  "secs": 24,
+  "out": 2746,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.1049558,
+  "secs": 23,
+  "out": 2562,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.1149249,
+  "secs": 26,
+  "out": 2878,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.0996949,
+  "secs": 20,
+  "out": 2223,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:experimentation"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.078953,
+  "secs": 21,
+  "out": 2053,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.0847081,
+  "secs": 23,
+  "out": 2440,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.08220709999999999,
+  "secs": 22,
+  "out": 2336,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.08629330000000002,
+  "secs": 22,
+  "out": 2408,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "a4-unit",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.0781037,
+  "secs": 20,
+  "out": 2033,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ }
+]
