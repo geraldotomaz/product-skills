@@ -91,9 +91,11 @@ def write(name, text):
     print(f"chart: {out.relative_to(ROOT)}")
 
 
-HERO = ("56%", "100%", "Method adherence score", "+44 percentage points")
+HERO = ("56%", "100%", "Accuracy score", "+44 percentage points")
 SECONDARY = [("\u221237%", "output tokens"), ("\u221217%", "response time"), ("\u22124.4%", "cost per answer")]
 DUMBBELL = [("Engagement", 25, 100), ("Activation metric", 60, 100), ("Win-back", 65, 100), ("Paying customers", 75, 100)]
+# 95% Wilson intervals on 20 checks per question per arm (5 runs x 4 checks)
+RANGE = {25: "11\u201347%", 60: "39\u201378%", 65: "43\u201382%", 75: "53\u201389%", 100: "84\u2013100%"}
 TABLE = [("Output tokens", "5,070", "3,180"), ("Response time", "41 s", "34 s"), ("Cost per answer", "$0.137", "$0.131")]
 FOOTER = (
     "Model: Claude Sonnet in Claude Code, December 2026. 4 method and 2 simple questions, 5 runs per arm, 60 answers, one fictional dataset.",
@@ -118,7 +120,7 @@ def summary():
     b.append(t(L, y, f'<tspan fill="{MUTED}">{HERO[0]}</tspan><tspan fill="{MUTED}" dx="24">\u2192</tspan>'
                      f'<tspan dx="24">{HERO[1]}</tspan>', 104, INK, 600, DISPLAY))
     b.append(t(L, y + 48, HERO[2], 20, INK, 500))
-    b.append(t(L + 248, y + 48, HERO[3], 20, WITH, 600))
+    b.append(t(L + 176, y + 48, HERO[3], 20, WITH, 600))
     # secondary metrics below it, smaller
     for i, (fig, label) in enumerate(SECONDARY):
         x = L + i * 248
@@ -128,7 +130,7 @@ def summary():
     y = 576
     b.append(f'<line x1="{L}" y1="{y}" x2="{R}" y2="{y}" stroke="{RULE}"/>')
     b.append(t(L, y + 56, "Where the method made the difference", 26, INK, 600, DISPLAY))
-    b.append(t(L, y + 88, "Score per question, without and with the skills, sorted by improvement.", 16, MUTED))
+    b.append(t(L, y + 88, "Score per question, without and with the skills, likely range (95% interval), sorted by improvement.", 16, MUTED))
     x0, x1 = 328, 936
     sx = lambda v: x0 + (x1 - x0) * v / 100
     y += 144
@@ -141,12 +143,15 @@ def summary():
         b.append(f'<line x1="{sx(wo):.0f}" y1="{y}" x2="{sx(w):.0f}" y2="{y}" stroke="{WITHOUT}" stroke-width="2"/>')
         b.append(f'<circle cx="{sx(wo):.0f}" cy="{y}" r="8" fill="{WITHOUT}"/>')
         b.append(f'<circle cx="{sx(w):.0f}" cy="{y}" r="8" fill="{WITH}"/>')
-        b.append(t(sx(wo) - 16, y + 5, f"{wo}%", 15, MUTED, anchor="end"))
-        b.append(t(sx(w) + 16, y + 5, f"{w}%", 15, INK))
+        b.append(t(sx(wo) - 16, y + 5, RANGE[wo], 15, MUTED, anchor="end"))
+        b.append(t(sx(w) + 16, y + 5, RANGE[w], 15, INK))
         b.append(t(R, y + 6, f"+{w - wo} pp", 17, WITH, 600, anchor="end"))
         y += 56
-    for v in (0, 50, 100):  # scale reference, no gridlines
-        b.append(t(sx(v), y - 8, f"{v}%", 12, MUTED, anchor="middle"))
+    # scale: a thin axis with ticks, and what the percentage is
+    ay = y - 28
+    b.append(t(sx(50), ay + 16, "Accuracy score: share of the four checks passed per answer (number, method, scope, definitions)",
+               13, MUTED, anchor="middle"))
+    y += 8
     # efficiency table and the control note
     y += 32
     b.append(f'<line x1="{L}" y1="{y}" x2="{R}" y2="{y}" stroke="{RULE}"/>')
@@ -173,7 +178,7 @@ def summary():
     for i, line in enumerate(FOOTER):
         b.append(t(L, y + 40 + i * 24, line, 13, MUTED))
     write("bench-summary.svg", svg(b, y + 104,
-          "Product Skills, experiment 01. Same model, better methodology: method adherence score 56% without "
+          "Product Skills, experiment 01. Same model, better methodology: accuracy score 56% without "
           "product skills, 100% with them (+44 percentage points); 37% fewer output tokens, 17% less response "
           "time, 4.4% lower cost per answer. By question, without vs with: engagement 25 vs 100, activation "
           "60 vs 100, win-back 65 vs 100, paying customers 75 vs 100. No observed regression on two simple questions."))
