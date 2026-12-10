@@ -67,11 +67,13 @@ def main():
     parts += c
     H = y + 172
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
-<title>Same agent, same plain questions: on method tasks quality 100% vs 56% with the growth skills installed; controls tie; 3,180 vs 5,070 output tokens, 34 s vs 41 s, $0.131 vs $0.137 per answer</title>
+<title>With product skills, Claude follows the method instead of improvising. First test, on growth questions: 100% of checks passed with the skills, 56% without; controls tie; 3,180 vs 5,070 output tokens, 34 s vs 41 s, $0.131 vs $0.137 per answer</title>
 <rect width="{W}" height="{H}" rx="24" fill="{SURFACE}"/>
 <text x="60" y="80" fill="{INK2}" font-size="16" letter-spacing="4">PILOT · SONNET · 4 METHOD + 2 CONTROL TASKS × 5 RUNS × 2 ARMS</text>
-<text x="60" y="140" fill="{INK}" font-size="40" font-weight="700">With the growth skills: <tspan fill="{WITH}">100%</tspan> right.</text>
-<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700">Without them: <tspan fill="{WITHOUT}">56%</tspan> on method questions.</text>\n<text x="60" y="238" fill="{INK2}" font-size="22">Same Claude, same questions. Where no method is needed, a tie.</text>\n<text x="60" y="270" fill="{INK2}" font-size="22">Where it is: 37% fewer output tokens and 5% cheaper.</text>
+<text x="60" y="140" fill="{INK}" font-size="40" font-weight="700">With product skills, Claude follows</text>
+<text x="60" y="192" fill="{INK}" font-size="40" font-weight="700"><tspan fill="{WITH}">the method</tspan> instead of improvising.</text>
+<text x="60" y="238" fill="{INK2}" font-size="22">First test, on growth questions: <tspan fill="{INK}">100%</tspan> of checks passed, <tspan fill="{INK}">56%</tspan> without.</text>
+<text x="60" y="270" fill="{INK2}" font-size="22">Where no method is needed, a tie. Where it is, 37% fewer output tokens.</text>
 {''.join(parts)}
 <rect x="60" y="{y + 4}" width="16" height="16" rx="4" fill="{WITH}"/><text x="86" y="{y + 18}" fill="{INK2}" font-size="16">with the growth skills (plugin: skills + router + always-on hook)</text>
 <rect x="60" y="{y + 34}" width="16" height="16" rx="4" fill="{WITHOUT}"/><text x="86" y="{y + 48}" fill="{INK2}" font-size="16">without</text>
