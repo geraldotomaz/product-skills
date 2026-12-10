@@ -1,24 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="471" viewBox="0 0 1200 471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
-<title>With product skills, Claude follows the method instead of improvising. Method questions: 100% of checks passed with the skills, 56% without. Simple questions: a tie. Output tokens per answer: 3,180 vs 5,070.</title>
-<rect width="1200" height="471" fill="#ffffff"/>
-<text x="64" y="84" fill="#1a1a1a" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="36" font-weight="700">With product skills, Claude follows</text>
-<text x="64" y="130" fill="#1a1a1a" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="36" font-weight="700">the method instead of improvising.</text>
-<text x="64" y="170" fill="#6b6b6b" font-size="18">First test: growth questions, same model, with and without the skills.</text>
-<rect x="64" y="196" width="12" height="12" fill="#2563eb"/><text x="84" y="207" fill="#1a1a1a" font-size="15">with the skills</text>
-<rect x="224" y="196" width="12" height="12" fill="#b4b4b4"/><text x="244" y="207" fill="#1a1a1a" font-size="15">without</text>
-<text x="64" y="270" fill="#1a1a1a" font-size="17">Method questions</text>
-<path d="M394,250 H1032.0 Q1034.0,250 1034.0,252 V264 Q1034.0,266 1032.0,266 H394 Z" fill="#2563eb"/>
-<text x="1044" y="263" fill="#1a1a1a" font-size="14">100%</text>
-<path d="M394,271 H750.4 Q752.4,271 752.4,273 V285 Q752.4,287 750.4,287 H394 Z" fill="#b4b4b4"/>
-<text x="762" y="284" fill="#1a1a1a" font-size="14">56%</text>
-<text x="64" y="337" fill="#1a1a1a" font-size="17">Simple questions (a tie)</text>
-<path d="M394,317 H1032.0 Q1034.0,317 1034.0,319 V331 Q1034.0,333 1032.0,333 H394 Z" fill="#2563eb"/>
-<text x="1044" y="330" fill="#1a1a1a" font-size="14">100%</text>
-<path d="M394,338 H1032.0 Q1034.0,338 1034.0,340 V352 Q1034.0,354 1032.0,354 H394 Z" fill="#b4b4b4"/>
-<text x="1044" y="351" fill="#1a1a1a" font-size="14">100%</text>
-<text x="64" y="404" fill="#1a1a1a" font-size="17">Output tokens per answer</text>
-<path d="M394,384 H793.4 Q795.4,384 795.4,386 V398 Q795.4,400 793.4,400 H394 Z" fill="#2563eb"/>
-<text x="805" y="397" fill="#1a1a1a" font-size="14">3,180</text>
-<path d="M394,405 H1032.0 Q1034.0,405 1034.0,407 V419 Q1034.0,421 1032.0,421 H394 Z" fill="#b4b4b4"/>
-<text x="1044" y="418" fill="#1a1a1a" font-size="14">5,070</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="792" viewBox="0 0 1200 792" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
+<title>With product skills, Claude follows the method instead of improvising. 100% of method checks passed with the skills vs 56% without; a tie on simple questions; 37% fewer output tokens per answer (3,180 vs 5,070). By question, with vs without: engagement 100 vs 25, win-back 100 vs 65, activation 100 vs 60, paying customers 100 vs 75.</title>
+<rect width="1200" height="792" fill="#0d1117"/>
+<text x="64" y="88" fill="#f0f3f6" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="36" font-weight="700">With product skills, Claude follows</text>
+<text x="64" y="134" fill="#f0f3f6" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="36" font-weight="700">the method instead of improvising.</text>
+<text x="64" y="176" fill="#9198a1" font-size="18">First test: growth questions, same model, with and without the skills.</text>
+<line x1="64" y1="214" x2="1136" y2="214" stroke="#30363d"/>
+<text x="64" y="314" fill="#f0f3f6" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="68" font-weight="700">100%<tspan fill="#9198a1" font-size="26" font-weight="400" dx="12">vs 56%</tspan></text>
+<text x="64" y="352" fill="#9198a1" font-size="17">of method checks passed</text>
+<text x="64" y="376" fill="#9198a1" font-size="17">with the skills, vs without</text>
+<line x1="397" y1="246" x2="397" y2="392" stroke="#30363d"/>
+<text x="421" y="314" fill="#f0f3f6" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="68" font-weight="700">Tie</text>
+<text x="421" y="352" fill="#9198a1" font-size="17">on simple questions: the skills</text>
+<text x="421" y="376" fill="#9198a1" font-size="17">stay out of the way</text>
+<line x1="755" y1="246" x2="755" y2="392" stroke="#30363d"/>
+<text x="779" y="314" fill="#f0f3f6" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="68" font-weight="700">−37%</text>
+<text x="779" y="352" fill="#9198a1" font-size="17">output tokens per answer,</text>
+<text x="779" y="376" fill="#9198a1" font-size="17">3,180 vs 5,070</text>
+<line x1="64" y1="424" x2="1136" y2="424" stroke="#30363d"/>
+<text x="64" y="474" fill="#f0f3f6" font-family="Charter, 'Iowan Old Style', Georgia, serif" font-size="24" font-weight="700">Where the method made the difference</text>
+<rect x="836" y="460" width="12" height="12" fill="#4c8dff"/><text x="856" y="471" fill="#f0f3f6" font-size="15">with the skills</text>
+<rect x="996" y="460" width="12" height="12" fill="#4a5058"/><text x="1016" y="471" fill="#f0f3f6" font-size="15">without</text>
+<text x="64" y="528" fill="#f0f3f6" font-size="17">Engagement</text>
+<path d="M394,508 H1032.0 Q1034.0,508 1034.0,510 V522 Q1034.0,524 1032.0,524 H394 Z" fill="#4c8dff"/>
+<text x="1044" y="521" fill="#f0f3f6" font-size="14">100%</text>
+<path d="M394,529 H552.0 Q554.0,529 554.0,531 V543 Q554.0,545 552.0,545 H394 Z" fill="#4a5058"/>
+<text x="564" y="542" fill="#f0f3f6" font-size="14">25%</text>
+<text x="64" y="595" fill="#f0f3f6" font-size="17">Win-back</text>
+<path d="M394,575 H1032.0 Q1034.0,575 1034.0,577 V589 Q1034.0,591 1032.0,591 H394 Z" fill="#4c8dff"/>
+<text x="1044" y="588" fill="#f0f3f6" font-size="14">100%</text>
+<path d="M394,596 H808.0 Q810.0,596 810.0,598 V610 Q810.0,612 808.0,612 H394 Z" fill="#4a5058"/>
+<text x="820" y="609" fill="#f0f3f6" font-size="14">65%</text>
+<text x="64" y="662" fill="#f0f3f6" font-size="17">Activation metric</text>
+<path d="M394,642 H1032.0 Q1034.0,642 1034.0,644 V656 Q1034.0,658 1032.0,658 H394 Z" fill="#4c8dff"/>
+<text x="1044" y="655" fill="#f0f3f6" font-size="14">100%</text>
+<path d="M394,663 H776.0 Q778.0,663 778.0,665 V677 Q778.0,679 776.0,679 H394 Z" fill="#4a5058"/>
+<text x="788" y="676" fill="#f0f3f6" font-size="14">60%</text>
+<text x="64" y="729" fill="#f0f3f6" font-size="17">Paying customers</text>
+<path d="M394,709 H1032.0 Q1034.0,709 1034.0,711 V723 Q1034.0,725 1032.0,725 H394 Z" fill="#4c8dff"/>
+<text x="1044" y="722" fill="#f0f3f6" font-size="14">100%</text>
+<path d="M394,730 H872.0 Q874.0,730 874.0,732 V744 Q874.0,746 872.0,746 H394 Z" fill="#4a5058"/>
+<text x="884" y="743" fill="#f0f3f6" font-size="14">75%</text>
 </svg>

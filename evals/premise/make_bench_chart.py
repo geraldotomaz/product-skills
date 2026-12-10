@@ -29,7 +29,7 @@ FULL = [
         ("Activation metric", 100, 60, "100%", "60%", 100),
         ("Paying customers", 100, 75, "100%", "75%", 100),
     ]),
-    ("Quality on simple questions", [
+    ("Simple questions: the skills stay out of the way", [
         ("Day 30 retention, A/B readout", 100, 100, "100%", "100%", 100),
     ]),
     ("Per answer, method questions", [
@@ -41,8 +41,9 @@ FULL = [
 
 W, PAD = 1200, 64
 LABEL_W, BAR_MAX, BAR_H, GAP = 330, 640, 16, 5
-BG, INK, MUTED, RULE = "#ffffff", "#1a1a1a", "#6b6b6b", "#e6e6e6"
-WITH, WITHOUT = "#2563eb", "#b4b4b4"
+# dark, to sit on GitHub's dark page; the accent is lifted for a dark ground, the baseline stays neutral
+BG, INK, MUTED, RULE = "#0d1117", "#f0f3f6", "#9198a1", "#30363d"
+WITH, WITHOUT = "#4c8dff", "#4a5058"
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 DISPLAY = "Charter, 'Iowan Old Style', Georgia, serif"  # a display face, not the system face
 
@@ -89,15 +90,47 @@ def write(name, text):
     print(f"chart: {out.relative_to(ROOT)}")
 
 
+STATS = [  # (figure, smaller figure beside it, qualifier lines)
+    ("100%", "vs 56%", ("of method checks passed", "with the skills, vs without")),
+    ("Tie", "", ("on simple questions: the skills", "stay out of the way")),
+    ("\u221237%", "", ("output tokens per answer,", "3,180 vs 5,070")),
+]
+EXAMPLES = [("Engagement", 100, 25), ("Win-back", 100, 65), ("Activation metric", 100, 60), ("Paying customers", 100, 75)]
+
+
 def summary():
-    body, y = header(), 250
-    for r in SUMMARY:
-        parts, y = row(y, *r)
+    """Infographic for the README: a stat row, then where the gap is."""
+    body = [
+        f'<text x="{PAD}" y="88" fill="{INK}" font-family="{DISPLAY}" font-size="36" font-weight="700">{TITLE[0]}</text>',
+        f'<text x="{PAD}" y="134" fill="{INK}" font-family="{DISPLAY}" font-size="36" font-weight="700">{TITLE[1]}</text>',
+        f'<text x="{PAD}" y="176" fill="{MUTED}" font-size="18">{SUBTITLE}</text>',
+        f'<line x1="{PAD}" y1="214" x2="{W - PAD}" y2="214" stroke="{RULE}"/>',
+    ]
+    col = (W - 2 * PAD) / 3
+    for i, (big, small, lines) in enumerate(STATS):
+        x = PAD + i * col
+        if i:
+            body.append(f'<line x1="{x - 24:.0f}" y1="246" x2="{x - 24:.0f}" y2="392" stroke="{RULE}"/>')
+        body.append(f'<text x="{x:.0f}" y="314" fill="{INK}" font-family="{DISPLAY}" font-size="68" font-weight="700">{big}'
+                    + (f'<tspan fill="{MUTED}" font-size="26" font-weight="400" dx="12">{small}</tspan>' if small else "")
+                    + "</text>")
+        for j, line in enumerate(lines):
+            body.append(f'<text x="{x:.0f}" y="{352 + j * 24}" fill="{MUTED}" font-size="17">{line}</text>')
+    y = 424
+    body.append(f'<line x1="{PAD}" y1="{y}" x2="{W - PAD}" y2="{y}" stroke="{RULE}"/>')
+    body.append(f'<text x="{PAD}" y="{y + 50}" fill="{INK}" font-family="{DISPLAY}" font-size="24" font-weight="700">Where the method made the difference</text>')
+    lx = W - PAD - 300
+    body.append(f'<rect x="{lx}" y="{y + 36}" width="12" height="12" fill="{WITH}"/><text x="{lx + 20}" y="{y + 47}" fill="{INK}" font-size="15">with the skills</text>')
+    body.append(f'<rect x="{lx + 160}" y="{y + 36}" width="12" height="12" fill="{WITHOUT}"/><text x="{lx + 180}" y="{y + 47}" fill="{INK}" font-size="15">without</text>')
+    y += 84
+    for label, w, wo in EXAMPLES:
+        parts, y = row(y, label, w, wo, f"{w}%", f"{wo}%", 100)
         body += parts
-    write("bench-summary.svg", svg(body, y + 20,
-          "With product skills, Claude follows the method instead of improvising. Method questions: "
-          "100% of checks passed with the skills, 56% without. Simple questions: a tie. "
-          "Output tokens per answer: 3,180 vs 5,070."))
+    write("bench-summary.svg", svg(body, y + 16,
+          "With product skills, Claude follows the method instead of improvising. 100% of method checks passed "
+          "with the skills vs 56% without; a tie on simple questions; 37% fewer output tokens per answer "
+          "(3,180 vs 5,070). By question, with vs without: engagement 100 vs 25, win-back 100 vs 65, "
+          "activation 100 vs 60, paying customers 100 vs 75."))
 
 
 def full():
