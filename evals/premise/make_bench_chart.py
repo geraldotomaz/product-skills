@@ -42,10 +42,11 @@ FULL = [
 W, PAD = 1200, 64
 LABEL_W, BAR_MAX, BAR_H, GAP = 330, 640, 16, 5
 # dark, to sit on GitHub's dark page; the accent is lifted for a dark ground, the baseline stays neutral
-BG, INK, MUTED, RULE = "#0d1117", "#f0f3f6", "#9198a1", "#30363d"
-WITH, WITHOUT = "#4c8dff", "#4a5058"
-FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-DISPLAY = "Charter, 'Iowan Old Style', Georgia, serif"  # a display face, not the system face
+# design tokens (dark, for GitHub); spacing on an 8px grid
+BG, INK, MUTED, RULE, SURFACE = "#0F1318", "#F2F3F5", "#9CA3AF", "#292F38", "#181E26"
+WITH, WITHOUT = "#568DFF", "#555B65"
+FONT = "Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+DISPLAY = "'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif"
 
 
 def header():
@@ -90,47 +91,92 @@ def write(name, text):
     print(f"chart: {out.relative_to(ROOT)}")
 
 
-STATS = [  # (figure, smaller figure beside it, qualifier lines)
-    ("100%", "vs 56%", ("of method checks passed", "with the skills, vs without")),
-    ("Tie", "", ("on simple questions: the skills", "stay out of the way")),
-    ("\u221237%", "", ("output tokens per answer,", "3,180 vs 5,070")),
-]
-EXAMPLES = [("Engagement", 100, 25), ("Win-back", 100, 65), ("Activation metric", 100, 60), ("Paying customers", 100, 75)]
+HERO = ("56%", "100%", "Method adherence score", "+44 percentage points")
+SECONDARY = [("\u221237%", "output tokens"), ("\u221217%", "response time"), ("\u22124.4%", "cost per answer")]
+DUMBBELL = [("Engagement", 25, 100), ("Activation metric", 60, 100), ("Win-back", 65, 100), ("Paying customers", 75, 100)]
+TABLE = [("Output tokens", "5,070", "3,180"), ("Response time", "41 s", "34 s"), ("Cost per answer", "$0.137", "$0.131")]
+FOOTER = (
+    "Model: Claude Sonnet in Claude Code, December 2026. 4 method and 2 simple questions, 5 runs per arm, 60 answers, one fictional dataset.",
+    "Score: share of four checks passed per answer (number, method, scope, definitions), graded blind. A pilot, not a benchmark.",
+)
+
+
+def t(x, y, text, size, color=INK, weight=400, family=None, anchor="start", extra=""):
+    fam = f' font-family="{family}"' if family else ""
+    return (f'<text x="{x:.0f}" y="{y:.0f}" fill="{color}" font-size="{size}" font-weight="{weight}"{fam}'
+            f' text-anchor="{anchor}"{extra}>{text}</text>')
 
 
 def summary():
-    """Infographic for the README: a stat row, then where the gap is."""
-    body = [
-        f'<text x="{PAD}" y="88" fill="{INK}" font-family="{DISPLAY}" font-size="36" font-weight="700">{TITLE[0]}</text>',
-        f'<text x="{PAD}" y="134" fill="{INK}" font-family="{DISPLAY}" font-size="36" font-weight="700">{TITLE[1]}</text>',
-        f'<text x="{PAD}" y="176" fill="{MUTED}" font-size="18">{SUBTITLE}</text>',
-        f'<line x1="{PAD}" y1="214" x2="{W - PAD}" y2="214" stroke="{RULE}"/>',
-    ]
-    col = (W - 2 * PAD) / 3
-    for i, (big, small, lines) in enumerate(STATS):
-        x = PAD + i * col
-        if i:
-            body.append(f'<line x1="{x - 24:.0f}" y1="246" x2="{x - 24:.0f}" y2="392" stroke="{RULE}"/>')
-        body.append(f'<text x="{x:.0f}" y="314" fill="{INK}" font-family="{DISPLAY}" font-size="68" font-weight="700">{big}'
-                    + (f'<tspan fill="{MUTED}" font-size="26" font-weight="400" dx="12">{small}</tspan>' if small else "")
-                    + "</text>")
-        for j, line in enumerate(lines):
-            body.append(f'<text x="{x:.0f}" y="{352 + j * 24}" fill="{MUTED}" font-size="17">{line}</text>')
-    y = 424
-    body.append(f'<line x1="{PAD}" y1="{y}" x2="{W - PAD}" y2="{y}" stroke="{RULE}"/>')
-    body.append(f'<text x="{PAD}" y="{y + 50}" fill="{INK}" font-family="{DISPLAY}" font-size="24" font-weight="700">Where the method made the difference</text>')
-    lx = W - PAD - 300
-    body.append(f'<rect x="{lx}" y="{y + 36}" width="12" height="12" fill="{WITH}"/><text x="{lx + 20}" y="{y + 47}" fill="{INK}" font-size="15">with the skills</text>')
-    body.append(f'<rect x="{lx + 160}" y="{y + 36}" width="12" height="12" fill="{WITHOUT}"/><text x="{lx + 180}" y="{y + 47}" fill="{INK}" font-size="15">without</text>')
-    y += 84
-    for label, w, wo in EXAMPLES:
-        parts, y = row(y, label, w, wo, f"{w}%", f"{wo}%", 100)
-        body += parts
-    write("bench-summary.svg", svg(body, y + 16,
-          "With product skills, Claude follows the method instead of improvising. 100% of method checks passed "
-          "with the skills vs 56% without; a tie on simple questions; 37% fewer output tokens per answer "
-          "(3,180 vs 5,070). By question, with vs without: engagement 100 vs 25, win-back 100 vs 65, "
-          "activation 100 vs 60, paying customers 100 vs 75."))
+    """README visual: headline, one dominant result, then the breakdown, efficiency and the control."""
+    L, R = 72, W - 72
+    b = [t(L, 88, "PRODUCT SKILLS / EXPERIMENT 01", 13, MUTED, 600, extra=' letter-spacing="1.2"'),
+         t(L, 152, "Same model. Better methodology.", 52, INK, 600, DISPLAY),
+         t(L, 200, "Evaluating Claude with and without product skills on growth questions.", 19, MUTED)]
+    # hero: the one result that matters
+    y = 336
+    b.append(t(L, y, f'<tspan fill="{MUTED}">{HERO[0]}</tspan><tspan fill="{MUTED}" dx="24">\u2192</tspan>'
+                     f'<tspan dx="24">{HERO[1]}</tspan>', 104, INK, 600, DISPLAY))
+    b.append(t(L, y + 48, HERO[2], 20, INK, 500))
+    b.append(t(L + 248, y + 48, HERO[3], 20, WITH, 600))
+    # secondary metrics below it, smaller
+    for i, (fig, label) in enumerate(SECONDARY):
+        x = L + i * 248
+        b.append(t(x, y + 136, fig, 36, INK, 600, DISPLAY))
+        b.append(t(x, y + 168, label, 16, MUTED))
+    # dumbbell, sorted by improvement
+    y = 576
+    b.append(f'<line x1="{L}" y1="{y}" x2="{R}" y2="{y}" stroke="{RULE}"/>')
+    b.append(t(L, y + 56, "Where the method made the difference", 26, INK, 600, DISPLAY))
+    b.append(t(L, y + 88, "Score per question, without and with the skills, sorted by improvement.", 16, MUTED))
+    x0, x1 = 328, 936
+    sx = lambda v: x0 + (x1 - x0) * v / 100
+    y += 144
+    b.append(t(sx(25), y - 8, "without", 13, MUTED, anchor="middle"))
+    b.append(t(sx(100), y - 8, "with skills", 13, WITH, anchor="middle"))
+    b.append(t(R, y - 8, "change", 13, MUTED, anchor="end"))
+    y += 24
+    for label, wo, w in DUMBBELL:
+        b.append(t(L, y + 6, label, 17, INK))
+        b.append(f'<line x1="{sx(wo):.0f}" y1="{y}" x2="{sx(w):.0f}" y2="{y}" stroke="{WITHOUT}" stroke-width="2"/>')
+        b.append(f'<circle cx="{sx(wo):.0f}" cy="{y}" r="8" fill="{WITHOUT}"/>')
+        b.append(f'<circle cx="{sx(w):.0f}" cy="{y}" r="8" fill="{WITH}"/>')
+        b.append(t(sx(wo) - 16, y + 5, f"{wo}%", 15, MUTED, anchor="end"))
+        b.append(t(sx(w) + 16, y + 5, f"{w}%", 15, INK))
+        b.append(t(R, y + 6, f"+{w - wo} pp", 17, WITH, 600, anchor="end"))
+        y += 56
+    for v in (0, 50, 100):  # scale reference, no gridlines
+        b.append(t(sx(v), y - 8, f"{v}%", 12, MUTED, anchor="middle"))
+    # efficiency table and the control note
+    y += 32
+    b.append(f'<line x1="{L}" y1="{y}" x2="{R}" y2="{y}" stroke="{RULE}"/>')
+    ty = y + 56
+    b.append(t(L, ty, "Efficiency per answer, method questions", 17, INK, 600))
+    c1, c2 = 448, 584
+    b.append(t(c1, ty + 40, "Without", 13, MUTED, anchor="end"))
+    b.append(t(c2, ty + 40, "With skills", 13, MUTED, anchor="end"))
+    for i, (m, wo, w) in enumerate(TABLE):
+        ry = ty + 80 + i * 40
+        b.append(f'<line x1="{L}" y1="{ry - 28}" x2="{c2}" y2="{ry - 28}" stroke="{RULE}"/>')
+        b.append(t(L, ry, m, 16, INK))
+        b.append(t(c1, ry, wo, 16, MUTED, anchor="end"))
+        b.append(t(c2, ry, w, 16, INK, 600, anchor="end"))
+    nx, nw = 656, R - 656
+    b.append(f'<rect x="{nx}" y="{y + 32}" width="{nw}" height="168" rx="4" fill="{SURFACE}"/>')
+    b.append(t(nx + 32, y + 88, "No observed regression on simple questions.", 18, INK, 600))
+    b.append(t(nx + 32, y + 124, "Day 30 retention and an A/B test readout:", 16, MUTED))
+    b.append(t(nx + 32, y + 150, "100% with and without the skills.", 16, MUTED))
+    b.append(t(nx + 32, y + 176, "Tested on these two questions only.", 14, MUTED))
+    # methodology footer
+    y += 256
+    b.append(f'<line x1="{L}" y1="{y}" x2="{R}" y2="{y}" stroke="{RULE}"/>')
+    for i, line in enumerate(FOOTER):
+        b.append(t(L, y + 40 + i * 24, line, 13, MUTED))
+    write("bench-summary.svg", svg(b, y + 104,
+          "Product Skills, experiment 01. Same model, better methodology: method adherence score 56% without "
+          "product skills, 100% with them (+44 percentage points); 37% fewer output tokens, 17% less response "
+          "time, 4.4% lower cost per answer. By question, without vs with: engagement 25 vs 100, activation "
+          "60 vs 100, win-back 65 vs 100, paying customers 75 vs 100. No observed regression on two simple questions."))
 
 
 def full():
