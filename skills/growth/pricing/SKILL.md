@@ -73,7 +73,7 @@ Output: a **price range** with the reasoning for its floor, anchor and ceiling.
 | Sales quote ranges | Sales-led | Log every quote and outcome; track win rate and discount |
 | Sequential (before/after) | Last resort | Seasonality and mix shifts confound it |
 
-Decide the **primary metric before launching**: revenue per visitor or per trial, not conversion alone. Run the test long enough to see the first renewal or churn signal where possible. Size and read it with the experiment method in `product-analytics` (`references/experiment-readout.md`).
+Decide the **primary metric before launching**: revenue per visitor or per trial, not conversion alone. Run the test long enough to see the first renewal or churn signal where possible. Size and read it with `experimentation` (revenue metrics: `references/readout.md` §7 there).
 
 ## Step 7: Revenue-impact model
 

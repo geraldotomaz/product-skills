@@ -1,5 +1,5 @@
 ---
-description: "Pipeline: Growth diagnosis and conversion. Find the biggest leak in the funnel with trusted data, fix conversion, and test the change. (product-analytics → growth-model → retention → conversion-optimization → ✋ → product-analytics)"
+description: "Pipeline: Growth diagnosis and conversion. Find the biggest leak in the funnel with trusted data, fix conversion, and test the change. (product-analytics → growth-model → retention → conversion-optimization → experimentation → ✋ → experimentation)"
 argument-hint: "<what you are working on: product, problem, data or files>"
 ---
 
@@ -25,12 +25,13 @@ Run the steps in this order. For each step:
    current folder (NN = step number), unless the user asked for another place.
 - Tell the user in one or two lines what the step produced, then continue.
 
-1. **`growth:product-analytics`** — Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, reading an A/B test, and a decision memo with stated confidence.
+1. **`growth:product-analytics`** — Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, and a decision memo with stated confidence.
 2. **`growth:growth-model`** — Growth as compounding loops - use case canvas, retention metric (cadence x value action x actor), habit and acquisition loops, viral k per cycle, a cohort model that projects active users, and prioritized growth experiments.
 3. **`growth:retention`** — Diagnoses and improves what happens after signup - activation metric (threshold sweep with phi, PPV, NPV, risk ratio), engagement tiers, churn and Day N retention, and win-back versus natural return.
 4. **`growth:conversion-optimization`** — Audits and improves conversion on landing, pricing, signup and checkout pages - locates the leak with funnel data, audits clarity, friction, trust and motivation, scores issues by severity and evidence, and turns them into prioritized test hypotheses.
+5. **`growth:experimentation`** — Designs and reads A/B tests - decision rule written before launch, unit of randomization, primary metric and guardrails, minimum detectable effect, sample size and duration in whole weeks, stopping rules, then the readout - sample ratio check, lift with an interval, chance the variant beats control, expected loss, more than two arms, revenue metrics, how many days are left, and a results log.
    - ✋ **Gate: Human approves page changes, campaigns and test launch.** Stop here (see Gates below).
-5. **`growth:product-analytics`** — Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, reading an A/B test, and a decision memo with stated confidence.
+6. **`growth:experimentation`** — Designs and reads A/B tests - decision rule written before launch, unit of randomization, primary metric and guardrails, minimum detectable effect, sample size and duration in whole weeks, stopping rules, then the readout - sample ratio check, lift with an interval, chance the variant beats control, expected loss, more than two arms, revenue metrics, how many days are left, and a results log.
 
 ## Gates
 

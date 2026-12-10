@@ -95,7 +95,7 @@ re-added each period), calibrated against recent actuals before projecting.
 1. **Observe:** look for drop-offs, cohort patterns and what users say.
 2. **Hypothesize:** "We believe [change] will cause [metric] to [move] because [reason]."
 3. **Prioritize:** impact × confidence ÷ effort, each scored 1–5, with the scales in `conversion-optimization` (`references/scoring-and-prioritization.md`), so every backlog in the team is comparable.
-4. **Test:** change one variable, set the sample size and significance level in advance, and keep a holdout group.
+4. **Test:** change one variable, write the decision rule and sample size before launch, and keep a holdout group (design and readout in `experimentation`).
 5. **Analyze:** compare against control and check second-order effects.
 6. **Scale or kill:** decide quickly, document what you learned and update the model's assumptions.
 

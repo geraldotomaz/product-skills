@@ -14,7 +14,7 @@ Paste the block yourself into your project's `CLAUDE.md` (or `AGENTS.md`) when y
   only when unsure which one fits. Multi-step work: the matching `/pipelines:<command>`.
   ai: llm-evals
   design: design-system, ui-designer, ux-designer, ux-research
-  growth: conversion-optimization, growth-model, monetization-strategy, pricing, product-analytics, retention, saas-metrics-and-bizops
+  growth: conversion-optimization, experimentation, growth-model, monetization-strategy, pricing, product-analytics, retention, saas-metrics-and-bizops
   gtm: gtm-marketing-lead, positioning-and-messaging, seo-strategy-planner, strategic-storytelling
   legal: legal-terms
   product: ai-product-manager, feature-strategic-review, plan-initiative, product-leadership, product-strategy

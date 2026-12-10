@@ -36,6 +36,7 @@
     "product-leadership": "Decide",
     "product-analytics": "Grow",
     "conversion-optimization": "Grow",
+    "experimentation": "Grow",
     "retention": "Grow",
     "llm-evals": "Ship"
   },
@@ -157,10 +158,11 @@
         "growth-model",
         "retention",
         "conversion-optimization",
+        "experimentation",
         {
           "gate": "Human approves page changes, campaigns and test launch"
         },
-        "product-analytics"
+        "experimentation"
       ]
     },
     {

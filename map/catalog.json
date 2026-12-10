@@ -31,6 +31,7 @@
     "retention": {"title": "Retention", "summary": "Find the activation metric that predicts retention, then fix engagement, churn and win-back."},
     "product-analytics": {"title": "Product Analytics", "summary": "Get a number you can trust, explain why a metric moved and read an experiment correctly."},
     "conversion-optimization": {"title": "Conversion Optimization", "summary": "Find what stops visitors from signing up or paying, and rank fixes by evidence."},
+    "experimentation": {"title": "Experimentation", "summary": "Decide the rule before an A/B test runs, size it, and know when the result means ship."},
     "monetization-strategy": {"title": "Monetization Strategy", "summary": "Choose what you charge for, how you package it and where payment enters the journey."},
     "pricing": {"title": "Pricing", "summary": "Set or change prices, tiers and discounts, and model the revenue effect before you do."},
     "saas-metrics-and-bizops": {"title": "SaaS Metrics and BizOps", "summary": "Build MRR bridges, unit economics and investor metrics with consistent definitions."}

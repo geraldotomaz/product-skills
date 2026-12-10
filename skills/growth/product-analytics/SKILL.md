@@ -1,6 +1,6 @@
 ---
 name: product-analytics
-description: Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, reading an A/B test, and a decision memo with stated confidence. Use when someone asks why a metric dropped or spiked, whether a test result means ship, to define or audit a KPI or north-star, to review a tracking plan, when a number looks wrong or two sources disagree, or before a number leaves the team.
+description: Measurement and analysis with any SQL warehouse or event analytics tool - metric trees, precise metric definitions, tracking plans, data-quality checks, diagnosing why a metric moved, and a decision memo with stated confidence. Use when someone asks why a metric dropped or spiked, to define or audit a KPI or north-star, to review a tracking plan, when a number looks wrong or two sources disagree, or before a number leaves the team.
 version: 1.0.0
 license: MIT
 ---
@@ -185,11 +185,8 @@ Read `references/segmentation-and-cohorts.md` for the full diagnosis worksheet.
 
 ### Reading an experiment result
 
-Check sample ratio mismatch first (chi-square, observed vs planned split; p <
-0.01 = not readable: report the mismatch and likely causes, not a lift). Then
-the lift with a 95% interval and monthly impact; optionally P(beats control)
-and expected loss (Beta-Binomial); Bonferroni for 3+ arms; guardrails and
-novelty. Formulas: `references/experiment-readout.md`.
+Designing and reading A/B tests belongs to `experimentation`. This skill
+supplies the metric specs, tracking QA and data-quality checks a test relies on.
 
 ## Step 6: Challenge the finding
 

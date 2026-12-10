@@ -20,7 +20,7 @@ Metric definitions, tracking and data-quality checks belong to
 `positioning-and-messaging`. Pricing and packaging decisions belong to
 `monetization-strategy`. Loop-level growth experiments sit in `growth-model`.
 This skill owns the conversion audit, the hypothesis backlog and the handoff to
-experiments. Link to those skills rather than redoing their work.
+`experimentation`, which designs and reads the tests. Link to those skills rather than redoing their work.
 
 ## Guardrails
 
@@ -164,16 +164,11 @@ Pick the lightest method that can answer the question:
 | Too little traffic | Larger, bolder changes; sequential before/after with XmR limits; usability testing; preference or first-click tests |
 | Strategy is uncertain (what to say) | Message testing, interviews, smoke tests via `ux-research` and `positioning-and-messaging` |
 
-For anything going to an A/B test, produce a test brief (template in
-`references/hypotheses-and-test-handoff.md`): hypothesis, variant description,
-audience and allocation, primary metric and guardrails defined with
-`product-analytics`, minimum detectable effect, sample size and duration,
-stopping rules, and what decision each outcome triggers. A human approves the
-brief before the test launches.
-
-After the test: read it against the pre-registered metric only, check sample
-ratio mismatch and novelty effects, record the result (win, loss or flat) in
-the backlog and update the confidence of related hypotheses.
+For anything going to an A/B test, hand the hypothesis to `experimentation`,
+which writes the test brief (decision rule, unit, metric and guardrails, sample
+size, whole-week duration, stopping rules), reads the result and logs it. A
+human approves the brief before the test launches. Afterwards, update the
+confidence of related hypotheses in the backlog with the logged result.
 
 ## Deliverable: conversion audit
 

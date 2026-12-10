@@ -57,6 +57,7 @@ deployed or priced without the user's approval.
 | Retention | `growth:retention` | Find the activation metric that predicts retention, then fix engagement, churn and win-back. |
 | Product Analytics | `growth:product-analytics` | Get a number you can trust, explain why a metric moved and read an experiment correctly. |
 | Conversion Optimization | `growth:conversion-optimization` | Find what stops visitors from signing up or paying, and rank fixes by evidence. |
+| Experimentation | `growth:experimentation` | Decide the rule before an A/B test runs, size it, and know when the result means ship. |
 | Monetization Strategy | `growth:monetization-strategy` | Choose what you charge for, how you package it and where payment enters the journey. |
 | Pricing | `growth:pricing` | Set or change prices, tiers and discounts, and model the revenue effect before you do. |
 | SaaS Metrics and BizOps | `growth:saas-metrics-and-bizops` | Build MRR bridges, unit economics and investor metrics with consistent definitions. |

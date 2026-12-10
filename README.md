@@ -1,9 +1,9 @@
 # Product Skills
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-27-blue)](#the-skills)
+[![Skills](https://img.shields.io/badge/skills-28-blue)](#the-skills)
 
-**27 skills** that let your AI agent do product work the way an experienced product team would: discovery, strategy, design, evals, launch and growth, with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
+**28 skills** that let your AI agent do product work the way an experienced product team would: discovery, strategy, design, evals, launch and growth, with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
 
 They are the working methods I use to build AI products. Most started as internal agents at DuoAI, an AI-native learning startup I co-founded, and were rewritten here to be generic, with fictional examples (a made-up "Acme Learning") and no company data.
 
@@ -98,6 +98,7 @@ Grouped by the phase of product work they serve. The plugin column says what to 
 | [Retention](skills/growth/retention/) | Find the activation metric that predicts retention, then fix engagement, churn and win-back. | `growth` |
 | [Product Analytics](skills/growth/product-analytics/) | Get a number you can trust, explain why a metric moved and read an experiment correctly. | `growth` |
 | [Conversion Optimization](skills/growth/conversion-optimization/) | Find what stops visitors from signing up or paying, and rank fixes by evidence. | `growth` |
+| [Experimentation](skills/growth/experimentation/) | Decide the rule before an A/B test runs, size it, and know when the result means ship. | `growth` |
 | [Monetization Strategy](skills/growth/monetization-strategy/) | Choose what you charge for, how you package it and where payment enters the journey. | `growth` |
 | [Pricing](skills/growth/pricing/) | Set or change prices, tiers and discounts, and model the revenue effect before you do. | `growth` |
 | [SaaS Metrics and BizOps](skills/growth/saas-metrics-and-bizops/) | Build MRR bridges, unit economics and investor metrics with consistent definitions. | `growth` |
