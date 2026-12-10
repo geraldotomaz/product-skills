@@ -3,7 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/skills-27-blue)](#the-skills)
 
-**27 skills** that let Claude Code do product work the way an experienced product team would: discovery, strategy, design, evals, launch and growth, with AI products in mind.
+**27 skills** that let your AI agent do product work the way an experienced product team would: discovery, strategy, design, evals, launch and growth, with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
 
 They are the working methods I use to build AI products. Most started as internal agents at DuoAI, an AI-native learning startup I co-founded, and were rewritten here to be generic, with fictional examples (a made-up "Acme Learning") and no company data.
 
@@ -13,21 +13,23 @@ They are the working methods I use to build AI products. Most started as interna
 
 ## How skills work
 
-A skill is a folder with a `SKILL.md` file: a method, its checklists and its templates, written for an AI agent. When your request matches what a skill is for, Claude Code loads it and follows that method instead of improvising. Skills also work in Codex, Cursor and other agents that read `SKILL.md`.
+A skill is a folder with a `SKILL.md` file: a method, its checklists and its templates, written for an AI agent. When your request matches what a skill is for, the agent loads it and follows that method instead of improvising. The format is open, so the same folder works in Claude Code, in claude.ai and Claude Desktop, and in Codex, Cursor and other agents that read `SKILL.md`. Claude Code also gets plugins, pipeline commands and an optional routing hook.
 
 ## Install
 
-Pick a plugin by category (Claude Code 2.1.275 or later):
+**Claude Code:** pick a plugin by category (Claude Code 2.1.275 or later):
 
 ```text
 /plugin install growth --marketplace geraldotomaz/product-skills
 ```
 
-Or copy one skill into any agent with the [`skills` CLI](https://github.com/vercel-labs/skills):
+**Codex, Cursor and other agents:** copy one skill with the [`skills` CLI](https://github.com/vercel-labs/skills):
 
 ```bash
 npx skills add geraldotomaz/product-skills --skill pricing
 ```
+
+**claude.ai and Claude Desktop:** zip one skill folder (for example `skills/growth/pricing`) and upload it in Claude's settings, under Skills.
 
 Start with one, see if it helps, then add more. Every skill works on its own. Other ways to install are [below](#more-ways-to-install).
 
