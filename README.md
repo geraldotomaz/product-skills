@@ -11,7 +11,7 @@ They are the working methods I use to build AI products. Most started as interna
 
 <p align="center"><img src="docs/assets/bench-summary.png" width="720" alt="Product Skills, experiment 01. Same model, better methodology: method adherence score 56% without product skills, 100% with them (+44 percentage points); 37% fewer output tokens, 17% less response time, 4.4% lower cost per answer. By question, without vs with: engagement 25 vs 100, activation 60 vs 100, win-back 65 vs 100, paying customers 75 vs 100. No observed regression on two simple questions."></p>
 
-<p align="center"><sub>Pilot: 6 questions × 5 runs per arm, one model, fictional data. <a href="docs/assets/bench-growth.png">Full results by task</a></sub></p>
+<p align="center"><sub>Pilot: 6 questions × 5 runs per arm, one model, fictional data. <a href="#what-makes-these-different">How it was measured</a> · <a href="docs/assets/bench-growth.png">Full results by task</a></sub></p>
 
 ## How skills work
 
@@ -119,6 +119,7 @@ Broad questions ("how engaged are our users?") often get answered without any sk
 ## What makes these different
 
 - **Built for AI products:** evals with calibrated LLM judges (`llm-evals`), Generative UI and chat-surface rules (`frontend-engineer`), guardrails for tool-using agents (`ai-code-review`), cost to serve in pricing (`pricing`).
+- **Tested, and you can test your own.** The chart above comes from two evals. An input eval asks whether a plain question, with no skill named, loads the right skill (20 of 20 did). An output eval runs the same model with and without the skills, five times per question, and grades the answers blind against an answer key, with control questions that need no method to check the skills do not get in the way. The method is written up in `llm-evals` ([evaluating an agent skill](skills/ai/llm-evals/references/evaluating-skills.md)), with a route from draft to shipped skill, so you can run the same check on a skill you write.
 - **Evidence over opinion.** Numbers carry their source, assumptions are labelled, and confidence levels are explicit.
 - **Humans stay in charge.** Anything that publishes, sends, spends, deploys or changes prices stops for explicit approval.
 - **One owner per concept.** Skills link to each other instead of repeating each other: pricing ↔ monetization, retention ↔ growth model, analytics ↔ conversion.
