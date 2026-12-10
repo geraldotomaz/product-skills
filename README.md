@@ -9,7 +9,9 @@ They are the working methods I use to build AI products. Most started as interna
 
 **[→ Explore the interactive map](https://geraldotomaz.github.io/product-skills/map/)**: every skill by category and by phase, and the pipelines that chain them, with each human-approval gate marked ✋.
 
-<p align="center"><img src="docs/assets/bench-growth.png" width="720" alt="With product skills, Claude follows the method instead of improvising. First test, on growth questions: 100% of checks passed with the skills, 56% without; on control tasks a tie; 3,180 vs 5,070 output tokens per answer."></p>
+<p align="center"><img src="docs/assets/bench-summary.png" width="720" alt="With product skills, Claude follows the method instead of improvising. Method questions: 100% of checks passed with the skills, 56% without. Simple questions: a tie. Output tokens per answer: 3,180 vs 5,070."></p>
+
+<p align="center"><sub><a href="docs/assets/bench-growth.png">Full results by task</a></sub></p>
 
 ## How skills work
 

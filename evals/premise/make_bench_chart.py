@@ -90,5 +90,37 @@ def main():
     print(f"chart: {OUT.relative_to(ROOT)}")
 
 
+SUMMARY_OUT = ROOT / "docs" / "assets" / "bench-summary.svg"
+SUMMARY = [
+    ("Method questions", "share of checks passed, blind-graded", 100, 56, "100%", "56%", 100),
+    ("Simple questions", "no method needed: a tie", 100, 100, "100%", "100%", 100),
+    ("Output tokens", "per answer, method questions", 3180, 5070, "3,180", "5,070", 5070 * 1.15),
+]
+
+
+def summary():
+    """Short version for the README: three rows, one footer line."""
+    parts, y = [], 300
+    for name, note, w, wo, lw, lwo, top in SUMMARY:
+        p, y = block([(name, note, w, wo, lw, lwo)], y, top, None)
+        parts += p
+    H = y + 70
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
+<title>With product skills, Claude follows the method instead of improvising. Method questions: 100% of checks passed with the skills, 56% without. Simple questions: a tie. Output tokens per answer: 3,180 vs 5,070.</title>
+<rect width="{W}" height="{H}" rx="24" fill="{SURFACE}"/>
+<text x="60" y="110" fill="{INK}" font-size="40" font-weight="700">With product skills, Claude follows</text>
+<text x="60" y="162" fill="{INK}" font-size="40" font-weight="700"><tspan fill="{WITH}">the method</tspan> instead of improvising.</text>
+<text x="60" y="212" fill="{INK2}" font-size="22">First test: growth questions, same model, with and without the skills.</text>
+<rect x="60" y="244" width="16" height="16" rx="4" fill="{WITH}"/><text x="86" y="258" fill="{INK2}" font-size="17">with the skills</text>
+<rect x="280" y="244" width="16" height="16" rx="4" fill="{WITHOUT}"/><text x="306" y="258" fill="{INK2}" font-size="17">without</text>
+{''.join(parts)}
+<text x="60" y="{y + 24}" fill="{INK2}" font-size="14">Pilot: 6 tasks x 5 runs x 2 arms, one model, fictional data. Details: evals/premise/RESULTS-bench.md</text>
+</svg>
+'''
+    SUMMARY_OUT.write_text(svg, encoding="utf-8")
+    print(f"chart: {SUMMARY_OUT.relative_to(ROOT)}")
+
+
 if __name__ == "__main__":
     main()
+    summary()
