@@ -25,6 +25,8 @@ Recommend fixing and re-running.
 - Same population and dates in both arms; returning units kept their arm.
 - The primary metric is the one in the brief.
 - Counts are at the unit of randomization (see `design.md` §1).
+- The bot filter written in the brief was applied the same way to both arms,
+  and it uses nothing the variant can change.
 
 ## 3. Effect with uncertainty (fixed horizon)
 

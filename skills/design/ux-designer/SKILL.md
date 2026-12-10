@@ -9,6 +9,8 @@ license: MIT
 
 Interaction and flow design: what the user is trying to do, the path they take, what they see at each step, and what happens when things go wrong. Visual polish belongs to `ui-designer`; reusable components and tokens to `design-system`; evidence gathering to `ux-research`; conversion experiments to `conversion-optimization`.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read the project's product docs (personas, jobs, roadmap), any research briefs from `ux-research`, the design system, and the code or prototype of the flow in question. Then pin down:

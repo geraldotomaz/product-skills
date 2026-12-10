@@ -7,16 +7,16 @@ license: MIT
 
 # LLM evals
 
-Evaluate the part of an LLM feature that tests cannot pin down: the model's
-behaviour. The goal is a **repeatable decision** (ship, iterate, block), not a
-dashboard of scores nobody acts on.
+Evaluate the part of an LLM feature that tests cannot pin down: the model's behaviour.
+The goal is a **repeatable decision** (ship, iterate, block), not a dashboard of scores.
 
 Running examples used across this skill and its references (both fictional):
-- **Acme Learning tutor**: an AI tutor that explains lessons, quizzes the
-  learner and calls tools such as `get_lesson`, `create_quiz` and
-  `schedule_review`. Replies may include UI cards (a quiz, a choice menu).
+- **Acme Learning tutor**: an AI tutor that explains lessons, quizzes the learner and
+  calls tools such as `get_lesson`, `create_quiz` and `schedule_review`; replies may include UI cards.
 - **Sales assistant**: an internal agent that looks up accounts, drafts emails
   and can call `apply_discount`, which needs human approval above a limit.
+
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
 
 ## 0. Scope and human checkpoints
 

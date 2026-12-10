@@ -66,6 +66,8 @@ Before launch, write and get approval for:
 1. **Primary metric** with numerator, denominator and window, and its **unit**.
    The unit of randomization (visitor, user, account, school) must be the unit
    of analysis. Randomizing accounts and counting visitors overstates certainty.
+   If bots can be assigned, write the filter now and size on human traffic
+   (`references/design.md` §1).
 2. **Guardrails:** what must not get worse (refunds, cancellations, support
    contacts, the next funnel step, revenue per visitor).
 3. **Minimum detectable effect (MDE):** the smallest lift worth shipping, set
@@ -103,7 +105,8 @@ worked examples: `references/readout.md`.
    split; p < 0.01 means the result is not readable. Report the mismatch and
    its likely causes, not a lift.
 2. **Data checks.** The test ran its planned duration in whole weeks; the
-   primary metric is the one written in Step 2; assignment was sticky.
+   primary metric is the one written in Step 2; assignment was sticky; the
+   bot filter from the brief was applied to both arms.
 3. **Effect with uncertainty.** Absolute and relative lift with a 95% interval,
    and the impact per month at current traffic.
 4. **Bayesian read** when that is the agreed rule (or as a second view): chance

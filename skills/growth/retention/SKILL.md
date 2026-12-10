@@ -29,6 +29,8 @@ customers, and "stopped using" is not "cancelled".
 skill's base directory) with the export's column names (`--help` lists them).
 It applies the rules below and prints a short table; do not rewrite it by hand.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Context
 
 Read existing metric definitions; otherwise ask for the retention metric (from

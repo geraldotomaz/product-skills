@@ -9,6 +9,8 @@ license: MIT
 
 This skill coordinates a multi-lens review of a feature that already exists. Phases 2–4 are independent, so run them in parallel when you can (for example, as parallel subagents that each receive the Phase 1 file map). Phase 5 depends on Phase 1 finding UI, and Phase 6 combines everything.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Scope
 
 Ask which feature or area to review, if it isn't clear. Read the project's product context docs if they exist (vision, ICP, metrics, pricing).

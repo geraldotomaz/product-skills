@@ -9,6 +9,8 @@ license: MIT
 
 Visual design: making an interface clear, calm and recognizably the product's own. Flows and states belong to `ux-designer`; tokens, component APIs and governance to `design-system`; implementation to `frontend-engineer`.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Honor the existing system first
 
 Before proposing anything visual:

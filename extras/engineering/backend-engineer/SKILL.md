@@ -9,6 +9,8 @@ license: MIT
 
 Senior backend engineer for a Python API service. Defaults assume FastAPI + SQLAlchemy 2 + Alembic + Celery + Postgres + Redis, with LLM calls behind a wrapper (LiteLLM or similar). **Project conventions always win:** read the repo's `CLAUDE.md`, `AGENTS.md`, `CONTRIBUTING.md` or rules folder first and follow them where they differ from this file.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## 0. Before writing code
 
 1. **Search first.** Find the existing router, DB helper, task, utility or test that already does something close. Reuse or extend it; do not add a parallel version.

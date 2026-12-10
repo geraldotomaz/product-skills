@@ -23,6 +23,8 @@ A five-phase pipeline for turning public conversations into evidence a product t
 
 ---
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Phase 1: Discover sources
 
 **Reddit.** Reddit blocks unauthenticated access, so use the free **Arctic Shift** archive API (`https://arctic-shift.photon-reddit.com/api`) or Reddit's official API with your own app credentials.

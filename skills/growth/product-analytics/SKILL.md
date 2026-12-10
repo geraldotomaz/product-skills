@@ -24,6 +24,8 @@ Growth accounting, unit economics and investor metrics belong to
 measurement: definitions, instrumentation, data quality, analysis method and how
 findings are reported. Link to those skills instead of redoing their work.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Guardrails (always on)
 
 - **Read-only by default.** Run SELECT queries and read saved questions. Creating,
@@ -38,13 +40,14 @@ findings are reported. Link to those skills instead of redoing their work.
 - **Label every number.** Real numbers come from the user's data with source and
   date. Examples in this skill are fictional (a learning SaaS called Acme
   Learning). Never present an estimate as an actual.
+- **The project's conventions win:** metrics, segments and exclusions defined in `CLAUDE.md`, `AGENTS.md` or a metrics doc override the defaults here.
 - **Look for what already exists first.** Search the BI tool, the data catalog,
   past analyses and team channels for an existing card, definition or study
   before building a new one.
 
-**Simple counts take the short path:** for "how many X in period Y", write the
-definition, run the Step 4 checks that apply, and answer with source and window.
-The full flow is for "why did it move", "is this real" and numbers that leave the team.
+**Simple counts take the short path:** for "how many X in period Y", write the definition,
+run the Step 4 checks that apply, and answer with source and window. The full flow is
+for "why did it move", "is this real" and numbers that leave the team.
 
 ## Step 0: Frame the question
 

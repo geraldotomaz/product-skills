@@ -9,6 +9,8 @@ license: MIT
 
 This skill owns **positioning, creative briefs and launch measurement plans**. It does not write blog posts, emails or ads. Hand its outputs to `gtm-marketing-lead` for that. For narratives aimed at leadership or investors, use `strategic-storytelling`.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read the project's brand, ICP, competitive and roadmap docs and product specs if they exist. Otherwise ask for: the product or feature, the audience, the known competitors, research evidence, and the launch date. Every claim must trace back to research, competitive analysis or a real product capability. Mark missing evidence as `[NEEDS EVIDENCE]`.

@@ -22,6 +22,8 @@ Metric definitions, tracking and data-quality checks belong to
 This skill owns the conversion audit, the hypothesis backlog and the handoff to
 `experimentation`, which designs and reads the tests. Link to those skills rather than redoing their work.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Guardrails
 
 - **Recommend, don't publish.** Changing a live page, form, price display or
@@ -61,7 +63,11 @@ Before judging the page, find where people drop.
 1. Draw the funnel as observable steps, e.g. ad click → landing view →
    CTA click → signup form start → form submit → email verified → first lesson.
 2. For each step, record entrants, completers and step conversion, split by
-   **device** and **traffic source** at minimum. Read new and returning separately.
+   **device** and **traffic source** at minimum. Cut device by class and OS family
+   (desktop, iOS, Android), not by raw browser or user-agent strings, which split
+   the funnel into slices too small to read. If the project defines its own
+   segments (in `CLAUDE.md`, `AGENTS.md` or a metrics doc), use those instead.
+   Read new and returning separately.
 3. Find the step with the largest **absolute** loss of potential conversions,
    not just the lowest rate. A 60% step with huge volume can matter more than a
    20% step with little.

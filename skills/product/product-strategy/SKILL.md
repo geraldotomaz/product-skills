@@ -13,6 +13,8 @@ It covers seven moves, in order: **diagnose → choose where to play → choose 
 
 **Ownership.** Acquisition loops and channel mechanics belong to `growth-model`. Pricing, packaging and value metric belong to `monetization-strategy`. Market sizing and unit economics belong to `saas-metrics-and-bizops`. External positioning statements belong to `positioning-and-messaging`. Pitching the strategy to a room belongs to `strategic-storytelling`. Outcome roadmaps, OKRs, decision rights and operating cadence belong to `product-leadership`. Link to those skills; don't redo their work here.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read whatever product context exists in the project (vision, ICP or personas, positioning, pricing, metrics, research, current roadmap). If there is none, ask for:

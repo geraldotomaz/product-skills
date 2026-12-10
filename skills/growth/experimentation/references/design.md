@@ -19,6 +19,24 @@ If the unit is larger than what you count (accounts randomized, visitors
 counted), the data has fewer independent units than rows. Aggregate to the
 unit before reading, or the interval will be too narrow.
 
+**Non-human traffic.** Bots, crawlers, uptime checks and link previews often
+get assigned to an arm like any visitor. They convert at zero, so they dilute
+the baseline (the test looks underpowered and takes longer), and if they hit
+one arm more than the other they fail the sample ratio check. Before launch:
+
+- Size the test on the human baseline: conversions over human units only.
+- Write the filter into the brief (known bot lists, user-agent and network
+  rules, no script execution) and apply it the same way to both arms.
+- The filter must not depend on anything the variant can change. "Scrolled
+  the page" or "clicked the CTA" are outcomes; filtering on them removes
+  different people from each arm and biases the result.
+- Metrics further down the funnel (started checkout, tried to pay) are
+  already human and need no filter.
+- Keep the visitor as the unit when you can. Randomize by session only if the
+  visitor id is unreliable, and say what that costs: a returning person can
+  see both arms, and one person's sessions are not independent, so the
+  interval is too narrow and the effect is diluted.
+
 ## 2. Sample size
 
 Two arms, a conversion rate, two-sided test:
@@ -72,6 +90,7 @@ Hypothesis:                     (from the backlog in conversion-optimization or 
 Variant(s) and control:         (what changes; screenshots or mockups)
 Unit of randomization:          (visitor / user / account / team)  Unit of analysis: (same)
 Audience and exclusions:        (device, source, new vs returning; staff, bots, existing customers)
+Bot filter:                     (rule, applied to both arms, uses nothing the variant changes)
 Allocation:                     (e.g. 50/50)
 Primary metric:                 (numerator, denominator, window, unit)
 Guardrails:                     (must not get worse)

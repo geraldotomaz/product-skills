@@ -12,6 +12,8 @@ This skill turns a monetization model into numbers people pay, and changes those
 
 Every number in a pricing recommendation carries its source: research, test, benchmark or assumption. Assumptions are labelled as such and get a sensitivity range. The ranges below marked *rule of thumb* are common practice, not evidence: treat them as assumptions.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Context
 
 Collect before proposing anything:

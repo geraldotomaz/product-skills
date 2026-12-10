@@ -9,6 +9,8 @@ license: MIT
 
 This skill orchestrates the strategy skills in this repo into one plan with gates between phases. Each phase applies the method of the skill named next to it. If that skill is installed, follow it. If not, apply the summary given here.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Intake (ask before you start)
 
 1. **What is the initiative?** A short description, for example "spaced-repetition practice" or "expansion into a new region".

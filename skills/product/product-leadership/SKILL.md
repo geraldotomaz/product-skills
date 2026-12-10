@@ -15,6 +15,8 @@ Leaders who keep working at the outcome level drift into a predictable loop: tak
 
 **Ownership.** Strategy content (segment, problem, value pillars, moat, expansion) belongs to `product-strategy`. Pitch structure and rehearsal belong to `strategic-storytelling`. Metric definitions and metric trees belong to `product-analytics`; reading cohort curves belongs to `retention`; unit economics belong to `saas-metrics-and-bizops`. Single-initiative planning belongs to `plan-initiative`. This skill decides **how the organization chooses, commits, decides and follows through**.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read any org and planning context available (strategy one-pager, org chart or team charters, current OKRs or goals, last quarter's review, planning calendar). Otherwise ask:

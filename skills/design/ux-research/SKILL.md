@@ -11,6 +11,8 @@ Primary research that changes a decision. Research that cannot change what the t
 
 Secondary research (forums, reviews, app stores, competitor mentions) belongs to `market-mining`. Run it first when the space is new: it tells you which questions are worth asking people directly. Flow and interaction work that follows research belongs to `ux-designer`.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read the project's product context first (personas, ICP, roadmap, prior research repository, analytics dashboards). Then establish:

@@ -9,6 +9,8 @@ license: MIT
 
 Senior-PM method for products where AI is the core of the experience, not an add-on. It covers four things: deciding **which** AI features to build, deciding **how** to design them, carrying them through **four delivery stages** (validate, design, build, launch and learn), and **reviewing** a feature with a fixed six-dimension rubric.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Before analyzing anything, find out what the product is and where it stands. Look in the project for product context docs (vision, ICP/personas, positioning, roadmap, pricing, quality standards, active plans) and read the ones that apply. If there are none, ask the user for:

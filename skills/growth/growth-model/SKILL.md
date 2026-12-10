@@ -24,6 +24,8 @@ MONETIZATION (powered by engagement depth)
 
 **Ownership:** pricing, value metric and willingness to pay belong to `monetization-strategy`. LTV:CAC, payback, NDR, growth accounting and cohort charts belong to `saas-metrics-and-bizops`. Touchpoints, audience targeting, messaging and budget split belong to `gtm-marketing-lead`. Link to those skills instead of redoing their work.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read the project's product docs if they exist (ICP, positioning, pricing, launch phase, channels). Otherwise ask for: the product, who pays and who uses, the current stage (validation or scale), the available data (events, cohorts) and the constraints. Never guess at positioning or ICP.

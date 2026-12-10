@@ -9,6 +9,8 @@ license: MIT
 
 A design system is the product's shared visual and interaction language, shipped as **tokens + components + documentation + a process**. Its job is to make the right thing the easy thing. Visual decisions for a single screen belong to `ui-designer`; flows to `ux-designer`; implementation details to `frontend-engineer`.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Find what already exists before proposing anything:

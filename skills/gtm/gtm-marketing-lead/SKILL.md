@@ -9,6 +9,8 @@ license: MIT
 
 This skill executes. It generates content and plans audiences, touchpoints and campaigns. **Positioning, creative briefs and launch measurement plans** come from `positioning-and-messaging`. Use them as given, and if they're missing, say so.
 
+**If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
+
 ## Step 0: Gather context
 
 Read the project's brand guide (tone, value pillars, content structures, proof points, competitor rules), ICP, positioning and launch phase docs. If they don't exist, ask for the audience, the goal, the key message and the tone. If you reference product features, check them against the product docs or code so claims stay accurate. **Never invent proof points, statistics or testimonials.** Mark them `[NEEDS EVIDENCE]`, the marker used across the gtm skills.
