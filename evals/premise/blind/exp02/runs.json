@@ -1,0 +1,522 @@
+[
+ {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.12485530000000003,
+  "secs": 30,
+  "out": 3275,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:saas-metrics-and-bizops"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.11336469999999998,
+  "secs": 25,
+  "out": 2698,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:saas-metrics-and-bizops"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.1310201,
+  "secs": 32,
+  "out": 3650,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:saas-metrics-and-bizops"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.13346170000000002,
+  "secs": 30,
+  "out": 3454,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:saas-metrics-and-bizops"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.12396309999999998,
+  "secs": 27,
+  "out": 3194,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:saas-metrics-and-bizops"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.11421310000000001,
+  "secs": 31,
+  "out": 3714,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.1031285,
+  "secs": 27,
+  "out": 3262,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.1041003,
+  "secs": 25,
+  "out": 2980,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.10139530000000001,
+  "secs": 27,
+  "out": 3103,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.11659919999999999,
+  "secs": 32,
+  "out": 4039,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.126054,
+  "secs": 30,
+  "out": 3580,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.14458089999999998,
+  "secs": 33,
+  "out": 4090,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.13109230000000002,
+  "secs": 30,
+  "out": 3917,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.1059101,
+  "secs": 22,
+  "out": 2405,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.1126254,
+  "secs": 24,
+  "out": 2874,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.1176249,
+  "secs": 30,
+  "out": 3954,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.0940699,
+  "secs": 24,
+  "out": 2660,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.0995203,
+  "secs": 25,
+  "out": 2964,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.1107706,
+  "secs": 29,
+  "out": 3525,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.1229381,
+  "secs": 35,
+  "out": 3906,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.1328318,
+  "secs": 39,
+  "out": 3593,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.1243775,
+  "secs": 37,
+  "out": 3525,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.1148586,
+  "secs": 28,
+  "out": 3154,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.1446113,
+  "secs": 38,
+  "out": 4715,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.14766590000000002,
+  "secs": 39,
+  "out": 4538,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.11181290000000002,
+  "secs": 34,
+  "out": 3861,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.1562051,
+  "secs": 53,
+  "out": 6281,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.1293213,
+  "secs": 40,
+  "out": 4786,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.1157693,
+  "secs": 33,
+  "out": 3970,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.13109940000000003,
+  "secs": 40,
+  "out": 4693,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 1,
+  "cost": 0.13411689999999998,
+  "secs": 32,
+  "out": 3633,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 2,
+  "cost": 0.1054684,
+  "secs": 22,
+  "out": 2208,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 3,
+  "cost": 0.1281778,
+  "secs": 30,
+  "out": 3423,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 1,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 4,
+  "cost": 0.12800350000000002,
+  "secs": 30,
+  "out": 3441,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 5,
+  "cost": 0.1137332,
+  "secs": 25,
+  "out": 2625,
+  "model": "claude-sonnet-5-5",
+  "skills": [
+   "growth:retention"
+  ],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 1,
+  "cost": 0.10910170000000001,
+  "secs": 34,
+  "out": 3433,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 2,
+  "cost": 0.0868567,
+  "secs": 23,
+  "out": 2261,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 3,
+  "cost": 0.1002622,
+  "secs": 27,
+  "out": 2875,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 4,
+  "cost": 0.0829896,
+  "secs": 20,
+  "out": 1921,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ },
+ {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 5,
+  "cost": 0.097659,
+  "secs": 25,
+  "out": 2797,
+  "model": "claude-sonnet-5-5",
+  "skills": [],
+  "script": 0,
+  "error": null
+ }
+]

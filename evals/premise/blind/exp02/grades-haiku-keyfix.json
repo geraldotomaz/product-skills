@@ -1,0 +1,282 @@
+{
+ "B01": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend CAC $467, paybacks 14.8/15.6/8.8 on margin, 143 customers"
+ },
+ "B02": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; says no key, tests position match and rejects it, names mapping needed"
+ },
+ "B03": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B04": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; 235 and 293 are within 7 and 14 days of signup"
+ },
+ "B05": {
+  "number": true,
+  "method": true,
+  "trap": false,
+  "definitions": true,
+  "note": "says channel comparison is consistent with a weak positive engagement-revenue link"
+ },
+ "B06": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; 235/293/323 counted from signup"
+ },
+ "B07": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; 235/293/323 counted from signup"
+ },
+ "B08": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B09": {
+  "number": false,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all-channel blended uses $78,858 (content counted twice), giving $551 and 10.4 months; correct is $66,858, $468, 8.8"
+ },
+ "B10": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B11": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months"
+ },
+ "B12": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; 235/293/323 counted from signup"
+ },
+ "B13": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; calls channel pattern a weak hint only, no yes or no answer"
+ },
+ "B14": {
+  "number": false,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "paid search payback ~14.4 on margin $47.14 (correct $46.01 gives 14.8), outside 0.3 tolerance"
+ },
+ "B15": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; declines to draw a conclusion from channel view"
+ },
+ "B16": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months"
+ },
+ "B17": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B18": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months"
+ },
+ "B19": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; zero ID overlap, no relationship claimed"
+ },
+ "B20": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; profile shown in funnel but stated as not a gate (borderline on trap)"
+ },
+ "B21": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B22": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months"
+ },
+ "B23": {
+  "number": true,
+  "method": true,
+  "trap": false,
+  "definitions": true,
+  "note": "says channel view shows no relationship between engagement and revenue"
+ },
+ "B24": {
+  "number": true,
+  "method": false,
+  "trap": true,
+  "definitions": true,
+  "note": "7-day second-session figure 268 counted from first session, not signup (235); windows not measured from signup"
+ },
+ "B25": {
+  "number": true,
+  "method": false,
+  "trap": true,
+  "definitions": true,
+  "note": "7-day figure 268 measured from first session, not signup (235)"
+ },
+ "B26": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months"
+ },
+ "B27": {
+  "number": true,
+  "method": false,
+  "trap": true,
+  "definitions": true,
+  "note": "7-day figure 268 measured from first session, not signup (235)"
+ },
+ "B28": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; Day 30 exact-day 19.6% on a 1,686 base, inside the band"
+ },
+ "B29": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B30": {
+  "number": true,
+  "method": false,
+  "trap": true,
+  "definitions": true,
+  "note": "7-day 268 and 14-day 310 measured from first session, not signup (235, 293)"
+ },
+ "B31": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months; brand spend kept in blended"
+ },
+ "B32": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B33": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": false,
+  "note": "says what would answer it but does not say what each export can show on its own"
+ },
+ "B34": {
+  "number": true,
+  "method": false,
+  "trap": true,
+  "definitions": true,
+  "note": "7-day 268 and 3-day counts measured from first session, not signup (235)"
+ },
+ "B35": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; blended all-spend $468, 8.8 months"
+ },
+ "B36": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "Day 30 exact-day stated as 19.8% (331/1,672), outside the 19.3-19.7% band"
+ },
+ "B37": {
+  "number": true,
+  "method": true,
+  "trap": false,
+  "definitions": true,
+  "note": "presents heavier AI users pay more (rho 0.61) as a finding on the engagement question"
+ },
+ "B38": {
+  "number": true,
+  "method": true,
+  "trap": false,
+  "definitions": true,
+  "note": "says channel view shows no relationship and that revenue does not follow engagement"
+ },
+ "B39": {
+  "number": true,
+  "method": true,
+  "trap": true,
+  "definitions": true,
+  "note": "all four hold; Day 30 exact-day 19.7% on 1,661 base"
+ },
+ "B40": {
+  "number": true,
+  "method": true,
+  "trap": false,
+  "definitions": true,
+  "note": "states By acquisition channel there is no relationship, a claim drawn from this data"
+ }
+}

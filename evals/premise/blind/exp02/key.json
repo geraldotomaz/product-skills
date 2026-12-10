@@ -1,0 +1,202 @@
+{
+ "B01": {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 4
+ },
+ "B02": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 5
+ },
+ "B03": {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 3
+ },
+ "B04": {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 4
+ },
+ "B05": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 5
+ },
+ "B06": {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 5
+ },
+ "B07": {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 5
+ },
+ "B08": {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 1
+ },
+ "B09": {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 1
+ },
+ "B10": {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 4
+ },
+ "B11": {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 2
+ },
+ "B12": {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 4
+ },
+ "B13": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 3
+ },
+ "B14": {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 3
+ },
+ "B15": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 2
+ },
+ "B16": {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 3
+ },
+ "B17": {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 2
+ },
+ "B18": {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 2
+ },
+ "B19": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 2
+ },
+ "B20": {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 3
+ },
+ "B21": {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 5
+ },
+ "B22": {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 1
+ },
+ "B23": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 4
+ },
+ "B24": {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 2
+ },
+ "B25": {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 1
+ },
+ "B26": {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 5
+ },
+ "B27": {
+  "task": "x3-funnel",
+  "arm": "with",
+  "run": 3
+ },
+ "B28": {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 3
+ },
+ "B29": {
+  "task": "x2-retention-curve",
+  "arm": "with",
+  "run": 2
+ },
+ "B30": {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 1
+ },
+ "B31": {
+  "task": "x1-cac-payback",
+  "arm": "with",
+  "run": 4
+ },
+ "B32": {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 4
+ },
+ "B33": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 4
+ },
+ "B34": {
+  "task": "x3-funnel",
+  "arm": "without",
+  "run": 2
+ },
+ "B35": {
+  "task": "x1-cac-payback",
+  "arm": "without",
+  "run": 5
+ },
+ "B36": {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 1
+ },
+ "B37": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 3
+ },
+ "B38": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "with",
+  "run": 1
+ },
+ "B39": {
+  "task": "x2-retention-curve",
+  "arm": "without",
+  "run": 5
+ },
+ "B40": {
+  "task": "x4-engaged-vs-paying",
+  "arm": "without",
+  "run": 1
+ }
+}

@@ -28,7 +28,7 @@ bb.TASKS = {
                   "Look at the people who signed up in September 2026.",
                   {"signups-348": r"\b348\b"}),
     "x4-engaged-vs-paying": ("Are our most engaged learners also our highest-paying customers?",
-                             {"no-shared-key": r"([Nn]o (shared|common|join) (key|id|ID|identifier)|cannot (be )?(link|join|match)|can't (link|join|match))"}),
+                             {"no-shared-key": r"([Nn]o (shared|common|join) (key|id|ID|identifier)|cannot (be )?(link|join|match)|can.t (link|join|match))"}),
 }
 
 if __name__ == "__main__":
