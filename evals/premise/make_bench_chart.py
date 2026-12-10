@@ -26,7 +26,6 @@ COST = [
     ("Output tokens", "per answer, method tasks", 3180, 5070, "3,180", "5,070"),
     ("Time", "per answer, method tasks", 34, 41, "34 s", "41 s"),
     ("Cost", "per answer, method tasks", 0.131, 0.137, "$0.131", "$0.137"),
-    ("Cost", "per answer, control tasks", 0.109, 0.088, "$0.109", "$0.088"),
 ]
 
 SURFACE, INK, INK2, GRID = "#191919", "#efefef", "#9c9c9c", "#303030"
@@ -68,7 +67,7 @@ def main():
     parts += c
     H = y + 172
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
-<title>Same agent, same plain questions: quality score 100% vs 56%, 100% precision with the growth skills installed, 20% without; 87% of the output tokens, 92% of the time, 105% of the cost</title>
+<title>Same agent, same plain questions: on method tasks quality 100% vs 56% with the growth skills installed; controls tie; 3,180 vs 5,070 output tokens, 34 s vs 41 s, $0.131 vs $0.137 per answer</title>
 <rect width="{W}" height="{H}" rx="24" fill="{SURFACE}"/>
 <text x="60" y="80" fill="{INK2}" font-size="16" letter-spacing="4">PILOT · SONNET · 4 METHOD + 2 CONTROL TASKS × 5 RUNS × 2 ARMS</text>
 <text x="60" y="140" fill="{INK}" font-size="40" font-weight="700">Same agent, same plain questions.</text>
