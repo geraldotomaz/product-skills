@@ -1,11 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="471" viewBox="0 0 1200 471" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
 <title>With product skills, Claude follows the method instead of improvising. Method questions: 100% of checks passed with the skills, 56% without. Simple questions: a tie. Output tokens per answer: 3,180 vs 5,070.</title>
-<rect width="1200" height="640" rx="24" fill="#191919"/>
-<text x="60" y="110" fill="#efefef" font-size="40" font-weight="700">With product skills, Claude follows</text>
-<text x="60" y="162" fill="#efefef" font-size="40" font-weight="700"><tspan fill="#338ced">the method</tspan> instead of improvising.</text>
-<text x="60" y="212" fill="#9c9c9c" font-size="22">First test: growth questions, same model, with and without the skills.</text>
-<rect x="60" y="244" width="16" height="16" rx="4" fill="#338ced"/><text x="86" y="258" fill="#9c9c9c" font-size="17">with the skills</text>
-<rect x="280" y="244" width="16" height="16" rx="4" fill="#e76624"/><text x="306" y="258" fill="#9c9c9c" font-size="17">without</text>
-<text x="60" y="320" fill="#efefef" font-size="20" font-weight="700">Method questions</text><text x="60" y="344" fill="#9c9c9c" font-size="13">share of checks passed, blind-graded</text><rect x="470" y="300" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="316" fill="#efefef" font-size="17">100%</text><rect x="470" y="328" width="314" height="22" rx="4" fill="#e76624"/><text x="796" y="344" fill="#efefef" font-size="17">56%</text><text x="60" y="410" fill="#efefef" font-size="20" font-weight="700">Simple questions</text><text x="60" y="434" fill="#9c9c9c" font-size="13">no method needed: a tie</text><rect x="470" y="390" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="406" fill="#efefef" font-size="17">100%</text><rect x="470" y="418" width="560" height="22" rx="4" fill="#e76624"/><text x="1042" y="434" fill="#efefef" font-size="17">100%</text><text x="60" y="500" fill="#efefef" font-size="20" font-weight="700">Output tokens</text><text x="60" y="524" fill="#9c9c9c" font-size="13">per answer, method questions</text><rect x="470" y="480" width="305" height="22" rx="4" fill="#338ced"/><text x="787" y="496" fill="#efefef" font-size="17">3,180</text><rect x="470" y="508" width="487" height="22" rx="4" fill="#e76624"/><text x="969" y="524" fill="#efefef" font-size="17">5,070</text>
-<text x="60" y="594" fill="#9c9c9c" font-size="14">Pilot: 6 tasks x 5 runs x 2 arms, one model, fictional data. Details: evals/premise/RESULTS-bench.md</text>
+<rect width="1200" height="471" fill="#ffffff"/>
+<text x="64" y="84" fill="#1a1a1a" font-size="34" font-weight="600">With product skills, Claude follows</text>
+<text x="64" y="128" fill="#1a1a1a" font-size="34" font-weight="600">the method instead of improvising.</text>
+<text x="64" y="170" fill="#6b6b6b" font-size="18">First test: growth questions, same model, with and without the skills.</text>
+<rect x="64" y="196" width="12" height="12" fill="#2563eb"/><text x="84" y="207" fill="#1a1a1a" font-size="15">with the skills</text>
+<rect x="224" y="196" width="12" height="12" fill="#b4b4b4"/><text x="244" y="207" fill="#1a1a1a" font-size="15">without</text>
+<text x="64" y="270" fill="#1a1a1a" font-size="17">Method questions</text>
+<rect x="394" y="250" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="263" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="271" width="358" height="16" rx="2" fill="#b4b4b4"/>
+<text x="762" y="284" fill="#1a1a1a" font-size="14">56%</text>
+<text x="64" y="337" fill="#1a1a1a" font-size="17">Simple questions (a tie)</text>
+<rect x="394" y="317" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="330" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="338" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<text x="1044" y="351" fill="#1a1a1a" font-size="14">100%</text>
+<text x="64" y="404" fill="#1a1a1a" font-size="17">Output tokens per answer</text>
+<rect x="394" y="384" width="401" height="16" rx="2" fill="#2563eb"/>
+<text x="805" y="397" fill="#1a1a1a" font-size="14">3,180</text>
+<rect x="394" y="405" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<text x="1044" y="418" fill="#1a1a1a" font-size="14">5,070</text>
 </svg>

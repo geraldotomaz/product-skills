@@ -11,7 +11,7 @@ They are the working methods I use to build AI products. Most started as interna
 
 <p align="center"><img src="docs/assets/bench-summary.png" width="720" alt="With product skills, Claude follows the method instead of improvising. Method questions: 100% of checks passed with the skills, 56% without. Simple questions: a tie. Output tokens per answer: 3,180 vs 5,070."></p>
 
-<p align="center"><sub><a href="docs/assets/bench-growth.png">Full results by task</a></sub></p>
+<p align="center"><sub>Pilot: 6 questions × 5 runs per arm, one model, fictional data. <a href="docs/assets/bench-growth.png">Full results by task</a></sub></p>
 
 ## How skills work
 

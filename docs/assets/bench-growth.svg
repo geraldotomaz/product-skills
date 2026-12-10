@@ -1,15 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-<title>With product skills, Claude follows the method instead of improvising. First test, on growth questions: 100% of checks passed with the skills, 56% without; controls tie; 3,180 vs 5,070 output tokens, 34 s vs 41 s, $0.131 vs $0.137 per answer</title>
-<rect width="1200" height="1500" rx="24" fill="#191919"/>
-<text x="60" y="80" fill="#9c9c9c" font-size="16" letter-spacing="4">PILOT · SONNET · 4 METHOD + 2 CONTROL TASKS × 5 RUNS × 2 ARMS</text>
-<text x="60" y="140" fill="#efefef" font-size="40" font-weight="700">With product skills, Claude follows</text>
-<text x="60" y="192" fill="#efefef" font-size="40" font-weight="700"><tspan fill="#338ced">the method</tspan> instead of improvising.</text>
-<text x="60" y="238" fill="#9c9c9c" font-size="22">First test, on growth questions: <tspan fill="#efefef">100%</tspan> of checks passed, <tspan fill="#efefef">56%</tspan> without.</text>
-<text x="60" y="270" fill="#9c9c9c" font-size="22">Where no method is needed, a tie. Where it is, 37% fewer output tokens.</text>
-<text x="60" y="326" fill="#9c9c9c" font-size="15" letter-spacing="3">INPUT EVAL · DID THE RIGHT SKILL FIRE?</text><text x="60" y="368" fill="#efefef" font-size="20" font-weight="700">Right skill reached</text><text x="60" y="392" fill="#9c9c9c" font-size="13">no skill named, no slash command</text><rect x="470" y="348" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="364" fill="#efefef" font-size="17">20/20</text><text x="470" y="392" fill="#9c9c9c" font-size="15">without: no skills to reach</text><text x="60" y="456" fill="#9c9c9c" font-size="15" letter-spacing="3">OUTPUT EVAL · SHARE OF CHECKS PASSED, BLIND-GRADED</text><text x="60" y="498" fill="#efefef" font-size="20" font-weight="700">All method tasks</text><text x="60" y="522" fill="#9c9c9c" font-size="13">20 answers per arm, 95% CI in brackets</text><rect x="470" y="478" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="494" fill="#efefef" font-size="17">100% (95-100)</text><rect x="470" y="506" width="314" height="22" rx="4" fill="#e76624"/><text x="796" y="522" fill="#efefef" font-size="17">56% (45-67)</text><text x="60" y="588" fill="#efefef" font-size="20" font-weight="700">e.g. Engagement</text><text x="60" y="612" fill="#9c9c9c" font-size="13">28-day tiers, right denominator</text><rect x="470" y="568" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="584" fill="#efefef" font-size="17">100%</text><rect x="470" y="596" width="140" height="22" rx="4" fill="#e76624"/><text x="622" y="612" fill="#efefef" font-size="17">25%</text><text x="60" y="678" fill="#efefef" font-size="20" font-weight="700">e.g. Win-back</text><text x="60" y="702" fill="#9c9c9c" font-size="13">lapsed learners, holdout, time dormant</text><rect x="470" y="658" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="674" fill="#efefef" font-size="17">100%</text><rect x="470" y="686" width="364" height="22" rx="4" fill="#e76624"/><text x="846" y="702" fill="#efefef" font-size="17">65%</text><text x="60" y="768" fill="#efefef" font-size="20" font-weight="700">e.g. Activation metric</text><text x="60" y="792" fill="#9c9c9c" font-size="13">threshold chosen by a stated rule</text><rect x="470" y="748" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="764" fill="#efefef" font-size="17">100%</text><rect x="470" y="776" width="336" height="22" rx="4" fill="#e76624"/><text x="818" y="792" fill="#efefef" font-size="17">60%</text><text x="60" y="858" fill="#efefef" font-size="20" font-weight="700">e.g. Paying customers</text><text x="60" y="882" fill="#9c9c9c" font-size="13">failed and refunded charges excluded</text><rect x="470" y="838" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="854" fill="#efefef" font-size="17">100%</text><rect x="470" y="866" width="420" height="22" rx="4" fill="#e76624"/><text x="902" y="882" fill="#efefef" font-size="17">75%</text><text x="60" y="948" fill="#efefef" font-size="20" font-weight="700">Control tasks: a tie</text><text x="60" y="972" fill="#9c9c9c" font-size="13">Day 30, A/B readout: no method needed</text><rect x="470" y="928" width="560" height="22" rx="4" fill="#338ced"/><text x="1042" y="944" fill="#efefef" font-size="17">100%</text><rect x="470" y="956" width="560" height="22" rx="4" fill="#e76624"/><text x="1042" y="972" fill="#efefef" font-size="17">100%</text><text x="60" y="1036" fill="#9c9c9c" font-size="15" letter-spacing="3">EFFICIENCY · PER ANSWER, BOTH ARMS MEASURED</text><text x="60" y="1078" fill="#efefef" font-size="20" font-weight="700">Output tokens</text><text x="60" y="1102" fill="#9c9c9c" font-size="13">per answer, method tasks</text><rect x="470" y="1058" width="305" height="22" rx="4" fill="#338ced"/><text x="787" y="1074" fill="#efefef" font-size="17">3,180</text><rect x="470" y="1086" width="487" height="22" rx="4" fill="#e76624"/><text x="969" y="1102" fill="#efefef" font-size="17">5,070</text><text x="60" y="1168" fill="#efefef" font-size="20" font-weight="700">Time</text><text x="60" y="1192" fill="#9c9c9c" font-size="13">per answer, method tasks</text><rect x="470" y="1148" width="404" height="22" rx="4" fill="#338ced"/><text x="886" y="1164" fill="#efefef" font-size="17">34 s</text><rect x="470" y="1176" width="487" height="22" rx="4" fill="#e76624"/><text x="969" y="1192" fill="#efefef" font-size="17">41 s</text><text x="60" y="1258" fill="#efefef" font-size="20" font-weight="700">Cost</text><text x="60" y="1282" fill="#9c9c9c" font-size="13">per answer, method tasks</text><rect x="470" y="1238" width="466" height="22" rx="4" fill="#338ced"/><text x="948" y="1254" fill="#efefef" font-size="17">$0.131</text><rect x="470" y="1266" width="487" height="22" rx="4" fill="#e76624"/><text x="969" y="1282" fill="#efefef" font-size="17">$0.137</text>
-<rect x="60" y="1332" width="16" height="16" rx="4" fill="#338ced"/><text x="86" y="1346" fill="#9c9c9c" font-size="16">with the growth skills (plugin: skills + router + always-on hook)</text>
-<rect x="60" y="1362" width="16" height="16" rx="4" fill="#e76624"/><text x="86" y="1376" fill="#9c9c9c" font-size="16">without</text>
-<text x="60" y="1416" fill="#9c9c9c" font-size="14">Method written up in the llm-evals skill: input and output evals, with and without skills, blind-graded.</text>
-<text x="60" y="1438" fill="#9c9c9c" font-size="14">Method tasks: engagement, paying, win-back, activation. Controls: Day 30, A/B readout.</text>
-<text x="60" y="1460" fill="#9c9c9c" font-size="14">Fictional dataset by the skills' author, one model, 60 answers: a pilot, not a benchmark. evals/premise/RESULTS-bench.md</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1017" viewBox="0 0 1200 1017" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title>Growth benchmark by task. Method questions: 100% vs 56% of checks passed (engagement 100 vs 25, win-back 100 vs 65, activation 100 vs 60, paying customers 100 vs 75). Simple questions: a tie. Per answer on method questions: 3,180 vs 5,070 output tokens, 34 s vs 41 s, $0.131 vs $0.137.</title>
+<rect width="1200" height="1017" fill="#ffffff"/>
+<text x="64" y="84" fill="#1a1a1a" font-size="34" font-weight="600">With product skills, Claude follows</text>
+<text x="64" y="128" fill="#1a1a1a" font-size="34" font-weight="600">the method instead of improvising.</text>
+<text x="64" y="170" fill="#6b6b6b" font-size="18">First test: growth questions, same model, with and without the skills.</text>
+<rect x="64" y="196" width="12" height="12" fill="#2563eb"/><text x="84" y="207" fill="#1a1a1a" font-size="15">with the skills</text>
+<rect x="224" y="196" width="12" height="12" fill="#b4b4b4"/><text x="244" y="207" fill="#1a1a1a" font-size="15">without</text>
+<line x1="64" y1="250" x2="1136" y2="250" stroke="#e6e6e6"/>
+<text x="64" y="280" fill="#6b6b6b" font-size="15" font-weight="600">Quality on method questions</text>
+<text x="64" y="318" fill="#1a1a1a" font-size="17">All method questions</text>
+<rect x="394" y="298" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="311" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="319" width="358" height="16" rx="2" fill="#b4b4b4"/>
+<text x="762" y="332" fill="#1a1a1a" font-size="14">56%</text>
+<text x="64" y="385" fill="#1a1a1a" font-size="17">Engagement</text>
+<rect x="394" y="365" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="378" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="386" width="160" height="16" rx="2" fill="#b4b4b4"/>
+<text x="564" y="399" fill="#1a1a1a" font-size="14">25%</text>
+<text x="64" y="452" fill="#1a1a1a" font-size="17">Win-back</text>
+<rect x="394" y="432" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="445" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="453" width="416" height="16" rx="2" fill="#b4b4b4"/>
+<text x="820" y="466" fill="#1a1a1a" font-size="14">65%</text>
+<text x="64" y="519" fill="#1a1a1a" font-size="17">Activation metric</text>
+<rect x="394" y="499" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="512" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="520" width="384" height="16" rx="2" fill="#b4b4b4"/>
+<text x="788" y="533" fill="#1a1a1a" font-size="14">60%</text>
+<text x="64" y="586" fill="#1a1a1a" font-size="17">Paying customers</text>
+<rect x="394" y="566" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="579" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="587" width="480" height="16" rx="2" fill="#b4b4b4"/>
+<text x="884" y="600" fill="#1a1a1a" font-size="14">75%</text>
+<line x1="64" y1="633" x2="1136" y2="633" stroke="#e6e6e6"/>
+<text x="64" y="663" fill="#6b6b6b" font-size="15" font-weight="600">Quality on simple questions</text>
+<text x="64" y="701" fill="#1a1a1a" font-size="17">Day 30 retention, A/B readout</text>
+<rect x="394" y="681" width="640" height="16" rx="2" fill="#2563eb"/>
+<text x="1044" y="694" fill="#1a1a1a" font-size="14">100%</text>
+<rect x="394" y="702" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<text x="1044" y="715" fill="#1a1a1a" font-size="14">100%</text>
+<line x1="64" y1="748" x2="1136" y2="748" stroke="#e6e6e6"/>
+<text x="64" y="778" fill="#6b6b6b" font-size="15" font-weight="600">Per answer, method questions</text>
+<text x="64" y="816" fill="#1a1a1a" font-size="17">Output tokens</text>
+<rect x="394" y="796" width="401" height="16" rx="2" fill="#2563eb"/>
+<text x="805" y="809" fill="#1a1a1a" font-size="14">3,180</text>
+<rect x="394" y="817" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<text x="1044" y="830" fill="#1a1a1a" font-size="14">5,070</text>
+<text x="64" y="883" fill="#1a1a1a" font-size="17">Time</text>
+<rect x="394" y="863" width="531" height="16" rx="2" fill="#2563eb"/>
+<text x="935" y="876" fill="#1a1a1a" font-size="14">34 s</text>
+<rect x="394" y="884" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<text x="1044" y="897" fill="#1a1a1a" font-size="14">41 s</text>
+<text x="64" y="950" fill="#1a1a1a" font-size="17">Cost</text>
+<rect x="394" y="930" width="612" height="16" rx="2" fill="#2563eb"/>
+<text x="1016" y="943" fill="#1a1a1a" font-size="14">$0.131</text>
+<rect x="394" y="951" width="640" height="16" rx="2" fill="#b4b4b4"/>
+<text x="1044" y="964" fill="#1a1a1a" font-size="14">$0.137</text>
 </svg>
