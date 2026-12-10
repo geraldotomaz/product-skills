@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="776" viewBox="0 0 1200 776" font-family="Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
+<title>Same question, same model, same data: how engaged are our learners? Without skills: very engaged, about three in four active in a calendar month, counting any session over everyone who ever signed up, no tiers; 25% of checks passed. With the retention skill: healthy among active learners but about 3 in 10 have gone quiet; last 28 complete days, a completed lesson as the core action, shares over active learners, casual 31.3%, core 48.2%, power 20.5%, inactive reported apart; 100% of checks passed.</title>
+<rect width="1200" height="776" fill="#0F1318"/>
+<text x="72" y="72" fill="#9CA3AF" font-size="13" font-weight="600" text-anchor="start" letter-spacing="1.2">SAME QUESTION, SAME MODEL, SAME DATA</text>
+<text x="72" y="128" fill="#F2F3F5" font-size="40" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">“How engaged are our learners?”</text>
+<rect x="72" y="176" width="512" height="512" rx="6" fill="#181E26"/>
+<rect x="72" y="176" width="512" height="4" rx="2" fill="#555B65"/>
+<text x="104" y="224" fill="#9CA3AF" font-size="15" font-weight="600" text-anchor="start">Without skills</text>
+<text x="104" y="268" fill="#F2F3F5" font-size="21" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">“Very engaged. […] About three in four</text>
+<text x="104" y="298" fill="#F2F3F5" font-size="21" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">learners are active in any given month.”</text>
+<line x1="104" y1="326" x2="552" y2="326" stroke="#292F38"/>
+<text x="104" y="352" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Window</text>
+<text x="204" y="352" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">calendar month (November)</text>
+<line x1="104" y1="370" x2="552" y2="370" stroke="#292F38"/>
+<text x="104" y="396" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Active</text>
+<text x="204" y="396" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">any session start or lesson</text>
+<line x1="104" y1="414" x2="552" y2="414" stroke="#292F38"/>
+<text x="104" y="440" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Share of</text>
+<text x="204" y="440" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">everyone who ever signed up</text>
+<line x1="104" y1="458" x2="552" y2="458" stroke="#292F38"/>
+<text x="104" y="484" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Tiers</text>
+<text x="204" y="484" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">none: one blended average</text>
+<text x="104" y="522" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">No breakdown: power users and casual users</text>
+<text x="104" y="542" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">are averaged together.</text>
+<text x="552" y="656" fill="#9CA3AF" font-size="15" font-weight="600" text-anchor="end">25% of checks passed</text>
+<rect x="616" y="176" width="512" height="512" rx="6" fill="#181E26"/>
+<rect x="616" y="176" width="512" height="4" rx="2" fill="#568DFF"/>
+<text x="648" y="224" fill="#568DFF" font-size="15" font-weight="600" text-anchor="start">With the retention skill</text>
+<text x="648" y="268" fill="#F2F3F5" font-size="21" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">“Engagement is healthy among learners who</text>
+<text x="648" y="298" fill="#F2F3F5" font-size="21" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">are active, but about 3 in 10 have gone quiet.”</text>
+<line x1="648" y1="326" x2="1096" y2="326" stroke="#292F38"/>
+<text x="648" y="352" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Window</text>
+<text x="748" y="352" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">last 28 complete days</text>
+<line x1="648" y1="370" x2="1096" y2="370" stroke="#292F38"/>
+<text x="648" y="396" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Active</text>
+<text x="748" y="396" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">completed a lesson (the core action)</text>
+<line x1="648" y1="414" x2="1096" y2="414" stroke="#292F38"/>
+<text x="648" y="440" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Share of</text>
+<text x="748" y="440" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">learners active in the window</text>
+<line x1="648" y1="458" x2="1096" y2="458" stroke="#292F38"/>
+<text x="648" y="484" fill="#9CA3AF" font-size="14" font-weight="400" text-anchor="start">Tiers</text>
+<text x="748" y="484" fill="#F2F3F5" font-size="15" font-weight="400" text-anchor="start">casual, core, power; inactive apart</text>
+<text x="648" y="522" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">Share of active learners, by days active in 28</text>
+<rect x="648.0" y="536" width="138.2" height="14" rx="2" fill="#9DBEFF"/>
+<text x="648" y="572" fill="#F2F3F5" font-size="13" font-weight="400" text-anchor="start">Casual 1–3 days</text>
+<text x="648" y="590" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">31.3%</text>
+<rect x="788.2" y="536" width="213.9" height="14" rx="2" fill="#568DFF"/>
+<text x="788" y="572" fill="#F2F3F5" font-size="13" font-weight="400" text-anchor="start">Core 4–11</text>
+<text x="788" y="590" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">48.2%</text>
+<rect x="1004.2" y="536" width="89.8" height="14" rx="2" fill="#2F63D6"/>
+<text x="1004" y="572" fill="#F2F3F5" font-size="13" font-weight="400" text-anchor="start">Power 12+</text>
+<text x="1004" y="590" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">20.5%</text>
+<text x="1096" y="656" fill="#568DFF" font-size="15" font-weight="600" text-anchor="end">100% of checks passed</text>
+<text x="72" y="736" fill="#9CA3AF" font-size="13" font-weight="400" text-anchor="start">One of five answers per arm, quoted and trimmed. Score: share of the four checks passed across all five runs, graded blind.</text>
+</svg>

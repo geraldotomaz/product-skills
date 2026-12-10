@@ -1,21 +1,60 @@
-# Product Skills
+<h1 align="center">Product Skills</h1>
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-28-blue)](#the-skills)
+<p align="center">
+  <em>Your AI agent, doing product work the way an experienced product team would.</em>
+</p>
 
-**28 skills** that let your AI agent do product work the way an experienced product team would: discovery, strategy, design, evals, launch and growth, with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license"></a>
+  <a href="#the-skills"><img src="https://img.shields.io/badge/skills-28-111111?style=flat-square" alt="28 skills"></a>
+  <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-111111?style=flat-square" alt="Works with Claude Code, Codex and Cursor">
+</p>
+
+<p align="center">
+  <img src="docs/assets/readme/hero.png" width="880" alt="Same model, better methodology. Accuracy score 56% without product skills, 100% with them (+44 percentage points); 37% fewer output tokens, 17% less response time, 4.4% lower cost per answer.">
+</p>
+
+<p align="center">
+  <strong>Accuracy score 56% &rarr; 100% &middot; &minus;37% output tokens &middot; &minus;17% time &middot; &minus;4.4% cost</strong><br>
+  <sub>Pilot in Claude Code: the same model with and without the skills, 4 method and 2 control growth questions, 5 runs each, graded blind against an answer key. <a href="#numbers">Details</a>.</sub>
+</p>
+
+<p align="center">
+  <a href="https://geraldotomaz.github.io/product-skills/map/"><strong>&rarr; Explore the interactive map</strong></a><br>
+  <sub>every skill by category and phase, and the pipelines that chain them, with each human-approval gate marked ✋</sub>
+</p>
+
+---
+
+**28 skills** for discovery, strategy, design, evals, launch and growth, written with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
 
 They are the working methods I use to build AI products. Most started as internal agents at DuoAI, an AI-native learning startup I co-founded, and were rewritten here to be generic, with fictional examples (a made-up "Acme Learning") and no company data.
 
-**[→ Explore the interactive map](https://geraldotomaz.github.io/product-skills/map/)**: every skill by category and by phase, and the pipelines that chain them, with each human-approval gate marked ✋.
+## Numbers
 
-<p align="center"><img src="docs/assets/bench-summary.png" width="720" alt="Product Skills, experiment 01. Same model, better methodology: accuracy score 56% without product skills, 100% with them (+44 percentage points); 37% fewer output tokens, 17% less response time, 4.4% lower cost per answer. By question, without vs with, 95% intervals: engagement 11 to 47% vs 84 to 100%, activation 39 to 78% vs 84 to 100%, win-back 43 to 82% vs 84 to 100%, paying customers 53 to 89% vs 84 to 100%. No observed regression on two simple questions."></p>
+<p align="center">
+  <img src="docs/assets/readme/numbers.png" width="880" alt="Where the method made the difference, without vs with the skills, 95% intervals: engagement 11 to 47% vs 84 to 100%, activation 39 to 78% vs 84 to 100%, win-back 43 to 82% vs 84 to 100%, paying customers 53 to 89% vs 84 to 100%. Per answer: 5,070 vs 3,180 output tokens, 41 vs 34 s, $0.137 vs $0.131. No observed regression on two simple questions.">
+</p>
 
-<p align="center"><sub>Pilot: 6 questions × 5 runs per arm, one model, fictional data. <a href="#what-makes-these-different">How it was measured</a> · <a href="docs/assets/bench-growth.png">Full results by task</a></sub></p>
+The gain sits where the answer depends on a method or a convention: which window, which denominator, what counts as active, how to pick an activation threshold. On the two control questions, which need no method, both arms scored 100%, so the skills did not get in the way. With the skills the answers were also shorter, and slightly cheaper. Method, answer key and per-task tables: [`evals/premise/RESULTS-bench.md`](evals/premise/RESULTS-bench.md) and [full results by task](docs/assets/bench-growth.png).
 
-## How skills work
+## Before / after
+
+<p align="center">
+  <img src="docs/assets/readme/beforeafter.png" width="880" alt="Same question, same model, same data: how engaged are our learners? Without skills: very engaged, about three in four active in a calendar month, counting any session over everyone who ever signed up, no tiers; 25% of checks passed. With the retention skill: healthy among active learners but about 3 in 10 have gone quiet; last 28 complete days, a completed lesson as the core action, shares over active learners, casual 31.3%, core 48.2%, power 20.5%, inactive reported apart; 100% of checks passed.">
+</p>
+
+A CEO asks how engaged the learners are. Without the skills, the agent counts anyone who opened the app in November, divides by everyone who ever signed up and reports one blended number: "very engaged". With the skills, the question routes to `retention`, which fixes the window (the last 28 complete days), the core action (a completed lesson) and the denominator (learners active in the window), splits them into casual, core and power, and reports the inactive learners, about 3 in 10, on their own line. Same model, same data; the second answer tells you where to act.
+
+## How it works
+
+<p align="center">
+  <img src="docs/assets/readme/phases.png" width="880" alt="Product skills by phase. Discover: Market Mining, UX Research. Decide: Product Strategy, AI Product Manager, Plan an Initiative, Product Leadership, Strategic Storytelling. Design: UX Design, UI Design, Design System. Build: Backend Engineer (Python), Frontend Engineer (Next.js). Ship: LLM Evals, AI Code Review, Feature Strategic Review, E2E Tests (Playwright), Terms of Use. Launch: Positioning and Messaging, Marketing Lead, SEO Strategy. Grow: Growth Model, Retention, Product Analytics, Conversion Optimization, Experimentation, Monetization Strategy, Pricing, SaaS Metrics and BizOps.">
+</p>
 
 A skill is a folder with a `SKILL.md` file: a method, its checklists and its templates, written for an AI agent. When your request matches what a skill is for, the agent loads it and follows that method instead of improvising. The format is open, so the same folder works in Claude Code, in claude.ai and Claude Desktop, and in Codex, Cursor and other agents that read `SKILL.md`. Claude Code also gets plugins, pipeline commands and an optional routing hook.
+
+Each skill owns one job and links to the others instead of repeating them. Anything that publishes, sends, spends, deploys or changes prices stops for your approval.
 
 ## Install
 
@@ -117,14 +156,6 @@ Broad questions ("how engaged are our users?") often get answered without any sk
 
 **Make it automatic.** Install the `pipelines` plugin. Its `product-router` skill picks the right skill for a plain request, and a session-start hook adds a short block ([`ROUTING.md`](ROUTING.md)) that sends product work to the router and keeps the conventions that matter most (denominators, Day N, sources, approval gates) in context, again after `/clear` or compaction. Turn it off with `PRODUCT_SKILLS_ROUTING=off`. With other agents, paste the block into your `CLAUDE.md` or `AGENTS.md`. In a small pilot with the hook on, a broad question ("how engaged are our learners?") went router → `retention` and got the engagement tiers right in 3 of 3 runs; with the router alone, a skill was called in 1 of 3 (`evals/premise/RESULTS-router.md`).
 
-## What makes these different
-
-- **Built for AI products:** evals with calibrated LLM judges (`llm-evals`), Generative UI and chat-surface rules (`frontend-engineer`), guardrails for tool-using agents (`ai-code-review`), cost to serve in pricing (`pricing`).
-- **Tested, and you can test your own.** The chart above comes from two evals. An input eval asks whether a plain question, with no skill named, loads the right skill (20 of 20 did). An output eval runs the same model with and without the skills, five times per question, and grades the answers blind against an answer key, with control questions that need no method to check the skills do not get in the way. The method is written up in `llm-evals` ([evaluating an agent skill](skills/ai/llm-evals/references/evaluating-skills.md)), with a route from draft to shipped skill, so you can run the same check on a skill you write.
-- **Evidence over opinion.** Numbers carry their source, assumptions are labelled, and confidence levels are explicit.
-- **Humans stay in charge.** Anything that publishes, sends, spends, deploys or changes prices stops for explicit approval.
-- **One owner per concept.** Skills link to each other instead of repeating each other: pricing ↔ monetization, retention ↔ growth model, analytics ↔ conversion.
-
 ## Pipelines
 
 Each pipeline in [`map/pipelines.json`](map/pipelines.json) is also a Claude Code command. Install the `pipelines` plugin plus the plugins whose skills the pipeline uses:
@@ -132,6 +163,8 @@ Each pipeline in [`map/pipelines.json`](map/pipelines.json) is also a Claude Cod
 ```text
 /plugin install pipelines --marketplace geraldotomaz/product-skills
 ```
+
+<p align="center"><img src="docs/assets/readme/pipeline.png" width="880" alt="Growth diagnosis and conversion pipeline, /pipelines:growth-diagnosis: Product Analytics (trust the numbers) then Growth Model (find the lever) then Retention (see who stays) then Conversion Optimization (rank the fixes) then Experimentation (design the test) then You approve (the test launch) then Experimentation (read the result). The run stops at the human gate until you answer."></p>
 
 | Command | Pipeline | Plugins it uses |
 |---|---|---|
@@ -151,6 +184,37 @@ The commands are generated from `map/pipelines.json`, so the map and the command
 ```bash
 python3 map/build_map.py
 ```
+
+## What makes these different
+
+- **Built for AI products:** evals with calibrated LLM judges (`llm-evals`), Generative UI and chat-surface rules (`frontend-engineer`), guardrails for tool-using agents (`ai-code-review`), cost to serve in pricing (`pricing`).
+- **Tested, and you can test your own.** The numbers above come from two evals. An input eval asks whether a plain question, with no skill named, loads the right skill (20 of 20 did). An output eval runs the same model with and without the skills, five times per question, and grades the answers blind against an answer key, with control questions that need no method to check the skills do not get in the way. The method is written up in `llm-evals` ([evaluating an agent skill](skills/ai/llm-evals/references/evaluating-skills.md)), with a route from draft to shipped skill, so you can run the same check on a skill you write.
+- **Evidence over opinion.** Numbers carry their source, assumptions are labelled, and confidence levels are explicit.
+- **Humans stay in charge.** Anything that publishes, sends, spends, deploys or changes prices stops for explicit approval.
+- **One owner per concept.** Skills link to each other instead of repeating each other: pricing ↔ monetization, retention ↔ growth model, analytics ↔ conversion.
+
+## FAQ
+
+**Does it make the model smarter?**
+No. It is the same model. A skill gives it a method and the conventions a team would agree on, so it stops guessing which window, denominator or rule you meant. Where the answer depends on those, it helps; on plain arithmetic it changes nothing.
+
+**Do I need all 28?**
+No. Every skill works on its own. Install the plugin for the work in front of you, or copy a single folder.
+
+**Why didn't the agent use a skill?**
+Broad questions sometimes get answered without one. Name it ("use the retention skill to …"), or install the `pipelines` plugin so the router picks one for you. See [Using the skills](#using-the-skills).
+
+**Will it publish, send or spend anything on its own?**
+No. Every step that reaches users, spends money, merges, deploys or changes a price stops and waits for your answer.
+
+**Does it cost more?**
+Loading a skill adds some context. In the pilot, shorter answers more than paid for it on the method questions. On a question that needs no method, expect a small extra cost.
+
+**How do I know a skill helps my team?**
+Test it the way these were tested: same model, with and without the skill, graded blind against an answer key. The steps are in `llm-evals` ([evaluating an agent skill](skills/ai/llm-evals/references/evaluating-skills.md)).
+
+**Is any of the data real?**
+No. Every example uses the fictional company Acme Learning.
 
 ## More ways to install
 
@@ -195,12 +259,12 @@ cd product-skills/skills/growth && zip -r pricing.zip pricing
 ```
 skills/<category>/<skill>/SKILL.md   the skill (≤ ~300 lines)
 skills/<category>/<skill>/references/ detail loaded only when needed
-skills/<category>/<skill>/scripts/    helpers (market-mining only)
+skills/<category>/<skill>/scripts/    helpers (only where a skill needs them)
 extras/engineering/                   stack-specific skills, not installed by default
 .claude-plugin/marketplace.json       one Claude Code plugin per category
-map/                                  interactive map + generator
+map/                                  interactive map, its generator and the README diagrams
 tools/validate.py                     checks skills, pipelines and the marketplace (runs in CI)
-docs/                                 strategy, architecture and evaluation plan
+docs/                                 strategy, architecture, evaluation plan and README images
 evals/                                evaluation tasks
 ```
 

@@ -79,6 +79,10 @@ python3 tools/validate.py
 claude plugin validate --strict .
 ```
 
+When a skill is added or renamed, or a pipeline changes, also run
+`python3 map/make_diagrams.py` and render the SVGs it writes in
+`docs/assets/readme/` to PNG (the README shows the PNGs).
+
 This regenerates `map/index.html` and the catalog table in `README.md`
 between `<!-- catalog:start -->` and `<!-- catalog:end -->`. Never edit that
 table by hand. `tools/validate.py` (also run in CI) checks names, descriptions,

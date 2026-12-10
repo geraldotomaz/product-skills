@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="552" viewBox="0 0 1200 552" font-family="Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">
+<title>Same model, better methodology. Accuracy score 56% without product skills, 100% with them (+44 percentage points); 37% fewer output tokens, 17% less response time, 4.4% lower cost per answer.</title>
+<rect width="1200" height="552" fill="#0F1318"/>
+<text x="72" y="88" fill="#9CA3AF" font-size="13" font-weight="600" text-anchor="start" letter-spacing="1.2">PRODUCT SKILLS / EXPERIMENT 01</text>
+<text x="72" y="152" fill="#F2F3F5" font-size="52" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">Same model. Better methodology.</text>
+<text x="72" y="200" fill="#9CA3AF" font-size="19" font-weight="400" text-anchor="start">Evaluating Claude with and without product skills on growth questions.</text>
+<text x="72" y="336" fill="#F2F3F5" font-size="104" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start"><tspan fill="#9CA3AF">56%</tspan><tspan fill="#9CA3AF" dx="24">→</tspan><tspan dx="24">100%</tspan></text>
+<text x="72" y="384" fill="#F2F3F5" font-size="20" font-weight="500" text-anchor="start">Accuracy score</text>
+<text x="248" y="384" fill="#568DFF" font-size="20" font-weight="600" text-anchor="start">+44 percentage points</text>
+<text x="72" y="472" fill="#F2F3F5" font-size="36" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">−37%</text>
+<text x="72" y="504" fill="#9CA3AF" font-size="16" font-weight="400" text-anchor="start">output tokens</text>
+<text x="320" y="472" fill="#F2F3F5" font-size="36" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">−17%</text>
+<text x="320" y="504" fill="#9CA3AF" font-size="16" font-weight="400" text-anchor="start">response time</text>
+<text x="568" y="472" fill="#F2F3F5" font-size="36" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">−4.4%</text>
+<text x="568" y="504" fill="#9CA3AF" font-size="16" font-weight="400" text-anchor="start">cost per answer</text>
+</svg>
