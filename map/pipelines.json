@@ -23,6 +23,7 @@
   },
   "phase_override": {
     "ux-research": "Discover",
+    "product-discovery": "Discover",
     "plan-initiative": "Decide",
     "feature-strategic-review": "Ship",
     "e2e-runner": "Ship",
@@ -59,6 +60,7 @@
       "steps": [
         "market-mining",
         "ux-research",
+        "product-discovery",
         "ai-product-manager",
         {
           "gate": "GO / REWORK / KILL decision"
@@ -103,6 +105,7 @@
           "gate": "Human approves sources and spot-checks quotes"
         },
         "ux-research",
+        "product-discovery",
         "ai-product-manager",
         "positioning-and-messaging",
         "strategic-storytelling"

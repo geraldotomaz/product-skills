@@ -98,7 +98,7 @@ Strategy is also an order of operations. Sequence big bets by these rules:
 1. **Core before expansion.** Don't expand to escape a leaking core. Stabilize early retention first.
 2. **One rung at a time.** A typical climb: win the core segment → grow it → add acquisition channels → move up-market or to a new segment → add product lines. Skipping a rung (for example selling to larger customers with only one channel) gets paid for later.
 3. **Unlockers early.** A low-impact bet that unblocks several high-impact ones goes first.
-4. **Reversible before irreversible.** When two bets compete, run the cheaper, reversible one to buy evidence for the expensive one.
+4. **Reversible before irreversible.** When two bets compete, run the cheaper, reversible one to buy evidence for the expensive one. Inside a chosen bet, `product-discovery` picks the problem and tests the riskiest assumption.
 5. **Alternate product and market moves.** Changing what you sell and who you sell to at the same time stacks two risks.
 6. **Say what you're not doing.** Each bet needs an explicit "not now" list, or the sequence collapses into "everything at once".
 

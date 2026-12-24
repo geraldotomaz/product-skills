@@ -9,7 +9,7 @@ license: MIT
 
 Primary research that changes a decision. Research that cannot change what the team does next is theatre: skip it or rescope it. This skill covers the full loop: **decision → question → method → recruit → run → synthesize → brief**.
 
-Secondary research (forums, reviews, app stores, competitor mentions) belongs to `market-mining`. Run it first when the space is new: it tells you which questions are worth asking people directly. Flow and interaction work that follows research belongs to `ux-designer`.
+Secondary research (forums, reviews, app stores, competitor mentions) belongs to `market-mining`. Run it first when the space is new: it tells you which questions are worth asking people directly. Flow and interaction work that follows research belongs to `ux-designer`. Turning findings into a chosen problem, and testing demand before building (fake door, concierge, pre-orders), belongs to `product-discovery`.
 
 **If a skill named here is not installed** (each plugin installs one category), say so, use the project's own equivalent if it has one, or do that step yourself and name the missing skill.
 

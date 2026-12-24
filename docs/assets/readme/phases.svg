@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="914" viewBox="0 0 1200 914" font-family="Inter, Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-<title>Product skills by phase. Discover: Market Mining, UX Research. Decide: Product Strategy, AI Product Manager, Plan an Initiative, Product Leadership, Strategic Storytelling. Design: UX Design, UI Design, Design System. Build: Backend Engineer (Python), Frontend Engineer (Next.js). Ship: LLM Evals, AI Code Review, Feature Strategic Review, E2E Tests (Playwright), Terms of Use. Launch: Positioning and Messaging, Marketing Lead, SEO Strategy. Grow: Growth Model, Retention, Product Analytics, Conversion Optimization, Experimentation, Monetization Strategy, Pricing, SaaS Metrics and BizOps.</title>
+<title>Product skills by phase. Discover: Market Mining, UX Research, Product Discovery. Decide: Product Strategy, AI Product Manager, Plan an Initiative, Product Leadership, Strategic Storytelling. Design: UX Design, UI Design, Design System. Build: Backend Engineer (Python), Frontend Engineer (Next.js). Ship: LLM Evals, AI Code Review, Feature Strategic Review, E2E Tests (Playwright), Terms of Use. Launch: Positioning and Messaging, Marketing Lead, SEO Strategy. Grow: Growth Model, Retention, Product Analytics, Conversion Optimization, Experimentation, Monetization Strategy, Pricing, SaaS Metrics and BizOps.</title>
 <rect width="1200" height="914" fill="#0F1318"/>
 <text x="72" y="72" fill="#9CA3AF" font-size="13" font-weight="600" text-anchor="start" letter-spacing="1.2">HOW IT WORKS</text>
-<text x="72" y="124" fill="#F2F3F5" font-size="36" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">28 skills, one method each, across the product cycle</text>
+<text x="72" y="124" fill="#F2F3F5" font-size="36" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">29 skills, one method each, across the product cycle</text>
 <text x="72" y="160" fill="#9CA3AF" font-size="17" font-weight="400" text-anchor="start">Ask in plain words. The agent loads the skill that matches and follows its method.</text>
 <text x="72" y="248" fill="#9CA3AF" font-size="13" font-weight="600" text-anchor="start">01</text>
 <text x="108" y="249" fill="#F2F3F5" font-size="20" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">Discover</text>
@@ -10,6 +10,8 @@
 <text x="343" y="247" fill="#F2F3F5" font-size="15" font-weight="500" text-anchor="middle">Market Mining</text>
 <rect x="423" y="224" width="124" height="36" rx="18" fill="#181E26" stroke="#292F38"/>
 <text x="485" y="247" fill="#F2F3F5" font-size="15" font-weight="500" text-anchor="middle">UX Research</text>
+<rect x="558" y="224" width="175" height="36" rx="18" fill="#181E26" stroke="#292F38"/>
+<text x="645" y="247" fill="#F2F3F5" font-size="15" font-weight="500" text-anchor="middle">Product Discovery</text>
 <line x1="72" y1="278" x2="1128" y2="278" stroke="#292F38"/>
 <text x="72" y="320" fill="#9CA3AF" font-size="13" font-weight="600" text-anchor="start">02</text>
 <text x="108" y="321" fill="#F2F3F5" font-size="20" font-weight="600" font-family="'Source Serif 4', 'Source Serif Pro', Charter, 'Iowan Old Style', Georgia, serif" text-anchor="start">Decide</text>

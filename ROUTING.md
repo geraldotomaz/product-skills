@@ -17,7 +17,7 @@ Paste the block yourself into your project's `CLAUDE.md` (or `AGENTS.md`) when y
   growth: conversion-optimization, experimentation, growth-model, monetization-strategy, pricing, product-analytics, retention, saas-metrics-and-bizops
   gtm: gtm-marketing-lead, positioning-and-messaging, seo-strategy-planner, strategic-storytelling
   legal: legal-terms
-  product: ai-product-manager, feature-strategic-review, plan-initiative, product-leadership, product-strategy
+  product: ai-product-manager, feature-strategic-review, plan-initiative, product-discovery, product-leadership, product-strategy
   research: market-mining
   review: ai-code-review
   engineering-extras: backend-engineer, e2e-runner, frontend-engineer

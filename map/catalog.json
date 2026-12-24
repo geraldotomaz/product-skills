@@ -3,6 +3,7 @@
   "skills": {
     "market-mining": {"title": "Market Mining", "summary": "Map a market's pains, jobs and competitors from thousands of public posts and reviews, with confidence levels."},
     "ux-research": {"title": "UX Research", "summary": "Plan and synthesize user research that answers the decision you actually need to make."},
+    "product-discovery": {"title": "Product Discovery", "summary": "Choose which customer problem to solve and test the riskiest assumption before anything is built."},
 
     "product-strategy": {"title": "Product Strategy", "summary": "Choose where to play and how to win, then pressure-test the strategy before you commit."},
     "ai-product-manager": {"title": "AI Product Manager", "summary": "Decide whether an AI feature is worth building and review it before launch."},

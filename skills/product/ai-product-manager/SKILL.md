@@ -38,7 +38,7 @@ Several modes often run together. A feature review usually includes the AI strat
 
 ## Two checks, two purposes
 
-- **Validation tests (is the opportunity worth pursuing?):** **strategic fit** (fits strategy and the roadmap phase, leadership will back it), **user value** (a real, widespread problem the user can perceive) and **business value** (pulls a growth lever, can be sized, has a metric). All three must pass. Detail in `references/four-stages.md`.
+- **Validation tests (is the opportunity worth pursuing?):** **strategic fit** (fits strategy and the roadmap phase, leadership will back it), **user value** (a real, widespread problem the user can perceive) and **business value** (pulls a growth lever, can be sized, has a metric). All three must pass. Detail in `references/four-stages.md`. Choosing among several problems, and testing whether people want the solution before design, belong to `product-discovery`.
 - **AI lenses (should *this* be solved with AI?):** user value, user alignment (trust, safety, bias, privacy) and business value (cost per use, how it pays). They are part of the screen below.
 
 ## Step 2: AI strategy screen (summary)

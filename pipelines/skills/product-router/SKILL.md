@@ -35,6 +35,7 @@ deployed or priced without the user's approval.
 |---|---|---|
 | Market Mining | `research:market-mining` | Map a market's pains, jobs and competitors from thousands of public posts and reviews, with confidence levels. |
 | UX Research | `design:ux-research` | Plan and synthesize user research that answers the decision you actually need to make. |
+| Product Discovery | `product:product-discovery` | Choose which customer problem to solve and test the riskiest assumption before anything is built. |
 | Product Strategy | `product:product-strategy` | Choose where to play and how to win, then pressure-test the strategy before you commit. |
 | AI Product Manager | `product:ai-product-manager` | Decide whether an AI feature is worth building and review it before launch. |
 | Plan an Initiative | `product:plan-initiative` | Take an idea from validation to launch plan, with a go, rework or kill call along the way. |

@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license"></a>
-  <a href="#the-skills"><img src="https://img.shields.io/badge/skills-28-111111?style=flat-square" alt="28 skills"></a>
+  <a href="#the-skills"><img src="https://img.shields.io/badge/skills-29-111111?style=flat-square" alt="29 skills"></a>
   <img src="https://img.shields.io/badge/works%20with-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20Cursor-111111?style=flat-square" alt="Works with Claude Code, Codex and Cursor">
 </p>
 
@@ -26,7 +26,7 @@
 
 ---
 
-**28 skills** for discovery, strategy, design, evals, launch and growth, written with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
+**29 skills** for discovery, strategy, design, evals, launch and growth, written with AI products in mind. They work in Claude Code, claude.ai, Claude Desktop, Codex, Cursor and any agent that reads `SKILL.md`.
 
 They are the working methods I use to build AI products. Most started as internal agents at DuoAI, an AI-native learning startup I co-founded, and were rewritten here to be generic, with fictional examples (a made-up "Acme Learning") and no company data.
 
@@ -49,7 +49,7 @@ A CEO asks how engaged the learners are. Without the skills, the agent counts an
 ## How it works
 
 <p align="center">
-  <img src="docs/assets/readme/phases.png" width="880" alt="Product skills by phase. Discover: Market Mining, UX Research. Decide: Product Strategy, AI Product Manager, Plan an Initiative, Product Leadership, Strategic Storytelling. Design: UX Design, UI Design, Design System. Build: Backend Engineer (Python), Frontend Engineer (Next.js). Ship: LLM Evals, AI Code Review, Feature Strategic Review, E2E Tests (Playwright), Terms of Use. Launch: Positioning and Messaging, Marketing Lead, SEO Strategy. Grow: Growth Model, Retention, Product Analytics, Conversion Optimization, Experimentation, Monetization Strategy, Pricing, SaaS Metrics and BizOps.">
+  <img src="docs/assets/readme/phases.png" width="880" alt="Product skills by phase. Discover: Market Mining, UX Research, Product Discovery. Decide: Product Strategy, AI Product Manager, Plan an Initiative, Product Leadership, Strategic Storytelling. Design: UX Design, UI Design, Design System. Build: Backend Engineer (Python), Frontend Engineer (Next.js). Ship: LLM Evals, AI Code Review, Feature Strategic Review, E2E Tests (Playwright), Terms of Use. Launch: Positioning and Messaging, Marketing Lead, SEO Strategy. Grow: Growth Model, Retention, Product Analytics, Conversion Optimization, Experimentation, Monetization Strategy, Pricing, SaaS Metrics and BizOps.">
 </p>
 
 A skill is a folder with a `SKILL.md` file: a method, its checklists and its templates, written for an AI agent. When your request matches what a skill is for, the agent loads it and follows that method instead of improvising. The format is open, so the same folder works in Claude Code, in claude.ai and Claude Desktop, and in Codex, Cursor and other agents that read `SKILL.md`. Claude Code also gets plugins, pipeline commands and an optional routing hook.
@@ -85,6 +85,7 @@ Grouped by the phase of product work they serve. The plugin column says what to 
 |---|---|---|
 | [Market Mining](skills/research/market-mining/) | Map a market's pains, jobs and competitors from thousands of public posts and reviews, with confidence levels. | `research` |
 | [UX Research](skills/design/ux-research/) | Plan and synthesize user research that answers the decision you actually need to make. | `design` |
+| [Product Discovery](skills/product/product-discovery/) | Choose which customer problem to solve and test the riskiest assumption before anything is built. | `product` |
 
 ### Decide
 
@@ -198,7 +199,7 @@ python3 map/build_map.py
 **Does it make the model smarter?**
 No. It is the same model. A skill gives it a method and the conventions a team would agree on, so it stops guessing which window, denominator or rule you meant. Where the answer depends on those, it helps; on plain arithmetic it changes nothing.
 
-**Do I need all 28?**
+**Do I need all 29?**
 No. Every skill works on its own. Install the plugin for the work in front of you, or copy a single folder.
 
 **Why didn't the agent use a skill?**

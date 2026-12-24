@@ -11,7 +11,7 @@ A feature is worth pursuing only when all three tests pass:
 3. **Business value:** it pulls a growth lever (acquisition, retention or monetization), its size can be estimated, and it has a clear metric.
 
 **Process**
-1. **Manager briefing.** Uncover the strategic context, the user hypothesis (who, what problem, how severe), the business-value hypothesis (which metric, what target), the constraints, and the **implicit** assumptions that need testing.
+1. **Manager briefing.** Uncover the strategic context, the user hypothesis (who, what problem, how severe), the business-value hypothesis (which metric, what target), the constraints, and the **implicit** assumptions that need testing. Comparing opportunities and testing the riskiest assumption (fake door, concierge, Wizard of Oz) follow `product-discovery`.
 2. **User research.** Interview users who represent the problem, not just power users. Organize questions around the evidence you need and avoid leading questions. Debrief after every interview and look for patterns. In a multi-sided product, interview each side separately.
 3. **Business-value refinement.** Do a funnel analysis to find the biggest drop-off. Use proxy metrics from comparable data. If you were given a metric and a target, check feasibility. If you were given only a metric, set a target you can defend.
 4. **Validate and communicate.** Run a product review with the core team, leadership and dependent teams covering fit, research, value estimate, risks and next steps. Update the PRD. The goal is to avoid rework during design and surprises late in the project.

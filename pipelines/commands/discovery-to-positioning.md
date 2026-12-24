@@ -1,5 +1,5 @@
 ---
-description: "Pipeline: Market discovery to positioning. Mine public conversations for pains and language, validate with interviews, then turn evidence into positioning and bets. (market-mining → ✋ → ux-research → ai-product-manager → positioning-and-messaging → strategic-storytelling)"
+description: "Pipeline: Market discovery to positioning. Mine public conversations for pains and language, validate with interviews, then turn evidence into positioning and bets. (market-mining → ✋ → ux-research → product-discovery → ai-product-manager → positioning-and-messaging → strategic-storytelling)"
 argument-hint: "<what you are working on: product, problem, data or files>"
 ---
 
@@ -28,9 +28,10 @@ Run the steps in this order. For each step:
 1. **`research:market-mining`** — End-to-end secondary market research at scale — mine Reddit (via the Arctic Shift archive), YouTube comments and app-store reviews to map an ICP's pains, jobs-to-be-done, competitors and exact language, then synthesize into source reports, a comparative synthesis and an atomic-research insight base with confidence levels.
    - ✋ **Gate: Human approves sources and spot-checks quotes.** Stop here (see Gates below).
 2. **`design:ux-research`** — Plans, runs and synthesizes primary user research, working backwards from the product decision it must inform.
-3. **`product:ai-product-manager`** — Acts as a senior product manager for AI-native products.
-4. **`gtm:positioning-and-messaging`** — Product marketing strategy.
-5. **`gtm:strategic-storytelling`** — Builds persuasive narratives for internal and external audiences.
+3. **`product:product-discovery`** — Turns evidence about customers into a chosen problem and a tested bet before anything is built.
+4. **`product:ai-product-manager`** — Acts as a senior product manager for AI-native products.
+5. **`gtm:positioning-and-messaging`** — Product marketing strategy.
+6. **`gtm:strategic-storytelling`** — Builds persuasive narratives for internal and external audiences.
 
 ## Gates
 
